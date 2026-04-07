@@ -32,3 +32,5 @@ docs.pkl
 
 # Logs
 *.log
+
+data/
