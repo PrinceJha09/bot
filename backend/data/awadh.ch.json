@@ -1,0 +1,417 @@
+{
+  "profile": {
+    "id": 1498,
+    "name": "Dr. Awadh Kishor Kumar",
+    "email": "awadh.ch@nitp.ac.in",
+    "role": 3,
+    "department": "Chemical Science and Technology",
+    "designation": "Assistant Professor",
+    "ext_no": "0",
+    "research_interest": "Surfactant Recovery, Colloid and Interface Science, Enhanced Oil Recovery, Rheology, Wastewater Treatment, Nanomaterials, Process Control",
+    "academic_responsibility": null,
+    "image": "https://drive.google.com/thumbnail?authuser=0&sz=w320&id=106RoK_YdZ0xBIWMt1AFt-UN-tasZkSe7",
+    "administration": null,
+    "cv": "https://drive.google.com/file/d/1hbF7fXfNRhAEs2JMQ1g1v9j6EAU7soWm/view?usp=drivesdk",
+    "linkedin": "https://www.linkedin.com/in/awadh-kishor-64a05345/",
+    "google_scholar": "https://scholar.google.co.in/citations?user=9kdkPCIAAAAJ&hl=en",
+    "personal_webpage": "",
+    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57212609756",
+    "vidwan": "",
+    "orcid": "https://orcid.org/my-orcid?orcid=0000-0003-2973-1280",
+    "is_retired": 0,
+    "retirement_date": null,
+    "is_deleted": 0
+  },
+  "about_me": [
+    {
+      "id": 20,
+      "email": "awadh.ch@nitp.ac.in",
+      "content": "I have completed my Ph.D. at the Indian Institute of Technology Guwahati (India) in 2022. I graduated in Chemical Engineering from the National Institute of Technology Srinagar (India) in 2012. After that, I immediately joined the National Institute of Technology Trichy (India) for my Master's in Chemical Engineering. In M.Tech, my specialization was Process Control & Instrumentation. \nCurrently, I am working as an Assistant Professor at the National Institute of Technology Patna.",
+      "created_at": "2025-02-14T09:45:29.000Z",
+      "updated_at": "2025-02-14T09:45:29.000Z"
+    }
+  ],
+  "education": [
+    {
+      "id": "96",
+      "email": "awadh.ch@nitp.ac.in",
+      "certification": "PhD",
+      "institution": "Indian Institute of Technology Guwahati",
+      "passing_year": "2022",
+      "specialization": "Chemical Engineering"
+    },
+    {
+      "id": "97",
+      "email": "awadh.ch@nitp.ac.in",
+      "certification": "M.Tech",
+      "institution": "National Institute of Technology Trichy",
+      "passing_year": "2014",
+      "specialization": "Process Control & Instrumentation"
+    },
+    {
+      "id": "98",
+      "email": "awadh.ch@nitp.ac.in",
+      "certification": "B.Tech",
+      "institution": "National Institute of Technology Srinagar",
+      "passing_year": "2012",
+      "specialization": "Chemical Engineering"
+    }
+  ],
+  "work_experience": [
+    {
+      "id": "1739526467937",
+      "email": "awadh.ch@nitp.ac.in",
+      "work_experiences": "Guest Faculty",
+      "institute": "Madan Mohan Malaviya University of Technology Gorakhpur",
+      "start_date": "2023-09-01T00:00:00.000Z",
+      "end_date": "2024-06-12"
+    },
+    {
+      "id": "1739526638469",
+      "email": "awadh.ch@nitp.ac.in",
+      "work_experiences": "Assistant Professor (Grade 2)",
+      "institute": "National Institute of Technology Patna",
+      "start_date": "2024-06-13T00:00:00.000Z",
+      "end_date": null
+    }
+  ],
+  "journal_papers": [
+    {
+      "id": "1739534571830",
+      "email": "awadh.ch@nitp.ac.in",
+      "authors": "Awadh Kishor Kumar, Pallab Ghosh",
+      "title": "Removal and Recovery of an Anionic Surfactant in the Presence of Alcohol by Foam Fractionation",
+      "journal_name": "Industrial & Engineering Chemistry Research",
+      "volume": "61",
+      "publication_year": 2022,
+      "pages": "7349-7360",
+      "journal_quartile": "Q1",
+      "publication_date": "2022-05-18T00:00:00.000Z",
+      "student_involved": 0,
+      "student_details": "",
+      "doi_url": "https://doi.org/10.1021/acs.iecr.2c00372",
+      "indexing": null,
+      "foreign_author_details": null,
+      "nationality_type": null,
+      "collaboraters": []
+    },
+    {
+      "id": "1739534156518",
+      "email": "awadh.ch@nitp.ac.in",
+      "authors": "Awadh Kishor Kumar, Pallab Ghosh",
+      "title": "Recovery of an anionic surfactant in the presence of benzene, toluene, and hexane by foam fractionation",
+      "journal_name": "International Journal of Environmental Science and Technology",
+      "volume": "19",
+      "publication_year": 2021,
+      "pages": "12345-12356",
+      "journal_quartile": "Q2",
+      "publication_date": "2021-11-16T00:00:00.000Z",
+      "student_involved": 0,
+      "student_details": "",
+      "doi_url": "https://doi.org/10.1007/s13762-021-03796-z",
+      "indexing": null,
+      "foreign_author_details": null,
+      "nationality_type": null,
+      "collaboraters": []
+    },
+    {
+      "id": "1739533354247",
+      "email": "awadh.ch@nitp.ac.in",
+      "authors": "Awadh Kishor Kumar, Neha Rawat, Pallab Ghosh",
+      "title": "Removal and recovery of a cationic surfactant from its aqueous solution by foam fractionation",
+      "journal_name": "Journal of Environmental Chemical Engineering",
+      "volume": "8",
+      "publication_year": 2020,
+      "pages": "103555",
+      "journal_quartile": "Q1",
+      "publication_date": "2020-04-01T00:00:00.000Z",
+      "student_involved": 0,
+      "student_details": "",
+      "doi_url": "https://doi.org/10.1016/j.jece.2019.103555",
+      "indexing": null,
+      "foreign_author_details": null,
+      "nationality_type": null,
+      "collaboraters": []
+    }
+  ],
+  "conference_papers": [],
+  "book_chapters": [
+    {
+      "id": "1768970861094",
+      "email": "awadh.ch@nitp.ac.in",
+      "authors": "Sunil Kumar Singh, Aniruddha Deb, B. Anil Kumar Naik, Awadh Kishor Kumar*",
+      "chapter_title": "Comprehensive Analysis of Micropollutants and Their Impact on Aquatic Ecosystems and Biodiversity",
+      "book_title": "Emerging Micropollutants: Status in the Environment and Management through Bioremediation",
+      "pages": "151\u2013189",
+      "publisher": "Springer Nature",
+      "isbn": "978-3-032-03530-1",
+      "year": 2025,
+      "scopus": "",
+      "doi": "10.1007/978-3-032-03530-1_7",
+      "collaboraters": []
+    },
+    {
+      "id": "1768971776469",
+      "email": "awadh.ch@nitp.ac.in",
+      "authors": "Aniruddha Deb, Kaniska Murmu, Sunil Kumar Singh, Awadh Kishor Kumar ",
+      "chapter_title": " Advancing Micropollutant Mitigation in Aquatic Systems: Strategies and Green Technology Solutions",
+      "book_title": "Emerging Micropollutants: Status in the Environment and Management through Bioremediation",
+      "pages": "347\u2013380",
+      "publisher": "Springer Nature",
+      "isbn": "978-3-032-03530-1",
+      "year": 2025,
+      "scopus": "",
+      "doi": "10.1007/978-3-032-03530-1_14",
+      "collaboraters": []
+    },
+    {
+      "id": "1769592518845",
+      "email": "awadh.ch@nitp.ac.in",
+      "authors": "Awadh Kishor Kumar and Banavath Anil Kumar Naik",
+      "chapter_title": "Emerging Opportunities and Threats in the Digital Revolution of the Biological Water Sector for Industry 5.0",
+      "book_title": "Digitalization of Biological Wastewater Treatment Plants Towards Industry 5.0",
+      "pages": "",
+      "publisher": "Elsevier",
+      "isbn": "9780443314247",
+      "year": 2025,
+      "scopus": "",
+      "doi": "",
+      "collaboraters": []
+    }
+  ],
+  "edited_books": [],
+  "textbooks": [],
+  "patents": [],
+  "sponsored_projects": [],
+  "consultancy_projects": [],
+  "project_supervision": [],
+  "phd_candidates": [],
+  "internships": [],
+  "teaching_engagement": [
+    {
+      "id": "1739527285859",
+      "email": "awadh.ch@nitp.ac.in",
+      "semester": "3",
+      "level": "UG",
+      "course_number": "CH39104",
+      "course_title": "Chemical Process Calculations",
+      "course_type": "Core",
+      "student_count": 8,
+      "lectures": 3,
+      "tutorials": 1,
+      "practicals": 0,
+      "total_theory": 44,
+      "lab_hours": 0,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1739799764132",
+      "email": "awadh.ch@nitp.ac.in",
+      "semester": "1",
+      "level": "UG",
+      "course_number": "CH15101",
+      "course_title": "Engineering Chemistry Lab",
+      "course_type": "Lab",
+      "student_count": 45,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 1,
+      "total_theory": 0,
+      "lab_hours": 16,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1767079059615",
+      "email": "awadh.ch@nitp.ac.in",
+      "semester": "4",
+      "level": "UG",
+      "course_number": "CH49105",
+      "course_title": "Material Science",
+      "course_type": "Core",
+      "student_count": 8,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 39,
+      "lab_hours": 0,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1767079625718",
+      "email": "awadh.ch@nitp.ac.in",
+      "semester": "7",
+      "level": "UG",
+      "course_number": "CH78101",
+      "course_title": "Polymer and Composite Materials",
+      "course_type": "Elective",
+      "student_count": 8,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 36,
+      "lab_hours": 0,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1767080441861",
+      "email": "awadh.ch@nitp.ac.in",
+      "semester": "5",
+      "level": "UG",
+      "course_number": "CHL59101",
+      "course_title": "Chemical Technology - I Lab",
+      "course_type": "Lab",
+      "student_count": 8,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 1,
+      "total_theory": 0,
+      "lab_hours": 20,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1767080852885",
+      "email": "awadh.ch@nitp.ac.in",
+      "semester": "1",
+      "level": "UG",
+      "course_number": "CH22101",
+      "course_title": "Engineering Chemistry Lab",
+      "course_type": "Lab",
+      "student_count": 16,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 1,
+      "total_theory": 0,
+      "lab_hours": 16,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769140906823",
+      "email": "awadh.ch@nitp.ac.in",
+      "semester": "3",
+      "level": "UG",
+      "course_number": "CH39104",
+      "course_title": " Chemical Process Calculations",
+      "course_type": "Core",
+      "student_count": 9,
+      "lectures": 3,
+      "tutorials": 1,
+      "practicals": 0,
+      "total_theory": 47,
+      "lab_hours": 0,
+      "years_offered": "2025"
+    }
+  ],
+  "workshops_conferences": [
+    {
+      "id": "1739529298865",
+      "email": "awadh.ch@nitp.ac.in",
+      "event_type": "International",
+      "role": "Organizer",
+      "event_name": "Frontiers in Nanomaterials Sciences: Aspects in Biotechnology and Chemical Engineering (FINS 2K24)",
+      "sponsored_by": "Ministry of Science and Technology, Board of Research in Nuclear Sciences, and Royal Society of Chemistry",
+      "start_date": "2024-12-21T00:00:00.000Z",
+      "end_date": "2024-12-23T00:00:00.000Z",
+      "participants_count": 160,
+      "collaboraters": []
+    },
+    {
+      "id": "1769079307250",
+      "email": "awadh.ch@nitp.ac.in",
+      "event_type": "Faculty Development Programme",
+      "role": "Coordinator",
+      "event_name": "Sustainable Energy Transition: Fuel Cell Technology Competing for Supremacy in Portable Electronics",
+      "sponsored_by": "The Ministry of Electronics and Information Technology, Government of India",
+      "start_date": "2025-08-18T00:00:00.000Z",
+      "end_date": "2025-08-28T00:00:00.000Z",
+      "participants_count": 65,
+      "collaboraters": [
+        "abhay.ch@nitp.ac.in",
+        "sanjeev.ch@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1769576564657",
+      "email": "awadh.ch@nitp.ac.in",
+      "event_type": "International",
+      "role": "Coordinator",
+      "event_name": "Hybrid composite material-based supercapacitors for next generation portable energy storage electronics",
+      "sponsored_by": "The Ministry of Electronics and Information Technology, Government of India",
+      "start_date": "2025-05-19T00:00:00.000Z",
+      "end_date": "2025-05-30T00:00:00.000Z",
+      "participants_count": 98,
+      "collaboraters": []
+    }
+  ],
+  "institute_activities": [
+    {
+      "id": "1765800272924",
+      "email": "awadh.ch@nitp.ac.in",
+      "role_position": "PI of Drama and Film Club",
+      "start_date": "2025-08-19T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    }
+  ],
+  "department_activities": [
+    {
+      "id": "1739528190778",
+      "email": "awadh.ch@nitp.ac.in",
+      "activity_description": "Time Table Coordinator",
+      "start_date": "2024-07-25T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1739528506986",
+      "email": "awadh.ch@nitp.ac.in",
+      "activity_description": "Ph.D. Coordinator",
+      "start_date": "2024-07-25T00:00:00.000Z",
+      "end_date": "2025-01-06",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1765428197663",
+      "email": "awadh.ch@nitp.ac.in",
+      "activity_description": "Academic Monitoring Coordinator",
+      "start_date": "2025-07-16T00:00:00.000Z",
+      "end_date": "2026-01-20 00:00:00",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769075630172",
+      "email": "awadh.ch@nitp.ac.in",
+      "activity_description": "UG Coordinator/ PG Coordinator",
+      "start_date": "2026-01-21T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769077209355",
+      "email": "awadh.ch@nitp.ac.in",
+      "activity_description": "Departmental Purchase Committee Member",
+      "start_date": "2025-05-09T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "1739527470899",
+      "email": "awadh.ch@nitp.ac.in",
+      "membership_id": " LM-73797",
+      "membership_society": "Indian Institute of Chemical Engineers (IIChE)",
+      "start": "2024-10-22T18:30:00.000Z",
+      "end": "Continue"
+    }
+  ],
+  "ipr": [],
+  "startups": [],
+  "conference_session_chairs": [],
+  "international_journal_reviewers": [],
+  "talks_and_lectures": [],
+  "honours_awards": [],
+  "special_lectures": [],
+  "visits_abroad": [],
+  "editorial_boards": [],
+  "mooc_courses": []
+}

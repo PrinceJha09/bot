@@ -1,0 +1,769 @@
+{
+  "profile": {
+    "id": 1008,
+    "name": "Ar. Abhishek Kumar Bittu",
+    "email": "abhishek.ar@nitp.ac.in",
+    "role": 3,
+    "department": "Architecture",
+    "designation": "Assistant Professor",
+    "ext_no": "8587820928",
+    "research_interest": "Architecture, Housing, Urban planning, Water supply and Sanitation, Sustainable Development",
+    "academic_responsibility": null,
+    "image": "https://drive.google.com/thumbnail?authuser=0&sz=w320&id=1YGpRu1c2xxtQRHDhgaI7bDY038d3AUYc",
+    "administration": null,
+    "cv": null,
+    "linkedin": null,
+    "google_scholar": null,
+    "personal_webpage": null,
+    "scopus": null,
+    "vidwan": null,
+    "orcid": null,
+    "is_retired": 0,
+    "retirement_date": null,
+    "is_deleted": 0
+  },
+  "about_me": [
+    {
+      "id": 82,
+      "email": "abhishek.ar@nitp.ac.in",
+      "content": "Architect and Urban Planner with a specialisation in Housing, offering nearly 11 years of comprehensive experience across teaching, research, and professional practice. Experienced in overseeing all phases of planning, design, and construction for various projects, including institutional, recreational, residential, and interior spaces. With seven years of experience in academia, I integrate practical knowledge into my teaching, equipping students with real-world insights essential for navigating industry demands. My research expertise further strengthens my ability to address urban planning complexities with innovative, research-informed approaches, contributing meaningfully to both practice and education. My academic background in architecture and urban planning, combined with substantial experience in both industry and academia, provides me with a strategic and holistic perspective on urban development and regional growth.",
+      "created_at": "2025-02-28T06:25:44.000Z",
+      "updated_at": "2025-08-30T08:53:00.000Z"
+    }
+  ],
+  "education": [
+    {
+      "id": "428",
+      "email": "abhishek.ar@nitp.ac.in",
+      "certification": "B.Arch",
+      "institution": "National Institute of Technology Patna",
+      "passing_year": "2011",
+      "specialization": "Architecture"
+    },
+    {
+      "id": "429",
+      "email": "abhishek.ar@nitp.ac.in",
+      "certification": "M.Plan",
+      "institution": "School of Planning Architecture Delhi",
+      "passing_year": "2017",
+      "specialization": "Housing"
+    }
+  ],
+  "work_experience": [
+    {
+      "id": "1740724075208",
+      "email": "abhishek.ar@nitp.ac.in",
+      "work_experiences": "Industrial Experience",
+      "institute": "Architect",
+      "start_date": "2011-08-01T00:00:00.000Z",
+      "end_date": "2013-09-04"
+    },
+    {
+      "id": "1740724188766",
+      "email": "abhishek.ar@nitp.ac.in",
+      "work_experiences": "Assistant Professor",
+      "institute": "Budha College  of Architecture  Karnal",
+      "start_date": "2014-03-01T00:00:00.000Z",
+      "end_date": "2014-05-31"
+    },
+    {
+      "id": "1740724257417",
+      "email": "abhishek.ar@nitp.ac.in",
+      "work_experiences": "Assistant Professor",
+      "institute": "Gateway College of Architecture and Design, Sonepat",
+      "start_date": "2014-06-24T00:00:00.000Z",
+      "end_date": "2015-06-30"
+    },
+    {
+      "id": "1740724423405",
+      "email": "abhishek.ar@nitp.ac.in",
+      "work_experiences": "Professional Experience",
+      "institute": "School of Planning Architecture Delhi",
+      "start_date": "2017-06-01T00:00:00.000Z",
+      "end_date": "2017-12-31"
+    },
+    {
+      "id": "1740724493446",
+      "email": "abhishek.ar@nitp.ac.in",
+      "work_experiences": "Professional Experience",
+      "institute": "School of Planning Architecture Delhi",
+      "start_date": "2018-01-05T00:00:00.000Z",
+      "end_date": "2019-09-16"
+    },
+    {
+      "id": "1740724535653",
+      "email": "abhishek.ar@nitp.ac.in",
+      "work_experiences": "Assistant Professor",
+      "institute": "National Institute of Technology Patna",
+      "start_date": "2020-01-27T00:00:00.000Z",
+      "end_date": null
+    }
+  ],
+  "journal_papers": [
+    {
+      "id": "1740735732067",
+      "email": "abhishek.ar@nitp.ac.in",
+      "authors": "Abhishek Kumar Bittu & Prof. Dr. P.S.N. Rao",
+      "title": "Urban Sanitation in Indian Cities: A Case Study of Patna",
+      "journal_name": "South Eastern European Journal of Public Health ",
+      "volume": "Volume XXV S2 2024 ",
+      "publication_year": 2024,
+      "pages": "411\u2013429",
+      "journal_quartile": "Q4",
+      "publication_date": "2024-12-05T00:00:00.000Z",
+      "student_involved": 0,
+      "student_details": "",
+      "doi_url": "",
+      "indexing": null,
+      "foreign_author_details": null,
+      "nationality_type": null,
+      "collaboraters": []
+    }
+  ],
+  "conference_papers": [
+    {
+      "id": "1740737760039",
+      "email": "abhishek.ar@nitp.ac.in",
+      "authors": "Pawan Prakash, Dr V.K Paul,  Abhishek Kumar Bittu",
+      "title": "Cost Benefit Ratio of Green Rating Initiative for Group Housing in NCR Delhi",
+      "conference_name": "International Conference on Climate Change, Cultural Heritage & Sustainable Habitat",
+      "location": "Patna Bihar India",
+      "conference_year": 2024,
+      "conference_type": null,
+      "pages": "50-51",
+      "indexing": "Other",
+      "foreign_author": "no",
+      "student_involved": "0",
+      "doi": "",
+      "student_name": null,
+      "student_roll_no": null,
+      "foreign_author_name": null,
+      "foreign_author_country_name": null,
+      "foreign_author_institute_name": null,
+      "collaboraters": []
+    },
+    {
+      "id": "1740737976180",
+      "email": "abhishek.ar@nitp.ac.in",
+      "authors": "Abhishek Kumar Bittu, Pradeep Kumar Kori",
+      "title": "Architectural and Cultural Significance of Sheetla Mata Temple at Agam Kuan, Patna ",
+      "conference_name": "International Conference of Religious Architecture",
+      "location": "Patna Bihar India",
+      "conference_year": 2024,
+      "conference_type": null,
+      "pages": "86",
+      "indexing": "Other",
+      "foreign_author": "no",
+      "student_involved": "0",
+      "doi": "",
+      "student_name": null,
+      "student_roll_no": null,
+      "foreign_author_name": null,
+      "foreign_author_country_name": null,
+      "foreign_author_institute_name": null,
+      "collaboraters": []
+    },
+    {
+      "id": "1769847995260",
+      "email": "abhishek.ar@nitp.ac.in",
+      "authors": "Ravikesh Kumar Sinha, Abhishek Kumar Bittu, Kamini Sinha",
+      "title": "A Sustainable Management of Construction  and Demolition Waste: A Pathway to  Resilient City.",
+      "conference_name": "International Conference on Urban Resilience and Sustainable Habitat",
+      "location": "Patna Bihar India",
+      "conference_year": 2025,
+      "conference_type": "International",
+      "pages": "158",
+      "indexing": "",
+      "foreign_author": "no",
+      "student_involved": "no",
+      "doi": "",
+      "student_name": "",
+      "student_roll_no": "",
+      "foreign_author_name": "",
+      "foreign_author_country_name": "",
+      "foreign_author_institute_name": "",
+      "collaboraters": [
+        "Dr. Kamini Sinha"
+      ]
+    },
+    {
+      "id": "1769848273771",
+      "email": "abhishek.ar@nitp.ac.in",
+      "authors": "Aadrika Prabhashakar, Abhishek Kumar Bittu, Ravish Kumar",
+      "title": "Rooted Modernism: Modernity that Remembers, Tradition that evolves ",
+      "conference_name": "International Conference on Urban Resilience and Sustainable Habitat",
+      "location": "Patna Bihar India",
+      "conference_year": 2025,
+      "conference_type": "International",
+      "pages": "129",
+      "indexing": "",
+      "foreign_author": "no",
+      "student_involved": "yes",
+      "doi": "",
+      "student_name": "Aadrika Prabhashakar ",
+      "student_roll_no": "",
+      "foreign_author_name": "",
+      "foreign_author_country_name": "",
+      "foreign_author_institute_name": "",
+      "collaboraters": [
+        "Dr. Ravish Kumar"
+      ]
+    }
+  ],
+  "book_chapters": [],
+  "edited_books": [
+    {
+      "id": "1769696065177",
+      "email": "shubham.ar@nitp.ac.in",
+      "title": " \"International Conference on \u201cUrban Resilience and Sustainable Architecture\u201d- Book of Abstract",
+      "editors": "Fulena Rajak, Ajay Kumar, Bijay Kumar Das, Ravish Kumar, Kranti Kumar Maurya, Sandeep Kumar, Shubham Meena, Abhishek Kumar Bittu, Preksha Gupta.",
+      "publisher": "Department of Architecture and Planning, National Institute of Technology Patna",
+      "isbn": "ISBN: 978-935469797-5",
+      "year": 2025,
+      "scopus": "",
+      "doi": "",
+      "collaboraters": [
+        "sandeep.ar@nitp.ac.in",
+        "kranti.ar@nitp.ac.in",
+        "bijay@nitp.ac.in",
+        "abhishek.ar@nitp.ac.in",
+        "fulenarajak@nitp.ac.in"
+      ]
+    }
+  ],
+  "textbooks": [],
+  "patents": [],
+  "sponsored_projects": [],
+  "consultancy_projects": [
+    {
+      "id": "1769612561291",
+      "email": "anjalisharma@nitp.ac.in",
+      "project_title": "Site Management Plan for Excavated Remains, Nalanda, Bihar",
+      "funding_agency": "Archaeological Survey of India, Patna Circle",
+      "financial_outlay": "499000.00",
+      "start_date": "2025-11-19T00:00:00.000Z",
+      "period_months": 2,
+      "investigators": "Dr. Anjali Sharma, Dr. Ravish Kumar, Ar. Abhishek Bittu, Dr. Supriya Kumari.",
+      "status": "Ongoing",
+      "role": "Principal Investigator",
+      "collaboraters": [
+        "ravish@nitp.ac.in",
+        "abhishek.ar@nitp.ac.in",
+        "supriya.km24@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1769848914110",
+      "email": "abhishek.ar@nitp.ac.in",
+      "project_title": "Structural Stability test of LED Sign Board ",
+      "funding_agency": "Reserve Bank of India",
+      "financial_outlay": "38350.00",
+      "start_date": "2025-06-02T00:00:00.000Z",
+      "period_months": 5,
+      "investigators": "Dr. Kamini Sinha, Dr. Sanjay Kumar, Ar. Abhishek Kumar Bittu",
+      "status": "Completed",
+      "role": "Co Principal Investigator",
+      "collaboraters": [
+        "Dr. Kamini Sinha"
+      ]
+    },
+    {
+      "id": "1769849511897",
+      "email": "abhishek.ar@nitp.ac.in",
+      "project_title": "Consultancy Services for assessment on Structural and Architectural consultancy for renovation of Second Floor of Bank's Main Office Premises at South Gandhi Maidan Patna",
+      "funding_agency": "Reserve Bank of India",
+      "financial_outlay": "97500.00",
+      "start_date": "2025-04-25T00:00:00.000Z",
+      "period_months": 4,
+      "investigators": "Dr. Kamini Sinha, Dr. Sanjay Kumar, Dr. S.S. Choudhary, Ar. Abhishek Kumar Bittu",
+      "status": "Completed",
+      "role": "Co Principal Investigator",
+      "collaboraters": [
+        "Dr.Kamini Sinha"
+      ]
+    }
+  ],
+  "project_supervision": [
+    {
+      "id": "1740738945677",
+      "email": "abhishek.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "All India Institute of Medical Science at Darbhanga , Bihar India",
+      "student_details": "Aayush Kuamr-1905002",
+      "internal_supervisors": "Abhishek Kumar Bittu",
+      "external_supervisors": "",
+      "start_date": "2023-12-31",
+      "end_date": "2024-05-09T18:30:00.000Z"
+    },
+    {
+      "id": "1740739036878",
+      "email": "abhishek.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "Munger University, Munger, Bihar",
+      "student_details": "Badal Kumar-1905005",
+      "internal_supervisors": "Abhishek Kumar Bittu",
+      "external_supervisors": "",
+      "start_date": "2023-12-31",
+      "end_date": "2024-05-09T18:30:00.000Z"
+    },
+    {
+      "id": "1740739118880",
+      "email": "abhishek.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "World Trade Center at Kolkata, West Bengal, India",
+      "student_details": "Anisha Khan- 1905026",
+      "internal_supervisors": "Abhishek Kumar Bittu",
+      "external_supervisors": "",
+      "start_date": "2023-12-31",
+      "end_date": "2024-05-09T18:30:00.000Z"
+    },
+    {
+      "id": "1740739201698",
+      "email": "abhishek.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "The Line of Goodwill, Aurovilla",
+      "student_details": "Vikash Kumar-1905015",
+      "internal_supervisors": "Abhishek Kumar Bittu",
+      "external_supervisors": "",
+      "start_date": "2023-12-31",
+      "end_date": "2024-05-09T18:30:00.000Z"
+    },
+    {
+      "id": "1740739376669",
+      "email": "abhishek.ar@nitp.ac.in",
+      "category": "M.Arch",
+      "project_title": "The Traditional Community housing system of Mizo",
+      "student_details": "Lalzampuii-2245006",
+      "internal_supervisors": "Abhishek Kumar Bittu",
+      "external_supervisors": "",
+      "start_date": "2023-12-31",
+      "end_date": "2024-05-10T18:30:00.000Z"
+    },
+    {
+      "id": "1769773866970",
+      "email": "abhishek.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "Potential Models for Rehabilitation of people of Hilly Regions facing Natural Disasters",
+      "student_details": "Devang Negi - 2005019",
+      "internal_supervisors": "Abhishek Kumar Bittu",
+      "external_supervisors": "",
+      "start_date": "2024-12-31",
+      "end_date": "2025-05-12T18:30:00.000Z"
+    },
+    {
+      "id": "1769774008884",
+      "email": "abhishek.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "The Edge, Gurgaon, Haryana, India",
+      "student_details": "Pritam Kumar Bhowmick - 2005022",
+      "internal_supervisors": "Abhishek Kumar Bittu",
+      "external_supervisors": "",
+      "start_date": "2024-12-31",
+      "end_date": "2025-05-12T18:30:00.000Z"
+    },
+    {
+      "id": "1769774131530",
+      "email": "abhishek.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "Mahila Swabiman Battalion Training Center, Valmiki Nagar, West Champaran, Bihar",
+      "student_details": "Anand Setu - 2005021",
+      "internal_supervisors": "Abhishek Kumar Bittu",
+      "external_supervisors": "",
+      "start_date": "2024-12-31",
+      "end_date": "2025-05-13T18:30:00.000Z"
+    },
+    {
+      "id": "1769774307661",
+      "email": "abhishek.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "Interstate Bus Terminus as a Multi Modal Transit Hub -ISBT Sarai Kalekhan ",
+      "student_details": "Dhiraj Kumar Tejasvi - 2005020",
+      "internal_supervisors": "Abhishek Kumar Bittu",
+      "external_supervisors": "",
+      "start_date": "2024-12-31",
+      "end_date": "2025-05-13T18:30:00.000Z"
+    },
+    {
+      "id": "1769847216743",
+      "email": "abhishek.ar@nitp.ac.in",
+      "category": "MURP",
+      "project_title": "Revitalization of the Historic Core of Patna: Balancing Heritage, Liveability, and Sustainable Urban Development.",
+      "student_details": "Ravikesh Kumar Sinha - 2430006",
+      "internal_supervisors": "Abhishek Kumar Bittu",
+      "external_supervisors": "",
+      "start_date": "2025-07-15",
+      "end_date": "Continue"
+    }
+  ],
+  "phd_candidates": [],
+  "internships": [],
+  "teaching_engagement": [
+    {
+      "id": "1740728751431",
+      "email": "abhishek.ar@nitp.ac.in",
+      "semester": "2",
+      "level": "UG",
+      "course_number": "AR21120",
+      "course_title": "Computer Application in Architecture I ",
+      "course_type": "Both",
+      "student_count": 41,
+      "lectures": 1,
+      "tutorials": 0,
+      "practicals": 4,
+      "total_theory": 12,
+      "lab_hours": 96,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740728973838",
+      "email": "abhishek.ar@nitp.ac.in",
+      "semester": "2",
+      "level": "UG",
+      "course_number": "EAA21101",
+      "course_title": "EAA I Innovative Project",
+      "course_type": "Lab",
+      "student_count": 41,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 0,
+      "lab_hours": 48,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740729362438",
+      "email": "abhishek.ar@nitp.ac.in",
+      "semester": "5",
+      "level": "UG",
+      "course_number": "AR51134",
+      "course_title": "Architectural Design and Field Study IV",
+      "course_type": "Both",
+      "student_count": 41,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 6,
+      "total_theory": 36,
+      "lab_hours": 72,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740729533465",
+      "email": "abhishek.ar@nitp.ac.in",
+      "semester": "7",
+      "level": "UG",
+      "course_number": "AR71134",
+      "course_title": "Housing",
+      "course_type": "Theory",
+      "student_count": 45,
+      "lectures": 2,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 24,
+      "lab_hours": 0,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740729764043",
+      "email": "abhishek.ar@nitp.ac.in",
+      "semester": "3",
+      "level": "UG",
+      "course_number": "AR31124",
+      "course_title": "Computer Application in Architecture II",
+      "course_type": "Lab",
+      "student_count": 41,
+      "lectures": 1,
+      "tutorials": 0,
+      "practicals": 4,
+      "total_theory": 0,
+      "lab_hours": 48,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740730008587",
+      "email": "abhishek.ar@nitp.ac.in",
+      "semester": "1",
+      "level": "PG",
+      "course_number": "EAA00102/EAA00103",
+      "course_title": "EAA- Sports/ Innovation Projects/NCC",
+      "course_type": "Lab",
+      "student_count": 7,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 0,
+      "lab_hours": 24,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1756544131594",
+      "email": "abhishek.ar@nitp.ac.in",
+      "semester": "7",
+      "level": "UG",
+      "course_number": "AR71147",
+      "course_title": "City Planning and Housing",
+      "course_type": "Both",
+      "student_count": 45,
+      "lectures": 2,
+      "tutorials": 0,
+      "practicals": 4,
+      "total_theory": 28,
+      "lab_hours": 28,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1756544237217",
+      "email": "abhishek.ar@nitp.ac.in",
+      "semester": "3",
+      "level": "UG",
+      "course_number": "AR31122",
+      "course_title": "Architectural Design and Field Study II",
+      "course_type": "Both",
+      "student_count": 30,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 6,
+      "total_theory": 0,
+      "lab_hours": 42,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1756544326017",
+      "email": "abhishek.ar@nitp.ac.in",
+      "semester": "1",
+      "level": "PhD",
+      "course_number": "AR300115",
+      "course_title": "Advance Housing and Community Planning",
+      "course_type": "Theory",
+      "student_count": 5,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 42,
+      "lab_hours": 0,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769771764635",
+      "email": "abhishek.ar@nitp.ac.in",
+      "semester": "2",
+      "level": "UG",
+      "course_number": "AR21120",
+      "course_title": "Computer Application in Architecture I ",
+      "course_type": "Lab",
+      "student_count": 30,
+      "lectures": 1,
+      "tutorials": 0,
+      "practicals": 4,
+      "total_theory": 14,
+      "lab_hours": 112,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769772132607",
+      "email": "abhishek.ar@nitp.ac.in",
+      "semester": "6",
+      "level": "UG",
+      "course_number": "AR61139",
+      "course_title": "Advance Building Construction",
+      "course_type": "Core",
+      "student_count": 40,
+      "lectures": 1,
+      "tutorials": 0,
+      "practicals": 4,
+      "total_theory": 0,
+      "lab_hours": 56,
+      "years_offered": "2025"
+    }
+  ],
+  "workshops_conferences": [
+    {
+      "id": "1740736181394",
+      "email": "abhishek.ar@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Coordinator",
+      "event_name": "Housing",
+      "sponsored_by": "NIT Patna",
+      "start_date": "2024-08-05T00:00:00.000Z",
+      "end_date": "2024-08-09T00:00:00.000Z",
+      "participants_count": 86,
+      "collaboraters": []
+    },
+    {
+      "id": "1740736338347",
+      "email": "abhishek.ar@nitp.ac.in",
+      "event_type": "International",
+      "role": "Convenor",
+      "event_name": "Climate Change, Cultural Heritage, and Sustainable Habitat ",
+      "sponsored_by": "NIT Patna and IIA Bihar Chapter",
+      "start_date": "2024-02-17T00:00:00.000Z",
+      "end_date": "2024-02-18T00:00:00.000Z",
+      "participants_count": 72,
+      "collaboraters": []
+    },
+    {
+      "id": "1769731196686",
+      "email": "shailendra@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Coordinator",
+      "event_name": "Planning for Heat Resilience",
+      "sponsored_by": "USIEF and NIT Patna",
+      "start_date": "2025-11-17T00:00:00.000Z",
+      "end_date": "2025-11-21T00:00:00.000Z",
+      "participants_count": 60,
+      "collaboraters": [
+        "abhishek.ar@nitp.ac.in",
+        "preksha.ar@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1769753117160",
+      "email": "shubham.ar@nitp.ac.in",
+      "event_type": "Conference",
+      "role": "Secretary",
+      "event_name": "International Conference on Urban Resilience and Sustainable Architecture (URSA 2025)",
+      "sponsored_by": "Bureau of Indian Standards",
+      "start_date": "2025-11-15T00:00:00.000Z",
+      "end_date": "2025-11-16T00:00:00.000Z",
+      "participants_count": 177,
+      "collaboraters": [
+        "bijay@nitp.ac.in",
+        "fulenarajak@nitp.ac.in",
+        "abhishek.ar@nitp.ac.in",
+        "kranti.ar@nitp.ac.in",
+        "sandeep.ar@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1769850121078",
+      "email": "abhishek.ar@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Coordinator",
+      "event_name": "GIAN Course on Achieving Urban Regeneration While Maintaining Regional Identity Through Urban Conservation",
+      "sponsored_by": "Ministry of Education, Government of India",
+      "start_date": "2025-12-16T00:00:00.000Z",
+      "end_date": "2025-12-20T00:00:00.000Z",
+      "participants_count": 65,
+      "collaboraters": []
+    },
+    {
+      "id": "1769850389406",
+      "email": "abhishek.ar@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Coordinator",
+      "event_name": "Sustainable Urbanism",
+      "sponsored_by": "Ministry of Education, Government of India",
+      "start_date": "2025-05-19T00:00:00.000Z",
+      "end_date": "2025-05-30T00:00:00.000Z",
+      "participants_count": 40,
+      "collaboraters": []
+    },
+    {
+      "id": "1769850428042",
+      "email": "abhishek.ar@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Coordinator",
+      "event_name": "Sustainable Urbanism",
+      "sponsored_by": "Ministry of Education, Government of India",
+      "start_date": "2025-05-19T00:00:00.000Z",
+      "end_date": "2025-05-30T00:00:00.000Z",
+      "participants_count": 40,
+      "collaboraters": []
+    }
+  ],
+  "institute_activities": [
+    {
+      "id": "1740736556827",
+      "email": "abhishek.ar@nitp.ac.in",
+      "role_position": "Co-Convenor of Media & Publication Sub-Committee",
+      "start_date": "2024-12-28T00:00:00.000Z",
+      "end_date": "2024-12-28 00:00:00",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1740738110568",
+      "email": "abhishek.ar@nitp.ac.in",
+      "role_position": "Member of Alumni Meet Committee",
+      "start_date": "2024-12-16T00:00:00.000Z",
+      "end_date": "2024-12-29 00:00:00",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1769850773473",
+      "email": "abhishek.ar@nitp.ac.in",
+      "role_position": "Secretary - Fixed asset Verification committee ",
+      "start_date": "2025-05-15T00:00:00.000Z",
+      "end_date": "2025-08-08 00:00:00",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769850936344",
+      "email": "abhishek.ar@nitp.ac.in",
+      "role_position": "Co-Convenor of Media & Publication Sub-Committee",
+      "start_date": "2025-12-08T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    }
+  ],
+  "department_activities": [
+    {
+      "id": "1740737204564",
+      "email": "abhishek.ar@nitp.ac.in",
+      "activity_description": "Examination Coordinator",
+      "start_date": "2024-06-14T00:00:00.000Z",
+      "end_date": "2024-12-31 00:00:00",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1740737431672",
+      "email": "abhishek.ar@nitp.ac.in",
+      "activity_description": " Academic Audit Coordinator",
+      "start_date": "2023-08-23T00:00:00.000Z",
+      "end_date": "2024-06-13 00:00:00",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1769850984083",
+      "email": "abhishek.ar@nitp.ac.in",
+      "activity_description": "Examination Coordinator",
+      "start_date": "2025-01-06T00:00:00.000Z",
+      "end_date": "2025-07-22 00:00:00",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769857247142",
+      "email": "abhishek.ar@nitp.ac.in",
+      "activity_description": "Examination Coordinator",
+      "start_date": "2025-07-23T00:00:00.000Z",
+      "end_date": "2025-12-23 00:00:00",
+      "institute_name": "National Institute of Technology Patna"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "1740730198297",
+      "email": "abhishek.ar@nitp.ac.in",
+      "membership_id": "CA/2013/59490",
+      "membership_society": "Council of Architecture",
+      "start": "2013-04-21T18:30:00.000Z",
+      "end": "Continue"
+    },
+    {
+      "id": "1740730308026",
+      "email": "abhishek.ar@nitp.ac.in",
+      "membership_id": "2019-107",
+      "membership_society": "ITPI",
+      "start": "2019-07-31T18:30:00.000Z",
+      "end": "Continue"
+    }
+  ],
+  "ipr": [],
+  "startups": [],
+  "conference_session_chairs": [],
+  "international_journal_reviewers": [],
+  "talks_and_lectures": [],
+  "honours_awards": [],
+  "special_lectures": [],
+  "visits_abroad": [],
+  "editorial_boards": [],
+  "mooc_courses": []
+}

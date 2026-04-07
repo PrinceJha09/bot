@@ -1,0 +1,812 @@
+{
+  "profile": {
+    "id": 1154,
+    "name": "Dr. Richa Agrawal",
+    "email": "richa.ec@nitp.ac.in",
+    "role": 3,
+    "department": "Electronics and Communication Engineering",
+    "designation": "Assistant Professor",
+    "ext_no": "09559090527",
+    "research_interest": "Wireless Ad-Hoc and Sensor Networks, Network Routing Protocols and Security, Internet of Things, Quantum Computing, Post Quantum Cryptography, UAV Communications",
+    "academic_responsibility": null,
+    "image": "https://drive.google.com/thumbnail?authuser=0&sz=w320&id=17U1IpgsXs-Ir--BiEprYqDVjd6nThWhz",
+    "administration": null,
+    "cv": null,
+    "linkedin": "",
+    "google_scholar": "https://scholar.google.com/citations?user=tvCE1foAAAAJ&hl=en",
+    "personal_webpage": "",
+    "scopus": "",
+    "vidwan": "",
+    "orcid": "0009-0008-8560-6576",
+    "is_retired": 0,
+    "retirement_date": null,
+    "is_deleted": 0
+  },
+  "about_me": [],
+  "education": [
+    {
+      "id": "326",
+      "email": "richa.ec@nitp.ac.in",
+      "certification": "PhD",
+      "institution": "Motilal Nehru National Institute of Technology Allahabad",
+      "passing_year": "2015",
+      "specialization": "Mobile Ad-Hoc Network Security"
+    },
+    {
+      "id": "327",
+      "email": "richa.ec@nitp.ac.in",
+      "certification": "M.Tech",
+      "institution": "J. K. Institute, University of Allahabad",
+      "passing_year": "2008",
+      "specialization": "Communication Systems"
+    },
+    {
+      "id": "328",
+      "email": "richa.ec@nitp.ac.in",
+      "certification": "B.Tech",
+      "institution": "J. K. Institute, University of Allahabad",
+      "passing_year": "2006",
+      "specialization": "Electronics and Communication Engineering"
+    },
+    {
+      "id": "329",
+      "email": "richa.ec@nitp.ac.in",
+      "certification": "BSc",
+      "institution": "University of Allahabad",
+      "passing_year": "2003",
+      "specialization": "Physics, Chemistry, Mathematics"
+    }
+  ],
+  "work_experience": [
+    {
+      "id": "1740561642541",
+      "email": "richa.ec@nitp.ac.in",
+      "work_experiences": "Assistant Professor",
+      "institute": "National Institute of Technology Patna",
+      "start_date": "2020-01-29T00:00:00.000Z",
+      "end_date": null
+    },
+    {
+      "id": "1740561755616",
+      "email": "richa.ec@nitp.ac.in",
+      "work_experiences": "Temporary Faculty",
+      "institute": "Motilal Nehru National Institute of Technology Allahabad",
+      "start_date": "2015-07-19T00:00:00.000Z",
+      "end_date": "2020-01-28"
+    },
+    {
+      "id": "1740561884320",
+      "email": "richa.ec@nitp.ac.in",
+      "work_experiences": "Lecturer",
+      "institute": "LDC Institute of Technology and Management",
+      "start_date": "2009-01-01T00:00:00.000Z",
+      "end_date": "2009-07-31"
+    }
+  ],
+  "journal_papers": [
+    {
+      "id": "1769768856099",
+      "email": "richa.ec@nitp.ac.in",
+      "authors": "A. Agrawal, R. Agrawal, and A. Kumar",
+      "title": "Design of Manifolds Learning-Aided SCMA-OTFS with Index Modulation for Coordinated Multi-point Vehicular Communication Systems",
+      "journal_name": " International Journal of Communication Systems, Willy",
+      "volume": "",
+      "publication_year": 2025,
+      "pages": "",
+      "journal_quartile": "Q2",
+      "publication_date": "2025-12-15T00:00:00.000Z",
+      "student_involved": 1,
+      "student_details": "A. Kumar - 235EC015",
+      "doi_url": "",
+      "indexing": "SCIE",
+      "foreign_author_details": "",
+      "nationality_type": "International",
+      "collaboraters": []
+    },
+    {
+      "id": "1769769072091",
+      "email": "richa.ec@nitp.ac.in",
+      "authors": "R. Kumar, R. Agrawal, and V. K. Jagdeesh",
+      "title": "Ergodic Secracy Capacity Analysis of Intelligent Reflecting Surface-Aided Vehicular Communication Systems with Dynamic Eavesdropping",
+      "journal_name": "Wireless Personal Communications, Springer",
+      "volume": "",
+      "publication_year": 2025,
+      "pages": "",
+      "journal_quartile": "Q2",
+      "publication_date": "2025-11-30T00:00:00.000Z",
+      "student_involved": 1,
+      "student_details": "R. Kumar - 215EC012",
+      "doi_url": "",
+      "indexing": "SCIE",
+      "foreign_author_details": "",
+      "nationality_type": "International",
+      "collaboraters": []
+    },
+    {
+      "id": "1769774752847",
+      "email": "richa.ec@nitp.ac.in",
+      "authors": "V. Pamarthi, and R. Agrawal",
+      "title": "Obstacle avoidance for UAV Path Planning using Hybrid Motion Planning algorithm",
+      "journal_name": "Telecommunication Systems, Elsevier",
+      "volume": "",
+      "publication_year": 2025,
+      "pages": "",
+      "journal_quartile": "Q2",
+      "publication_date": "2025-01-30T00:00:00.000Z",
+      "student_involved": 1,
+      "student_details": "V. Pamarthi - 205EC072",
+      "doi_url": "",
+      "indexing": "SCIE",
+      "foreign_author_details": "",
+      "nationality_type": "International",
+      "collaboraters": []
+    }
+  ],
+  "conference_papers": [
+    {
+      "id": "1769769224483",
+      "email": "richa.ec@nitp.ac.in",
+      "authors": "S. Kumar and R. Agrawal",
+      "title": "Energy-Aware Cluster-Based Routing in IoT-Driven Next-Generation Wireless Sensor Networks",
+      "conference_name": "Optical & Wireless Technologies 2025 (OWT-2025)",
+      "location": "NIT Goa",
+      "conference_year": 2025,
+      "conference_type": "International",
+      "pages": "",
+      "indexing": "Web of Science",
+      "foreign_author": "no",
+      "student_involved": "yes",
+      "doi": "",
+      "student_name": "S. Kumar",
+      "student_roll_no": "195EC30",
+      "foreign_author_name": "",
+      "foreign_author_country_name": "",
+      "foreign_author_institute_name": "",
+      "collaboraters": []
+    }
+  ],
+  "book_chapters": [],
+  "edited_books": [],
+  "textbooks": [],
+  "patents": [
+    {
+      "id": "1769768526290",
+      "email": "richa.ec@nitp.ac.in",
+      "title": "A VARIATIONAL OPTIMIZATION BASED PANSHARPENING SYSTEM FOR SATELLITE IMAGES",
+      "type": "Patent",
+      "registration_date": "2026-01-09T00:00:00.000Z",
+      "publication_date": "2026-01-23T00:00:00.000Z",
+      "grant_date": null,
+      "grant_no": "",
+      "applicant_name": "National Institute of Technology Patna",
+      "inventors": "Richa Agrawal, Yarlagadda Ramakrishna"
+    }
+  ],
+  "sponsored_projects": [],
+  "consultancy_projects": [],
+  "project_supervision": [],
+  "phd_candidates": [
+    {
+      "id": "1741627730914",
+      "email": "richa.ec@nitp.ac.in",
+      "student_name": "Sanjeev Kumar",
+      "roll_no": "195EC030",
+      "registration_year": 2019,
+      "registration_date": null,
+      "registration_type": "Full Time",
+      "research_area": "BIO-INSPIRED ENERGY-EFFICIENT ROUTING IN WIRELESS SENSOR NETWORKS",
+      "other_supervisors": "none",
+      "current_status": "Awarded",
+      "completion_year": "2024-03-24",
+      "supervisor_type": "Supervisor"
+    },
+    {
+      "id": "1741628096213",
+      "email": "richa.ec@nitp.ac.in",
+      "student_name": "PAMARTHI VENKATASIVARAMBABU",
+      "roll_no": "205EC072",
+      "registration_year": 2020,
+      "registration_date": null,
+      "registration_type": "Part Time",
+      "research_area": "UNMANNED AERIAL VEHICLE PATH PLANNING AND ROUTE OPTIMIZATION TECHNIQUES",
+      "other_supervisors": "None",
+      "current_status": "Awarded",
+      "completion_year": "2024-11-23",
+      "supervisor_type": "Supervisor"
+    }
+  ],
+  "internships": [],
+  "teaching_engagement": [
+    {
+      "id": "1740562718575",
+      "email": "richa.ec@nitp.ac.in",
+      "semester": "6",
+      "level": "UG",
+      "course_number": "EC65101",
+      "course_title": "Wireless Communication",
+      "course_type": "Core",
+      "student_count": 90,
+      "lectures": 3,
+      "tutorials": -2,
+      "practicals": 2,
+      "total_theory": 3,
+      "lab_hours": 4,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1740562861748",
+      "email": "richa.ec@nitp.ac.in",
+      "semester": "5",
+      "level": "UG",
+      "course_number": "EC05101",
+      "course_title": "Communication Systems",
+      "course_type": "Elective",
+      "student_count": 99,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 3,
+      "total_theory": 3,
+      "lab_hours": 6,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740563069000",
+      "email": "richa.ec@nitp.ac.in",
+      "semester": "2",
+      "level": "UG",
+      "course_number": "EC25102",
+      "course_title": "Fundamentals of Communication Engineering",
+      "course_type": "Core",
+      "student_count": 97,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 3,
+      "total_theory": 3,
+      "lab_hours": 6,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740563569827",
+      "email": "richa.ec@nitp.ac.in",
+      "semester": "7",
+      "level": "UG",
+      "course_number": "EC7506",
+      "course_title": "Wireless Communication",
+      "course_type": "Core",
+      "student_count": 85,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 3,
+      "lab_hours": 6,
+      "years_offered": "2023"
+    },
+    {
+      "id": "1740563858718",
+      "email": "richa.ec@nitp.ac.in",
+      "semester": "7",
+      "level": "UG",
+      "course_number": "EC7541",
+      "course_title": "Network Security",
+      "course_type": "Elective",
+      "student_count": 76,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 3,
+      "lab_hours": 2,
+      "years_offered": "2023"
+    },
+    {
+      "id": "1740565746592",
+      "email": "richa.ec@nitp.ac.in",
+      "semester": "2",
+      "level": "PG",
+      "course_number": "EC290253",
+      "course_title": "Data Communication and Networks",
+      "course_type": "Core",
+      "student_count": 22,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 1,
+      "total_theory": 3,
+      "lab_hours": 3,
+      "years_offered": "2023"
+    },
+    {
+      "id": "1740570526360",
+      "email": "richa.ec@nitp.ac.in",
+      "semester": "5",
+      "level": "UG",
+      "course_number": "OE 5103",
+      "course_title": "Communication Systems",
+      "course_type": "Elective",
+      "student_count": 87,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 3,
+      "lab_hours": 0,
+      "years_offered": "2022"
+    },
+    {
+      "id": "1740570704332",
+      "email": "richa.ec@nitp.ac.in",
+      "semester": "1",
+      "level": "PG",
+      "course_number": "EC290142",
+      "course_title": "Advanced Digital Communication Techniques",
+      "course_type": "Core",
+      "student_count": 20,
+      "lectures": 2,
+      "tutorials": 0,
+      "practicals": 1,
+      "total_theory": 3,
+      "lab_hours": 1,
+      "years_offered": "2022"
+    },
+    {
+      "id": "1740571223683",
+      "email": "richa.ec@nitp.ac.in",
+      "semester": "4",
+      "level": "UG",
+      "course_number": "EC4502",
+      "course_title": "Communication engineering",
+      "course_type": "Core",
+      "student_count": 88,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 1,
+      "total_theory": 3,
+      "lab_hours": 3,
+      "years_offered": "2022"
+    },
+    {
+      "id": "1740572081561",
+      "email": "richa.ec@nitp.ac.in",
+      "semester": "5",
+      "level": "UG",
+      "course_number": "EC5502 and ECL5502",
+      "course_title": "Advanced Communication Engineering",
+      "course_type": "Core",
+      "student_count": 72,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 3,
+      "lab_hours": 6,
+      "years_offered": "2021"
+    },
+    {
+      "id": "1740572404646",
+      "email": "richa.ec@nitp.ac.in",
+      "semester": "6",
+      "level": "UG",
+      "course_number": "EC6501",
+      "course_title": "digital Signal Processing",
+      "course_type": "Core",
+      "student_count": 78,
+      "lectures": 4,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 4,
+      "lab_hours": 6,
+      "years_offered": "2021"
+    },
+    {
+      "id": "1740572763419",
+      "email": "richa.ec@nitp.ac.in",
+      "semester": "5",
+      "level": "UG",
+      "course_number": "EC5502 and ECL5502",
+      "course_title": "Advanced Communication Engineering",
+      "course_type": "Core",
+      "student_count": 124,
+      "lectures": 6,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 6,
+      "lab_hours": 6,
+      "years_offered": "2020"
+    },
+    {
+      "id": "1740572962031",
+      "email": "richa.ec@nitp.ac.in",
+      "semester": "6",
+      "level": "UG",
+      "course_number": "6EC149",
+      "course_title": "Communication Network",
+      "course_type": "Elective",
+      "student_count": 36,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 3,
+      "lab_hours": 6,
+      "years_offered": "2020"
+    },
+    {
+      "id": "1769767542210",
+      "email": "richa.ec@nitp.ac.in",
+      "semester": "5",
+      "level": "UG",
+      "course_number": "OE05101",
+      "course_title": "Communication System",
+      "course_type": "Elective",
+      "student_count": 98,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 42,
+      "lab_hours": 0,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769767843306",
+      "email": "richa.ec@nitp.ac.in",
+      "semester": "1",
+      "level": "PG",
+      "course_number": "EC012902",
+      "course_title": "Advanced Wireless Communication",
+      "course_type": "Core",
+      "student_count": 6,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 36,
+      "lab_hours": 24,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769768003162",
+      "email": "richa.ec@nitp.ac.in",
+      "semester": "1",
+      "level": "PG",
+      "course_number": "EC012902",
+      "course_title": "EAA Sports/NCC/Innovative Projects",
+      "course_type": "Lab",
+      "student_count": 6,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 0,
+      "lab_hours": 24,
+      "years_offered": "2025"
+    }
+  ],
+  "workshops_conferences": [
+    {
+      "id": "1768817647256",
+      "email": "sahana@nitp.ac.in",
+      "event_type": "Faculty Development Programme",
+      "role": "Coordinator",
+      "event_name": "Quantum Communication ",
+      "sponsored_by": "Electronics & ICT Academy Phase II , Ministry of Electronics & Information Technology ",
+      "start_date": "2025-08-18T00:00:00.000Z",
+      "end_date": "2025-09-09T00:00:00.000Z",
+      "participants_count": 52,
+      "collaboraters": [
+        "richa.ec@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1769347110971",
+      "email": "bsd.ce@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Coordinator",
+      "event_name": "Two Day HIGH END CBDE PEDAGOGY WORKSHOP",
+      "sponsored_by": "Ministry of Education",
+      "start_date": "2025-03-21T00:00:00.000Z",
+      "end_date": "2025-03-22T00:00:00.000Z",
+      "participants_count": 48,
+      "collaboraters": [
+        "richa.ec@nitp.ac.in",
+        "meenap.ec@nitp.ac.in",
+        "bharat@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1769347186836",
+      "email": "bsd.ce@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Coordinator",
+      "event_name": "Two Day HIGH END CBDE PEDAGOGY WORKSHOP",
+      "sponsored_by": "Ministry of Education",
+      "start_date": "2025-10-10T00:00:00.000Z",
+      "end_date": "2025-10-11T00:00:00.000Z",
+      "participants_count": 45,
+      "collaboraters": [
+        "bharat@nitp.ac.in",
+        "meenap.ec@nitp.ac.in",
+        "richa.ec@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1769501332491",
+      "email": "bharat@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Coordinator",
+      "event_name": "Design Exploration Workshop on Problem Identification",
+      "sponsored_by": "Ministry of Education",
+      "start_date": "2025-08-23T00:00:00.000Z",
+      "end_date": "2025-08-23T00:00:00.000Z",
+      "participants_count": 50,
+      "collaboraters": [
+        "bsd.ce@nitp.ac.in",
+        "richa.ec@nitp.ac.in",
+        "meenap.ec@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1769511820697",
+      "email": "bharat@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Coordinator",
+      "event_name": "Design Exploration Workshop on Customer Validation & Problem Definition",
+      "sponsored_by": "Ministry of Education",
+      "start_date": "2025-09-13T00:00:00.000Z",
+      "end_date": "2025-09-13T00:00:00.000Z",
+      "participants_count": 50,
+      "collaboraters": [
+        "bsd.ce@nitp.ac.in",
+        "richa.ec@nitp.ac.in",
+        "meenap.ec@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1769511939409",
+      "email": "bharat@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Coordinator",
+      "event_name": "Design Exploration Workshop on Review of requirements & business case",
+      "sponsored_by": "Ministry of Education",
+      "start_date": "2025-11-15T00:00:00.000Z",
+      "end_date": "2025-11-15T00:00:00.000Z",
+      "participants_count": 50,
+      "collaboraters": [
+        "meenap.ec@nitp.ac.in",
+        "richa.ec@nitp.ac.in",
+        "bsd.ce@nitp.ac.in"
+      ]
+    }
+  ],
+  "institute_activities": [
+    {
+      "id": "1741629903132",
+      "email": "richa.ec@nitp.ac.in",
+      "role_position": "Assistant Warden (Ganga Girl\u2019s Hostel)",
+      "start_date": "2020-08-31T00:00:00.000Z",
+      "end_date": "2024-05-31 00:00:00",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1741630036472",
+      "email": "richa.ec@nitp.ac.in",
+      "role_position": "Assistant Warden (Kadambini Girl\u2019s Hostel, Bihta Campus)",
+      "start_date": "2024-08-26T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1769770048995",
+      "email": "richa.ec@nitp.ac.in",
+      "role_position": "Member of DPC Commitee",
+      "start_date": "2023-07-01T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769770099531",
+      "email": "richa.ec@nitp.ac.in",
+      "role_position": "Co-PI CBDE Program",
+      "start_date": "2024-07-01T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769770143507",
+      "email": "richa.ec@nitp.ac.in",
+      "role_position": "Unnat Bharat Abhiyan (UBA)",
+      "start_date": "2023-07-01T00:00:00.000Z",
+      "end_date": "NaN-NaN-NaN 00:00:00",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769771993877",
+      "email": "richa.ec@nitp.ac.in",
+      "role_position": "PI of Tinkering Lab at Bihta Campus",
+      "start_date": "2025-07-01T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769772064413",
+      "email": "richa.ec@nitp.ac.in",
+      "role_position": "PI of Tinkering Lab at Bihta Campus",
+      "start_date": "2024-08-01T00:00:00.000Z",
+      "end_date": "2025-07-13 00:00:00",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769772153604",
+      "email": "richa.ec@nitp.ac.in",
+      "role_position": "Member of center of excellence IoT",
+      "start_date": "2020-10-01T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769772237045",
+      "email": "richa.ec@nitp.ac.in",
+      "role_position": "Member of Doctoral Scrutiny Committee in National Institute of Technology Patna",
+      "start_date": "2024-07-01T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769772482901",
+      "email": "richa.ec@nitp.ac.in",
+      "role_position": "Member of convocation committee for year 2025",
+      "start_date": "2025-11-26T00:00:00.000Z",
+      "end_date": "2025-12-27 00:00:00",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769772659236",
+      "email": "richa.ec@nitp.ac.in",
+      "role_position": "Member of shifting committee for UG Girls from Patna campus to Bihta campus",
+      "start_date": "2024-07-23T00:00:00.000Z",
+      "end_date": "2025-08-01 00:00:00",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769772784973",
+      "email": "richa.ec@nitp.ac.in",
+      "role_position": "Member of Judging committee in Hackathon  ",
+      "start_date": "2024-07-01T00:00:00.000Z",
+      "end_date": "2025-06-30 00:00:00",
+      "institute_name": "National Institute of Technology Patna"
+    }
+  ],
+  "department_activities": [
+    {
+      "id": "1741630190370",
+      "email": "richa.ec@nitp.ac.in",
+      "activity_description": "Ph.D Co-ordinator, Electronics and Communication Engineering Department\t",
+      "start_date": "2024-01-05T00:00:00.000Z",
+      "end_date": "2024-07-31 00:00:00",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1741630409930",
+      "email": "richa.ec@nitp.ac.in",
+      "activity_description": "PG Co-ordinator, Electronics and Communication Engineering Department",
+      "start_date": "2023-06-23T00:00:00.000Z",
+      "end_date": "2024-01-04 00:00:00",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1741630580974",
+      "email": "richa.ec@nitp.ac.in",
+      "activity_description": "PI-Communication Engineering Lab, Electronics and Communication Engineering Lab,",
+      "start_date": "2020-03-09T00:00:00.000Z",
+      "end_date": "2024-09-30 00:00:00",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1741630694691",
+      "email": "richa.ec@nitp.ac.in",
+      "activity_description": "Member of Departmental Purchase Committee, Electronics and Communication Engineering Department ",
+      "start_date": "2023-05-25T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1769769939411",
+      "email": "richa.ec@nitp.ac.in",
+      "activity_description": "Exam Co-ordinator of Bihta Campus, ECE Department",
+      "start_date": "2024-07-01T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769773006782",
+      "email": "richa.ec@nitp.ac.in",
+      "activity_description": "Faculty Advisor of UG Students",
+      "start_date": "2024-07-01T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "1741151054297",
+      "email": "richa.ec@nitp.ac.in",
+      "membership_id": "97548323",
+      "membership_society": "IEEE",
+      "start": "2024-12-31T18:30:00.000Z",
+      "end": "Continue"
+    }
+  ],
+  "ipr": [
+    {
+      "id": "1769768526290",
+      "email": "richa.ec@nitp.ac.in",
+      "title": "A VARIATIONAL OPTIMIZATION BASED PANSHARPENING SYSTEM FOR SATELLITE IMAGES",
+      "type": "Patent",
+      "registration_date": "2026-01-09T00:00:00.000Z",
+      "publication_date": "2026-01-23T00:00:00.000Z",
+      "grant_date": null,
+      "grant_no": "",
+      "applicant_name": "National Institute of Technology Patna",
+      "inventors": "Richa Agrawal, Yarlagadda Ramakrishna",
+      "collaboraters": []
+    }
+  ],
+  "startups": [],
+  "conference_session_chairs": [
+    {
+      "id": 158,
+      "conference_name": "1 International Conference on Recent Innovations and Trends in Electrical & Electronics Engineering and Computing (RITEEC)",
+      "institute_name": "NIT Patna",
+      "place": "Patna",
+      "from_date": "2025-05-22T00:00:00.000Z",
+      "to_date": "2025-05-23T00:00:00.000Z",
+      "email": "richa.ec@nitp.ac.in",
+      "created_at": "2026-01-30T10:43:18.000Z"
+    }
+  ],
+  "international_journal_reviewers": [
+    {
+      "id": 511,
+      "name": "Wireless Personal Communications, Springer",
+      "from_date": "2025-01-01T00:00:00.000Z",
+      "to_date": null,
+      "is_continuing": 1,
+      "email": "richa.ec@nitp.ac.in",
+      "created_at": "2026-01-30T10:35:25.000Z"
+    },
+    {
+      "id": 512,
+      "name": "Journal on Wireless Communications and Networking",
+      "from_date": "2025-01-01T00:00:00.000Z",
+      "to_date": null,
+      "is_continuing": 1,
+      "email": "richa.ec@nitp.ac.in",
+      "created_at": "2026-01-30T10:36:20.000Z"
+    },
+    {
+      "id": 513,
+      "name": "Blockchain: Research and Applications",
+      "from_date": "2025-01-01T00:00:00.000Z",
+      "to_date": null,
+      "is_continuing": 1,
+      "email": "richa.ec@nitp.ac.in",
+      "created_at": "2026-01-30T10:37:09.000Z"
+    },
+    {
+      "id": 514,
+      "name": " The Journal of Supercomputing",
+      "from_date": "2025-01-01T00:00:00.000Z",
+      "to_date": null,
+      "is_continuing": 1,
+      "email": "richa.ec@nitp.ac.in",
+      "created_at": "2026-01-30T10:38:05.000Z"
+    },
+    {
+      "id": 515,
+      "name": "IETE Journal of Research",
+      "from_date": "2025-01-01T00:00:00.000Z",
+      "to_date": null,
+      "is_continuing": 1,
+      "email": "richa.ec@nitp.ac.in",
+      "created_at": "2026-01-30T10:38:32.000Z"
+    }
+  ],
+  "talks_and_lectures": [],
+  "honours_awards": [],
+  "special_lectures": [],
+  "visits_abroad": [],
+  "editorial_boards": [],
+  "mooc_courses": []
+}

@@ -1,0 +1,794 @@
+{
+  "profile": {
+    "id": 1022,
+    "name": "Dr. Supriya Kumari",
+    "email": "supriya.km24@nitp.ac.in",
+    "role": 3,
+    "department": "Architecture",
+    "designation": "Assistant Professor",
+    "ext_no": "0",
+    "research_interest": "Noise Pollution, Urban Planning, Industrial Pollution, Waste Management, Infrastructure Planning, Building Construction, Barrier Free Architecture",
+    "academic_responsibility": null,
+    "image": "https://drive.google.com/thumbnail?authuser=0&sz=w320&id=1uTP5JzJrrN6LK04rVMjQCMe7XezvUSKd",
+    "administration": null,
+    "cv": null,
+    "linkedin": "",
+    "google_scholar": "https://scholar.google.com/citations?user=xbKhebsAAAAJ&hl=en",
+    "personal_webpage": "",
+    "scopus": "",
+    "vidwan": "",
+    "orcid": "https://orcid.org/0000-0002-4326-8272",
+    "is_retired": 0,
+    "retirement_date": null,
+    "is_deleted": 0
+  },
+  "about_me": [
+    {
+      "id": 73,
+      "email": "supriya.km24@nitp.ac.in",
+      "content": "Dr. Supriya Kumari is Assistant Professor at the Department of Architecture and Planning, National Institute of Technology Patna, where she has been contributing to both academic and administrative activities since September 2022. She holds a Bachelor of Architecture degree from VNIT Nagpur, a Master's in City Planning from IIT Kharagpur, and i Ph.D. from NIT Patna. Her professional journey also includes her role as an Adhoc Faculty at NIT Patna (2017-2022) and a Project Architect at NMP Design Pvt. Ltd., New Delhi. Her academic and professional experiences reflect her commitment to the field of architecture and urban planning.",
+      "created_at": "2025-02-27T07:59:24.000Z",
+      "updated_at": "2025-02-28T08:31:23.000Z"
+    }
+  ],
+  "education": [
+    {
+      "id": "397",
+      "email": "supriya.km24@nitp.ac.in",
+      "certification": "PhD",
+      "institution": "National Institute of Technology Patna",
+      "passing_year": "2024",
+      "specialization": "Noise Pollution"
+    },
+    {
+      "id": "398",
+      "email": "supriya.km24@nitp.ac.in",
+      "certification": "M.Plan",
+      "institution": "Indian Institute of Technology Kharagpur",
+      "passing_year": "2017",
+      "specialization": "City Planning"
+    },
+    {
+      "id": "399",
+      "email": "supriya.km24@nitp.ac.in",
+      "certification": "B.Arch",
+      "institution": "Visvesvaraya National Institute of Technology Nagpur",
+      "passing_year": "2014",
+      "specialization": "Architecture"
+    }
+  ],
+  "work_experience": [
+    {
+      "id": "1740653292384",
+      "email": "supriya.km24@nitp.ac.in",
+      "work_experiences": "Assistant Professor",
+      "institute": "National institute of Technology, Patna",
+      "start_date": "2022-09-30T00:00:00.000Z",
+      "end_date": null
+    },
+    {
+      "id": "1740653379625",
+      "email": "supriya.km24@nitp.ac.in",
+      "work_experiences": "Adhoc Faculty",
+      "institute": "National Institute of Technology Patna",
+      "start_date": "2017-09-13T00:00:00.000Z",
+      "end_date": "2022-06-30"
+    }
+  ],
+  "journal_papers": [
+    {
+      "id": "1740656739423",
+      "email": "supriya.km24@nitp.ac.in",
+      "authors": "Supriya Kumari, Ashok Ghosh, Anjali Sharma",
+      "title": "A comprehensive review of noise pollution monitoring studies at bus terminals",
+      "journal_name": "Noise Mapping",
+      "volume": "11(1)",
+      "publication_year": 2024,
+      "pages": "1-18",
+      "journal_quartile": "Q1",
+      "publication_date": "2024-02-07T00:00:00.000Z",
+      "student_involved": 0,
+      "student_details": "",
+      "doi_url": "https://doi.org/10.1515/noise-2022-0180",
+      "indexing": null,
+      "foreign_author_details": null,
+      "nationality_type": null,
+      "collaboraters": []
+    },
+    {
+      "id": "1740656213532",
+      "email": "supriya.km24@nitp.ac.in",
+      "authors": "Supriya Kumari, Anjali Sharma, Sneha Swarup",
+      "title": "Mitigation of Immediate damage from tropical cyclones on the coastal forest ecosystem: The Case of Balukhand Wildlife Sanctuary",
+      "journal_name": "Journal of Wildlife and Biodiversity",
+      "volume": "7(1)",
+      "publication_year": 2023,
+      "pages": "1-12",
+      "journal_quartile": "Q4",
+      "publication_date": "2023-02-24T00:00:00.000Z",
+      "student_involved": 0,
+      "student_details": null,
+      "doi_url": "https://doi.org/10.5281/zenodo.7675254",
+      "indexing": null,
+      "foreign_author_details": null,
+      "nationality_type": null,
+      "collaboraters": []
+    },
+    {
+      "id": "1740656463496",
+      "email": "supriya.km24@nitp.ac.in",
+      "authors": "Supriya Kumari, Anjali Sharma, Ashok Kumar Ghosh",
+      "title": "Noise Pollution and Associated Health Impacts at Ganeshpeth Bus Terminus in Nagpur, India",
+      "journal_name": "Noise Mapping",
+      "volume": "10(1)",
+      "publication_year": 2023,
+      "pages": "1-13",
+      "journal_quartile": "Q1",
+      "publication_date": "2023-06-26T00:00:00.000Z",
+      "student_involved": 0,
+      "student_details": "",
+      "doi_url": " https://doi.org/10.1515/noise-2022-0168  ",
+      "indexing": null,
+      "foreign_author_details": null,
+      "nationality_type": null,
+      "collaboraters": []
+    }
+  ],
+  "conference_papers": [
+    {
+      "id": "1769772252189",
+      "email": "supriya.km24@nitp.ac.in",
+      "authors": "Srikant Verma, Dr. Supriya Kumari, Dr. Manoj Kumar",
+      "title": "SUSTAINABLE FLOOD WATER MANAGEMENT FOR URBAN WATERLOGGING IN PARKS AND PLAYGROUNDS: A CASE OF KANKARBAGH, PATNA",
+      "conference_name": "WET-WAR 2025",
+      "location": "NIT PATNA",
+      "conference_year": 2026,
+      "conference_type": "National",
+      "pages": "",
+      "indexing": "",
+      "foreign_author": "no",
+      "student_involved": "no",
+      "doi": "",
+      "student_name": "",
+      "student_roll_no": "2430001",
+      "foreign_author_name": "",
+      "foreign_author_country_name": "",
+      "foreign_author_institute_name": "",
+      "collaboraters": []
+    }
+  ],
+  "book_chapters": [
+    {
+      "id": "1741157689568",
+      "email": "supriya.km24@nitp.ac.in",
+      "authors": "Anjali Sharma, Manoj Kumar, M. P. Singh, Venkatesh Raman, Kanvi Tiwary, Anjali Aprajita, Supriya Kumari, Smriti Ashok, Manohar Kumar Gupta, Shweta Shrivastava, Prasun Kumar, Avanti Gole",
+      "chapter_title": "Urbanization and Environmental Degradation in India ",
+      "book_title": "Environmental Solidarity and Defiance",
+      "pages": "",
+      "publisher": "Rajesh Publications",
+      "isbn": "978-93-91139-62-9",
+      "year": 2023,
+      "scopus": "",
+      "doi": "",
+      "collaboraters": []
+    }
+  ],
+  "edited_books": [],
+  "textbooks": [],
+  "patents": [],
+  "sponsored_projects": [],
+  "consultancy_projects": [
+    {
+      "id": "1740346326615",
+      "email": "anjalisharma@nitp.ac.in",
+      "project_title": "Protection of heritage building and trees growing on the building and designing of outdoor space at Bihar Bal Bhawan, Muzaffarpur",
+      "funding_agency": "'Kilkari' Bihar Bal Bhawan, Muzaffarpur",
+      "financial_outlay": "100000.00",
+      "start_date": "2024-02-27T00:00:00.000Z",
+      "period_months": 6,
+      "investigators": "Dr. Anjali Sharma, Ar. Anushri Barman, Ar. Supriya Kumari, ",
+      "status": "Completed",
+      "role": "Principal Investigator",
+      "collaboraters": [
+        "anushribarman@nitp.ac.in",
+        "supriya.km24@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1740346514047",
+      "email": "anjalisharma@nitp.ac.in",
+      "project_title": "Preparation of Draft Heritage Bye-Laws of Protected Monuments & Protected Areas of Eastern Region Monuments for i.\tAncient Remains Known as Garh, Ghorakatora, Nalanda, Bihar  ii.\tRuined Fortrees Chankigarh, Chanki, West Champaran, Bihar  iii.\tViswajhopa Cave, Barabar and Nagarjuni hills, Jehanabad, Bihar",
+      "funding_agency": "National Monuments Authority, New Delhi",
+      "financial_outlay": "283200.00",
+      "start_date": "2024-07-15T00:00:00.000Z",
+      "period_months": 2,
+      "investigators": "Dr. Anjali Sharma, Ar. Anushri Barman, Ar. Supriya Kumari.",
+      "status": "Completed",
+      "role": "Principal Investigator",
+      "collaboraters": [
+        "anushribarman@nitp.ac.in",
+        "supriya.km24@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1740346593923",
+      "email": "anjalisharma@nitp.ac.in",
+      "project_title": "Preparation of Draft Heritage Bye-Laws of Protected Monuments & Protected Areas of Eastern Region Monuments for  i.\tGroup of four ancient temples, Begunia, Paschim Bardaman, West, West Bengal  ii.\tThe Stone Temple, Garui, Paschim Bardaman, West, West Bengal iii.\tChausathi Yogini Temple known as Mahamaya Temple, Hirapur, Balianta, Khurda, Bhubaneshwar ",
+      "funding_agency": "National Monuments Authority, New Delhi",
+      "financial_outlay": "442500.00",
+      "start_date": "2024-10-08T00:00:00.000Z",
+      "period_months": 2,
+      "investigators": "Dr. Anjali Sharma, Ar. Anushri Barman, Dr. Supriya Kumari.",
+      "status": "Completed",
+      "role": "Principal Investigator",
+      "collaboraters": [
+        "anushribarman@nitp.ac.in",
+        "supriya.km24@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1740346782241",
+      "email": "anjalisharma@nitp.ac.in",
+      "project_title": "Preparation of Draft Heritage Bye-Laws of Protected Monuments & Protected Areas of Eastern Region Monumentsfor  i.\tHayagriva Madhava Temple, Hajo, Kamrup, Assam, Guwahati  ii.\tSivadol, Joysagar, Sivasagar, Guwahati  iii.\tSri Ganesh Temple & Sri Kameswar Temple, Hazo, Kamrup, Assam, Guwahati",
+      "funding_agency": "National Monuments Authority, New Delhi",
+      "financial_outlay": "344560.00",
+      "start_date": "2024-12-22T00:00:00.000Z",
+      "period_months": 2,
+      "investigators": "Dr. Anjali Sharma, Ar. Anushri Barman, Ar. Supriya Kumari.",
+      "status": "Completed",
+      "role": "Principal Investigator",
+      "collaboraters": [
+        "anushribarman@nitp.ac.in",
+        "supriya.km24@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1748772415889",
+      "email": "anjalisharma@nitp.ac.in",
+      "project_title": "Preparation of Draft Heritage Bye-Laws of Protected Monuments & Protected Areas of Eastern Region Monuments for i. 1.\tClive House, Dum Dum, P.O. Nager Bazar, North 24 Parganas, West Bengal, ii.\tWarren Hasting\u2019s House, Barasat, North 24 Parganas, West Bengal, and  iii.\tSt. John\u2019s Church, Kolkata, West Bengal",
+      "funding_agency": "National Monuments Authority, New Delhi",
+      "financial_outlay": "323320.00",
+      "start_date": "2025-03-11T00:00:00.000Z",
+      "period_months": 2,
+      "investigators": "Dr. Anjali Sharma, Dr. Anushri Barman, Dr. Supriya Kumari.",
+      "status": "Completed",
+      "role": "Principal Investigator",
+      "collaboraters": [
+        "anushribarman@nitp.ac.in",
+        "supriya.km24@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1767609442409",
+      "email": "anjalisharma@nitp.ac.in",
+      "project_title": "Preparation of Primary Project Report (PPR), documentation, conservation and beautification and site development works of Nepali Mandir, Hajipur, Vaishali ",
+      "funding_agency": "Directorate of Archaeology, Government of Bihar",
+      "financial_outlay": "175938.00",
+      "start_date": "2025-04-28T00:00:00.000Z",
+      "period_months": 2,
+      "investigators": "Dr. Anjali Sharma, PI\nProf. (Dr.) Fulena Rajak, Co-PI\nProf. (Dr.) Manoj Kumar, Co-PI\nDr. S. K. Mandal, Co-PI\nDr. Ravish Kumar, Co-PI\nDr. Anushri Barman, Co-PI\nDr. Supriya Kumari, Co-PI\nAr. Milind A. Kamble, Co-PI",
+      "status": "Completed",
+      "role": "Principal Investigator",
+      "collaboraters": [
+        "fulena@nitp.ac.in",
+        "manoj@nitp.ac.in",
+        "shailendra@nitp.ac.in",
+        "ravish@nitp.ac.in",
+        "anushribarman@nitp.ac.in",
+        "supriya.km24@nitp.ac.in",
+        "milind.ar@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1768735431958",
+      "email": "anjalisharma@nitp.ac.in",
+      "project_title": "Heritage consultation of Heritage Bye-Laws of Centrally Protected Monuments and Protected Areas for six Heritage Bye-Laws of Mandu, District Dhar, Madhya Pradesh",
+      "funding_agency": "National Monuments Authority, New Delhi",
+      "financial_outlay": "545160.00",
+      "start_date": "2025-08-12T00:00:00.000Z",
+      "period_months": 2,
+      "investigators": "Dr. Anjali Sharma, PI\nDr. Anushri Barman, Co-PI\nDr. Supriya Kumari. Co-PI",
+      "status": "Completed",
+      "role": "Principal Investigator",
+      "collaboraters": [
+        "anushribarman@nitp.ac.in",
+        "supriya.km24@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1768738995588",
+      "email": "anjalisharma@nitp.ac.in",
+      "project_title": "Site Planning and landscape development at Kilkari Bal Bhwan, Chapra, Saran Bihar",
+      "funding_agency": "'Kilkari' Bihar Bal Bhawan, Saran",
+      "financial_outlay": "100000.00",
+      "start_date": "2025-01-08T00:00:00.000Z",
+      "period_months": 24,
+      "investigators": "Dr. Anjali Sharma, Dr. Anushri Barman, Dr. Supriya Kumari.",
+      "status": "Completed",
+      "role": "Principal Investigator",
+      "collaboraters": [
+        "anushribarman@nitp.ac.in",
+        "supriya.km24@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1769612561291",
+      "email": "anjalisharma@nitp.ac.in",
+      "project_title": "Site Management Plan for Excavated Remains, Nalanda, Bihar",
+      "funding_agency": "Archaeological Survey of India, Patna Circle",
+      "financial_outlay": "499000.00",
+      "start_date": "2025-11-19T00:00:00.000Z",
+      "period_months": 2,
+      "investigators": "Dr. Anjali Sharma, Dr. Ravish Kumar, Ar. Abhishek Bittu, Dr. Supriya Kumari.",
+      "status": "Ongoing",
+      "role": "Principal Investigator",
+      "collaboraters": [
+        "ravish@nitp.ac.in",
+        "abhishek.ar@nitp.ac.in",
+        "supriya.km24@nitp.ac.in"
+      ]
+    }
+  ],
+  "project_supervision": [
+    {
+      "id": "1740729401499",
+      "email": "supriya.km24@nitp.ac.in",
+      "category": "MURP",
+      "project_title": "Spatial Accessibility Modelling for Healthcare Centers: Patna Municipal Corporation",
+      "student_details": "Anindya Roy",
+      "internal_supervisors": "Supriya Kumari",
+      "external_supervisors": "",
+      "start_date": "2023-06-22T00:00:00.000Z",
+      "end_date": "2024-05-10T18:30:00.000Z"
+    },
+    {
+      "id": "1741159991426",
+      "email": "supriya.km24@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "Interstate Bus Terminal, Dwarka, New Delhi",
+      "student_details": "Ankit Raj",
+      "internal_supervisors": "Supriya Kumari",
+      "external_supervisors": "",
+      "start_date": "2024-01-24T00:00:00.000Z",
+      "end_date": "2024-05-10T18:30:00.000Z"
+    },
+    {
+      "id": "1741160096941",
+      "email": "supriya.km24@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "PTB at Bihta Civil Enclave Airport",
+      "student_details": "Purnendu Priyadarshi",
+      "internal_supervisors": "Supriya Kumari",
+      "external_supervisors": "",
+      "start_date": "2024-01-24T00:00:00.000Z",
+      "end_date": "2024-05-10T18:30:00.000Z"
+    },
+    {
+      "id": "1741160175415",
+      "email": "supriya.km24@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "Planetarium and Observatory, Diphu, Assam",
+      "student_details": "Rajveer Gupta",
+      "internal_supervisors": "Supriya Kumari",
+      "external_supervisors": "",
+      "start_date": "2024-01-24T00:00:00.000Z",
+      "end_date": "2024-05-10T18:30:00.000Z"
+    },
+    {
+      "id": "1741160267679",
+      "email": "supriya.km24@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "National Heritage Maritime Museum ",
+      "student_details": "Nutan Pramod Nimje",
+      "internal_supervisors": "Supriya Kumari",
+      "external_supervisors": "",
+      "start_date": "2024-01-24T00:00:00.000Z",
+      "end_date": "2024-05-10T18:30:00.000Z"
+    },
+    {
+      "id": "1769686878147",
+      "email": "supriya.km24@nitp.ac.in",
+      "category": "BTech",
+      "project_title": "Mixed Use (Commercial and Residential) Project- Noida Sector 72",
+      "student_details": "Tanush ",
+      "internal_supervisors": "Supriya Kumari",
+      "external_supervisors": "",
+      "start_date": "2025-01-09",
+      "end_date": "2025-05-02T18:30:00.000Z"
+    },
+    {
+      "id": "1769773904805",
+      "email": "supriya.km24@nitp.ac.in",
+      "category": "MURP",
+      "project_title": "Infrastructure Development in Mining Area of Bermo, Jharkhand",
+      "student_details": "Srikant Verma - 2430001",
+      "internal_supervisors": "Dr. Supriya Kumar",
+      "external_supervisors": "",
+      "start_date": "2025-07-14T00:00:00.000Z",
+      "end_date": "Continue"
+    }
+  ],
+  "phd_candidates": [
+    {
+      "id": "1769686762244",
+      "email": "supriya.km24@nitp.ac.in",
+      "student_name": "Chandan Kumar",
+      "roll_no": "255AR003",
+      "registration_year": 2025,
+      "registration_date": "2025-07-08T00:00:00.000Z",
+      "registration_type": "Full Time",
+      "research_area": "RESEARCH AREA-WALKABILITY NEAR PUBLIC TRANSIT AREA",
+      "other_supervisors": "",
+      "current_status": "Admission",
+      "completion_year": "",
+      "supervisor_type": "Supervisor"
+    }
+  ],
+  "internships": [],
+  "teaching_engagement": [
+    {
+      "id": "1740653862515",
+      "email": "supriya.km24@nitp.ac.in",
+      "semester": "3",
+      "level": "UG",
+      "course_number": "AR41129",
+      "course_title": "Building Construction-III",
+      "course_type": "Core",
+      "student_count": 41,
+      "lectures": 2,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 24,
+      "lab_hours": 48,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740654326345",
+      "email": "supriya.km24@nitp.ac.in",
+      "semester": "2",
+      "level": "PG",
+      "course_number": "EAA11102",
+      "course_title": "EAA-Swaccha Bharat Mission",
+      "course_type": "Lab",
+      "student_count": 33,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 0,
+      "lab_hours": 24,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1741166130180",
+      "email": "supriya.km24@nitp.ac.in",
+      "semester": "1",
+      "level": "UG",
+      "course_number": "AR11113",
+      "course_title": "Architectural Graphics and Visual Communication",
+      "course_type": "Lab",
+      "student_count": 33,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 0,
+      "lab_hours": 24,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1741166203751",
+      "email": "supriya.km24@nitp.ac.in",
+      "semester": "1",
+      "level": "UG",
+      "course_number": "AR11115",
+      "course_title": "Building Materials",
+      "course_type": "Core",
+      "student_count": 33,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 36,
+      "lab_hours": 0,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1741248566379",
+      "email": "supriya.km24@nitp.ac.in",
+      "semester": "3",
+      "level": "UG",
+      "course_number": "AR31123  ",
+      "course_title": "Building Construction -ll ",
+      "course_type": "Core",
+      "student_count": 41,
+      "lectures": 2,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 24,
+      "lab_hours": 48,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1741249073300",
+      "email": "supriya.km24@nitp.ac.in",
+      "semester": "6",
+      "level": "UG",
+      "course_number": "ARL61128",
+      "course_title": "Working Drawing",
+      "course_type": "Lab",
+      "student_count": 44,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 4,
+      "total_theory": 0,
+      "lab_hours": 96,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1769769446800",
+      "email": "supriya.km24@nitp.ac.in",
+      "semester": "8",
+      "level": "UG",
+      "course_number": "AR81152",
+      "course_title": "Interior Design",
+      "course_type": "Core",
+      "student_count": 41,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 4,
+      "total_theory": 0,
+      "lab_hours": 28,
+      "years_offered": "2026"
+    },
+    {
+      "id": "1769770165431",
+      "email": "supriya.km24@nitp.ac.in",
+      "semester": "3",
+      "level": "UG",
+      "course_number": "AR31123",
+      "course_title": " Building Construction-II ",
+      "course_type": "Lab",
+      "student_count": 33,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 1,
+      "total_theory": 0,
+      "lab_hours": 49,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769770391269",
+      "email": "supriya.km24@nitp.ac.in",
+      "semester": "1",
+      "level": "UG",
+      "course_number": "AR010105",
+      "course_title": "Building Materials",
+      "course_type": "Core",
+      "student_count": 37,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 40,
+      "lab_hours": 0,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769771143326",
+      "email": "supriya.km24@nitp.ac.in",
+      "semester": "3",
+      "level": "UG",
+      "course_number": "AR31122",
+      "course_title": "Architecture Design and Field Study",
+      "course_type": "Lab",
+      "student_count": 37,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 0,
+      "lab_hours": 63,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769771339414",
+      "email": "supriya.km24@nitp.ac.in",
+      "semester": "6",
+      "level": "UG",
+      "course_number": "AR51167",
+      "course_title": "Universal Design",
+      "course_type": "Elective",
+      "student_count": 6,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 30,
+      "lab_hours": 0,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769771511363",
+      "email": "supriya.km24@nitp.ac.in",
+      "semester": "2",
+      "level": "UG",
+      "course_number": "EA020101",
+      "course_title": "EAA-SPORTS/INNOVATIVE PROJECT/NCC/NSS",
+      "course_type": "Lab",
+      "student_count": 36,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 0,
+      "lab_hours": 16,
+      "years_offered": "2026"
+    }
+  ],
+  "workshops_conferences": [
+    {
+      "id": "1740729788059",
+      "email": "supriya.km24@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Convenor",
+      "event_name": "Architecture of Learning Spaces",
+      "sponsored_by": "",
+      "start_date": "2023-09-04T00:00:00.000Z",
+      "end_date": "2023-09-08T00:00:00.000Z",
+      "participants_count": 94,
+      "collaboraters": []
+    },
+    {
+      "id": "1740729963818",
+      "email": "supriya.km24@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Coordinator",
+      "event_name": "Application of Remote Sensing and GIS in Urban Planning",
+      "sponsored_by": "",
+      "start_date": "2023-03-15T00:00:00.000Z",
+      "end_date": "2023-03-23T00:00:00.000Z",
+      "participants_count": 94,
+      "collaboraters": []
+    },
+    {
+      "id": "1740730321731",
+      "email": "supriya.km24@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Coordinator",
+      "event_name": "Simulation and Modelling in Urban Planning and Design",
+      "sponsored_by": "",
+      "start_date": "2023-12-18T00:00:00.000Z",
+      "end_date": "2023-12-22T00:00:00.000Z",
+      "participants_count": 59,
+      "collaboraters": []
+    },
+    {
+      "id": "1769772572077",
+      "email": "supriya.km24@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Coordinator",
+      "event_name": "Photogrammetry in Heritage documentation and conservation",
+      "sponsored_by": "NIT PATNA",
+      "start_date": "2025-08-18T00:00:00.000Z",
+      "end_date": "2025-08-22T00:00:00.000Z",
+      "participants_count": 56,
+      "collaboraters": []
+    }
+  ],
+  "institute_activities": [
+    {
+      "id": "1740730684008",
+      "email": "supriya.km24@nitp.ac.in",
+      "role_position": "Assistant Warden (Ganga Hostel)",
+      "start_date": "2024-06-01T00:00:00.000Z",
+      "end_date": "2025-07-17 00:00:00",
+      "institute_name": "National Institute of Technology, Patna"
+    }
+  ],
+  "department_activities": [
+    {
+      "id": "1740730814130",
+      "email": "supriya.km24@nitp.ac.in",
+      "activity_description": "Training and Placement Co-Ordinator",
+      "start_date": "2024-06-18T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1769773448702",
+      "email": "supriya.km24@nitp.ac.in",
+      "activity_description": "PG CO-ORDINATOR",
+      "start_date": "2025-07-11T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769773571512",
+      "email": "supriya.km24@nitp.ac.in",
+      "activity_description": "PI Building construction lab",
+      "start_date": "2025-09-12T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769848160770",
+      "email": "supriya.km24@nitp.ac.in",
+      "activity_description": "Member of DRC Committee ",
+      "start_date": "2025-11-03T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "1741249273827",
+      "email": "supriya.km24@nitp.ac.in",
+      "membership_id": "CA/2015/68285",
+      "membership_society": "COA",
+      "start": "2016-05-04T18:30:00.000Z",
+      "end": "2026-12-30T18:30:00.000Z"
+    },
+    {
+      "id": "1741249388664",
+      "email": "supriya.km24@nitp.ac.in",
+      "membership_id": "2019-376",
+      "membership_society": "ITPI",
+      "start": "2019-08-08T18:30:00.000Z",
+      "end": "Continue"
+    }
+  ],
+  "ipr": [
+    {
+      "id": "1740656013304",
+      "email": "supriya.km24@nitp.ac.in",
+      "title": "Foldable Drafting Board Cum Table",
+      "type": "Industrial Design",
+      "registration_date": "2024-05-21T00:00:00.000Z",
+      "publication_date": "2024-07-11T00:00:00.000Z",
+      "grant_date": "2024-07-11T00:00:00.000Z",
+      "grant_no": "417600-001",
+      "applicant_name": "National institute of Technology Patna",
+      "inventors": "Dr. Supriya Kumari, Dr. Anjali Sharma, Nikhil Kumar",
+      "collaboraters": []
+    },
+    {
+      "id": "1740766624713",
+      "email": "anjalisharma@nitp.ac.in",
+      "title": "Foldable Drafting Board cum Table",
+      "type": "Industrial Design",
+      "registration_date": "2024-05-21T00:00:00.000Z",
+      "publication_date": "2024-07-11T00:00:00.000Z",
+      "grant_date": "2024-07-11T00:00:00.000Z",
+      "grant_no": "417600-001",
+      "applicant_name": "National Institute of Technology Patna",
+      "inventors": "Supriya Kumari, Anjali Sharma, Nikhil Kumar",
+      "collaboraters": [
+        "supriya.km24@nitp.ac.in"
+      ]
+    }
+  ],
+  "startups": [],
+  "conference_session_chairs": [
+    {
+      "id": 159,
+      "conference_name": "International Conference of Religious Architecture",
+      "institute_name": "National Institute of Technology Patna,",
+      "place": " Patna",
+      "from_date": "2024-12-29T00:00:00.000Z",
+      "to_date": "2024-12-30T00:00:00.000Z",
+      "email": "supriya.km24@nitp.ac.in",
+      "created_at": "2026-01-30T11:34:36.000Z"
+    },
+    {
+      "id": 160,
+      "conference_name": "International Conference on \u201cClimate Change, Cultural Heritage and Sustainable Habitat",
+      "institute_name": "National Institute of Technology Patna",
+      "place": "Patna",
+      "from_date": "2024-02-17T00:00:00.000Z",
+      "to_date": "2024-02-18T00:00:00.000Z",
+      "email": "supriya.km24@nitp.ac.in",
+      "created_at": "2026-01-30T11:38:12.000Z"
+    }
+  ],
+  "international_journal_reviewers": [],
+  "talks_and_lectures": [],
+  "honours_awards": [],
+  "special_lectures": [],
+  "visits_abroad": [],
+  "editorial_boards": [],
+  "mooc_courses": []
+}

@@ -1,0 +1,101 @@
+{
+  "profile": {
+    "id": 1548,
+    "name": "rohitth",
+    "email": "chennupallir.ug23.cs@nitp.ac.in",
+    "role": 3,
+    "department": "developer",
+    "designation": "developer",
+    "ext_no": "S",
+    "research_interest": "S",
+    "academic_responsibility": null,
+    "image": null,
+    "administration": null,
+    "cv": null,
+    "linkedin": "S",
+    "google_scholar": "D",
+    "personal_webpage": "S",
+    "scopus": "Ss",
+    "vidwan": "S",
+    "orcid": "S",
+    "is_retired": 0,
+    "retirement_date": null,
+    "is_deleted": 0
+  },
+  "about_me": [
+    {
+      "id": 122,
+      "email": "chennupallir.ug23.cs@nitp.ac.in",
+      "content": "No information providehid yet.",
+      "created_at": "2025-08-29T11:39:22.000Z",
+      "updated_at": "2025-08-29T11:39:22.000Z"
+    }
+  ],
+  "education": [],
+  "work_experience": [],
+  "journal_papers": [],
+  "conference_papers": [],
+  "book_chapters": [
+    {
+      "id": "1756477352305",
+      "email": "chennupallir.ug23.cs@nitp.ac.in",
+      "authors": "z",
+      "chapter_title": "zbr",
+      "book_title": "zhr",
+      "pages": "4",
+      "publisher": "dgxr",
+      "isbn": "xbd",
+      "year": 2025,
+      "scopus": "bx",
+      "doi": "xhtb",
+      "collaboraters": []
+    }
+  ],
+  "edited_books": [],
+  "textbooks": [],
+  "patents": [],
+  "sponsored_projects": [],
+  "consultancy_projects": [],
+  "project_supervision": [],
+  "phd_candidates": [],
+  "internships": [],
+  "teaching_engagement": [],
+  "workshops_conferences": [
+    {
+      "id": "1756477572991",
+      "email": "chennupallir.ug23.cs@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Speaker",
+      "event_name": "zvf",
+      "sponsored_by": "vf",
+      "start_date": "2025-08-22T00:00:00.000Z",
+      "end_date": "2025-08-29T00:00:00.000Z",
+      "participants_count": 23,
+      "collaboraters": []
+    }
+  ],
+  "institute_activities": [],
+  "department_activities": [],
+  "memberships": [],
+  "ipr": [],
+  "startups": [],
+  "conference_session_chairs": [
+    {
+      "id": 57,
+      "conference_name": "zfb",
+      "institute_name": "SDG",
+      "place": "sg",
+      "from_date": "2025-08-12T00:00:00.000Z",
+      "to_date": "2025-08-29T00:00:00.000Z",
+      "email": "chennupallir.ug23.cs@nitp.ac.in",
+      "created_at": "2025-08-29T14:21:44.000Z"
+    }
+  ],
+  "international_journal_reviewers": [],
+  "talks_and_lectures": [],
+  "honours_awards": [],
+  "special_lectures": [],
+  "visits_abroad": [],
+  "editorial_boards": [],
+  "mooc_courses": []
+}

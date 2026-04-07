@@ -1,0 +1,630 @@
+{
+  "profile": {
+    "id": 1264,
+    "name": "Ar. Preksha Gupta",
+    "email": "preksha.ar@nitp.ac.in",
+    "role": 3,
+    "department": "Architecture",
+    "designation": "Assistant Professor",
+    "ext_no": "+91 8744807176",
+    "research_interest": "Architecture, Urban Planning, Integration of Disaster Management in city planning, Infrastructure, Urban Design, City Morphology and Energy consumption",
+    "academic_responsibility": null,
+    "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1769830789687-12a2d5cf1913e370.jpg",
+    "administration": null,
+    "cv": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1769829980905-9ec919e6d8836d83.pdf",
+    "linkedin": "https://www.linkedin.com/in/preksha-gupta-12ab157a",
+    "google_scholar": "",
+    "personal_webpage": "",
+    "scopus": "",
+    "vidwan": "",
+    "orcid": "",
+    "is_retired": 0,
+    "retirement_date": null,
+    "is_deleted": 0
+  },
+  "about_me": [
+    {
+      "id": 84,
+      "email": "preksha.ar@nitp.ac.in",
+      "content": "Architect, Urban Planner and Researcher",
+      "created_at": "2025-02-28T07:01:25.000Z",
+      "updated_at": "2025-02-28T07:01:25.000Z"
+    }
+  ],
+  "education": [
+    {
+      "id": "176",
+      "email": "preksha.ar@nitp.ac.in",
+      "certification": "B.Arch",
+      "institution": "MAULANA AZAD NATIONAL INSTITUTE OF TECHNOLOGY BHOPAL",
+      "passing_year": "2015",
+      "specialization": "ARCHITECTURE"
+    },
+    {
+      "id": "434",
+      "email": "preksha.ar@nitp.ac.in",
+      "certification": "M.Plan",
+      "institution": "School of Planning and Architecture New Delhi",
+      "passing_year": "2019",
+      "specialization": "Urban Planning"
+    }
+  ],
+  "work_experience": [
+    {
+      "id": "1739954517994",
+      "email": "preksha.ar@nitp.ac.in",
+      "work_experiences": "Assistant Professor (Grade 1)",
+      "institute": "National Institute of Technology Patna",
+      "start_date": "2022-10-11T00:00:00.000Z",
+      "end_date": null
+    },
+    {
+      "id": "1740726297528",
+      "email": "preksha.ar@nitp.ac.in",
+      "work_experiences": "Professional Experience",
+      "institute": "Centre of Excellence in Disaster Management, Development Management Institute, Patna",
+      "start_date": "2022-07-14T00:00:00.000Z",
+      "end_date": "2022-10-10"
+    },
+    {
+      "id": "1740726355406",
+      "email": "preksha.ar@nitp.ac.in",
+      "work_experiences": "Industrial Experience",
+      "institute": "Tata Consulting Engineers Limited, Noida",
+      "start_date": "2019-08-19T00:00:00.000Z",
+      "end_date": "2016-05-30"
+    },
+    {
+      "id": "1740726416368",
+      "email": "preksha.ar@nitp.ac.in",
+      "work_experiences": "Professional Experience",
+      "institute": "Padmabhushan Dr Vasantdada Patil College of Architecture, Pune",
+      "start_date": "2015-08-24T00:00:00.000Z",
+      "end_date": "2016-05-30"
+    }
+  ],
+  "journal_papers": [],
+  "conference_papers": [
+    {
+      "id": "1756560588866",
+      "email": "preksha.ar@nitp.ac.in",
+      "authors": "Gupta Preksha, Kamble Milind",
+      "title": "The Pantheon: Architecture of the Divine Light and Shadow",
+      "conference_name": "7th International Symposium on Innovation in Architecture, Planning and Design",
+      "location": "Gaziantep, T\u00fcrkiye",
+      "conference_year": 2025,
+      "conference_type": "International",
+      "pages": "6",
+      "indexing": "Other",
+      "foreign_author": "no",
+      "student_involved": "no",
+      "doi": "https://www.researchgate.net/deref/https%3A%2F%2Fdoi.org%2F10.36287%2Fsetsci.23.27.001?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6InB1YmxpY2F0aW9uIiwicGFnZSI6InB1YmxpY2F0aW9uIiwicG9zaXRpb24iOiJwYWdlQ29udGVudCJ9fQ",
+      "student_name": "",
+      "student_roll_no": "",
+      "foreign_author_name": "",
+      "foreign_author_country_name": "",
+      "foreign_author_institute_name": "",
+      "collaboraters": []
+    },
+    {
+      "id": "1769826156717",
+      "email": "preksha.ar@nitp.ac.in",
+      "authors": "Preksha Gupta, Kamini Sinha",
+      "title": "Diaspora of Devotion: Tantric Shaivism and Sacred Symbolism in Wooden Nepali Temples of Northern India",
+      "conference_name": "International Conference on Temple Art, Architecture and Science",
+      "location": "Khajuraho",
+      "conference_year": 2025,
+      "conference_type": "International",
+      "pages": "20",
+      "indexing": "Scopus",
+      "foreign_author": "no",
+      "student_involved": "no",
+      "doi": "not yet",
+      "student_name": "",
+      "student_roll_no": "",
+      "foreign_author_name": "",
+      "foreign_author_country_name": "",
+      "foreign_author_institute_name": "",
+      "collaboraters": []
+    }
+  ],
+  "book_chapters": [],
+  "edited_books": [],
+  "textbooks": [],
+  "patents": [],
+  "sponsored_projects": [],
+  "consultancy_projects": [],
+  "project_supervision": [
+    {
+      "id": "1740738732233",
+      "email": "preksha.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "MIXED USE HIGH RISE COMPLEX",
+      "student_details": "TANZEELUR REHMAN-1905023",
+      "internal_supervisors": "PREKSHA GUPTA",
+      "external_supervisors": "",
+      "start_date": "2024-01-05",
+      "end_date": "2024-05-09T18:30:00.000Z"
+    },
+    {
+      "id": "1740738812697",
+      "email": "preksha.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "REDEVELOPMENT OF GAYA RAILWAY STATION AT GAYA BIHAR INDIA",
+      "student_details": "Naveen Kumar-1905011",
+      "internal_supervisors": "PREKSHA GUPTA",
+      "external_supervisors": "",
+      "start_date": "2024-01-05",
+      "end_date": "2024-05-09T18:30:00.000Z"
+    },
+    {
+      "id": "1740738896705",
+      "email": "preksha.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "TIBAL HERITAGE VILLAGE AT WAYANAD KERELA",
+      "student_details": "Syed Mohammed Sameed Uddin-1905020",
+      "internal_supervisors": "PREKSHA GUPTA",
+      "external_supervisors": "",
+      "start_date": "2024-01-05",
+      "end_date": "2024-05-09T18:30:00.000Z"
+    },
+    {
+      "id": "1740738980756",
+      "email": "preksha.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "HOSPICE CARE CENTRE",
+      "student_details": "B.V.S. Chinmayee -1905017",
+      "internal_supervisors": "PREKSHA GUPTA",
+      "external_supervisors": "",
+      "start_date": "2024-01-05",
+      "end_date": "2024-05-09T18:30:00.000Z"
+    },
+    {
+      "id": "1769797396790",
+      "email": "preksha.ar@nitp.ac.in",
+      "category": "BTech",
+      "project_title": "RAMAYANA UNIVERSITY, AYODHYA, UTTAR PRADESH",
+      "student_details": "PRIYA MISHRA - 2005028",
+      "internal_supervisors": "PREKSHA GUPTA",
+      "external_supervisors": "",
+      "start_date": "2025-06-30",
+      "end_date": "2025-12-30T18:30:00.000Z"
+    },
+    {
+      "id": "1769797494806",
+      "email": "preksha.ar@nitp.ac.in",
+      "category": "BTech",
+      "project_title": "NATIONAL MUSEUM OF NATURAL HISTORY, BHAIRON MARH, NEW DELHI",
+      "student_details": "Kirti Vishwakarma - 2005029",
+      "internal_supervisors": "PREKSHA GUPTA",
+      "external_supervisors": "",
+      "start_date": "2025-06-30",
+      "end_date": "2025-05-30T18:30:00.000Z"
+    },
+    {
+      "id": "1769797551993",
+      "email": "preksha.ar@nitp.ac.in",
+      "category": "BTech",
+      "project_title": "IKEA MIXED-USED DEVELOPMENT, NOIDA",
+      "student_details": "Gaurav Chauhan - 2005030",
+      "internal_supervisors": "PREKSHA GUPTA",
+      "external_supervisors": "",
+      "start_date": "2025-06-30",
+      "end_date": "2025-12-30T18:30:00.000Z"
+    },
+    {
+      "id": "1769797630802",
+      "email": "preksha.ar@nitp.ac.in",
+      "category": "BTech",
+      "project_title": "MODEL JAIL, JAMUJHARI, ODISHA",
+      "student_details": "Pritam Kumar Naik - 2005027",
+      "internal_supervisors": "PREKSHA GUPTA",
+      "external_supervisors": "",
+      "start_date": "2025-06-30",
+      "end_date": "2025-12-30T18:30:00.000Z"
+    }
+  ],
+  "phd_candidates": [],
+  "internships": [],
+  "teaching_engagement": [
+    {
+      "id": "1740731083146",
+      "email": "preksha.ar@nitp.ac.in",
+      "semester": "2",
+      "level": "UG",
+      "course_number": "EAA21101",
+      "course_title": "EAA-1 INNOVATIVE PROJECT",
+      "course_type": "Lab",
+      "student_count": 41,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 0,
+      "lab_hours": 48,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740731381868",
+      "email": "preksha.ar@nitp.ac.in",
+      "semester": "2",
+      "level": "UG",
+      "course_number": "AR21107",
+      "course_title": "BUILDING CONSTRUCTION-I",
+      "course_type": "Lab",
+      "student_count": 41,
+      "lectures": 1,
+      "tutorials": 0,
+      "practicals": 4,
+      "total_theory": 0,
+      "lab_hours": 96,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740731506295",
+      "email": "preksha.ar@nitp.ac.in",
+      "semester": "4",
+      "level": "UG",
+      "course_number": "AR41131",
+      "course_title": "BUILDING SERVICES-I",
+      "course_type": "Theory",
+      "student_count": 41,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 36,
+      "lab_hours": 0,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740735655652",
+      "email": "preksha.ar@nitp.ac.in",
+      "semester": "5",
+      "level": "UG",
+      "course_number": "AR51160",
+      "course_title": "BARRIER-FREE ARCHITECTURE-II",
+      "course_type": "Core",
+      "student_count": 41,
+      "lectures": 2,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 24,
+      "lab_hours": 0,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740736057741",
+      "email": "preksha.ar@nitp.ac.in",
+      "semester": "3",
+      "level": "UG",
+      "course_number": "AR31124",
+      "course_title": "COMPUTER APPLICATION IN ARCHITECTURE-II",
+      "course_type": "Lab",
+      "student_count": 41,
+      "lectures": 1,
+      "tutorials": 0,
+      "practicals": 4,
+      "total_theory": 0,
+      "lab_hours": 96,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740736191981",
+      "email": "preksha.ar@nitp.ac.in",
+      "semester": "5",
+      "level": "UG",
+      "course_number": "AR51135",
+      "course_title": "ARCHITECTURAL CONSERVATION",
+      "course_type": "Core",
+      "student_count": 41,
+      "lectures": 2,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 0,
+      "lab_hours": 24,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740736413692",
+      "email": "preksha.ar@nitp.ac.in",
+      "semester": "7",
+      "level": "UG",
+      "course_number": "AR71131",
+      "course_title": "ARCHITECTURAL DESIGN AND FIELD STUDY-VI",
+      "course_type": "Lab",
+      "student_count": 45,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 5,
+      "total_theory": 0,
+      "lab_hours": 36,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1769795476602",
+      "email": "preksha.ar@nitp.ac.in",
+      "semester": "5",
+      "level": "UG",
+      "course_number": "AR51160",
+      "course_title": "BARRIER-FREE ARCHITECTURE",
+      "course_type": "Theory",
+      "student_count": 41,
+      "lectures": 42,
+      "tutorials": 3,
+      "practicals": 0,
+      "total_theory": 42,
+      "lab_hours": 0,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769795756068",
+      "email": "preksha.ar@nitp.ac.in",
+      "semester": "3",
+      "level": "UG",
+      "course_number": "AR31124",
+      "course_title": "COMPUTER APPLICATION IN ARCHITECTURE-II",
+      "course_type": "Lab",
+      "student_count": 41,
+      "lectures": 1,
+      "tutorials": 0,
+      "practicals": 1,
+      "total_theory": 14,
+      "lab_hours": 52,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769796007276",
+      "email": "preksha.ar@nitp.ac.in",
+      "semester": "5",
+      "level": "UG",
+      "course_number": "AR51135",
+      "course_title": "ARCHITECTURAL CONSERVATION",
+      "course_type": "Lab",
+      "student_count": 41,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 6,
+      "total_theory": 0,
+      "lab_hours": 84,
+      "years_offered": "2025"
+    }
+  ],
+  "workshops_conferences": [
+    {
+      "id": "1740737295436",
+      "email": "preksha.ar@nitp.ac.in",
+      "event_type": "International",
+      "role": "Coordinator",
+      "event_name": "CLIMATE CHANGE, CULTURAL HERITAGE AND SUSTAINABLE HABITAT",
+      "sponsored_by": "NIT PATNA AND IIA BIHAR CHAPTER",
+      "start_date": "2024-01-27T00:00:00.000Z",
+      "end_date": "2024-01-28T00:00:00.000Z",
+      "participants_count": 72,
+      "collaboraters": []
+    },
+    {
+      "id": "1740737446728",
+      "email": "preksha.ar@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Participant",
+      "event_name": "PARAMETRIC DESIGN FOR ADVANCED ARCHITECTURE RESEARCH",
+      "sponsored_by": "NIT PATNA",
+      "start_date": "2024-06-24T00:00:00.000Z",
+      "end_date": "2024-06-28T00:00:00.000Z",
+      "participants_count": 40,
+      "collaboraters": []
+    },
+    {
+      "id": "1740737603972",
+      "email": "preksha.ar@nitp.ac.in",
+      "event_type": "Seminar",
+      "role": "Participant",
+      "event_name": "RESILIENT INCLUSIVE INFRASTRUCTURE ON EARTHQUAKE SAFETY WEEK",
+      "sponsored_by": "DEVELOPMENT MANAGEMENT INSTITUTE PATNA",
+      "start_date": "2024-01-17T00:00:00.000Z",
+      "end_date": "2024-01-17T00:00:00.000Z",
+      "participants_count": 40,
+      "collaboraters": []
+    },
+    {
+      "id": "1740737955988",
+      "email": "preksha.ar@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Participant",
+      "event_name": "ENERGY EFFICIENT BUILDING DESIGN AND ENERGY SIMULATION",
+      "sponsored_by": "BIT MESRA",
+      "start_date": "2024-10-23T00:00:00.000Z",
+      "end_date": "2024-10-27T00:00:00.000Z",
+      "participants_count": 50,
+      "collaboraters": []
+    },
+    {
+      "id": "1756561733471",
+      "email": "preksha.ar@nitp.ac.in",
+      "event_type": "Conference",
+      "role": "Participant",
+      "event_name": "RESEARCH METHODS IN ARCHITECTURE AND PLANNING",
+      "sponsored_by": "MIZORAM UNIVERSITY",
+      "start_date": "2025-08-04T00:00:00.000Z",
+      "end_date": "2025-08-08T00:00:00.000Z",
+      "participants_count": 100,
+      "collaboraters": []
+    },
+    {
+      "id": "1769731196686",
+      "email": "shailendra@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Coordinator",
+      "event_name": "Planning for Heat Resilience",
+      "sponsored_by": "USIEF and NIT Patna",
+      "start_date": "2025-11-17T00:00:00.000Z",
+      "end_date": "2025-11-21T00:00:00.000Z",
+      "participants_count": 60,
+      "collaboraters": [
+        "abhishek.ar@nitp.ac.in",
+        "preksha.ar@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1769826358153",
+      "email": "preksha.ar@nitp.ac.in",
+      "event_type": "International",
+      "role": "Coordinator",
+      "event_name": "Global Initiative of Academic Networks (GIAN)",
+      "sponsored_by": "Ministry of Education, Government of India",
+      "start_date": "2025-05-19T00:00:00.000Z",
+      "end_date": "2025-05-30T00:00:00.000Z",
+      "participants_count": 55,
+      "collaboraters": []
+    },
+    {
+      "id": "1769826579750",
+      "email": "preksha.ar@nitp.ac.in",
+      "event_type": "Conference",
+      "role": "Coordinator",
+      "event_name": "International Conference on Urban Resilience and Sustainable Architecture (URSA)",
+      "sponsored_by": "Beauro of India Standards",
+      "start_date": "2025-11-15T00:00:00.000Z",
+      "end_date": "2025-11-16T00:00:00.000Z",
+      "participants_count": 177,
+      "collaboraters": []
+    },
+    {
+      "id": "1769826677351",
+      "email": "preksha.ar@nitp.ac.in",
+      "event_type": "International",
+      "role": "Coordinator",
+      "event_name": "GIAN Course on Architectural Heritage Management and Heritage Conservation of Postcolonial Buildings in India",
+      "sponsored_by": "Ministry of Education, Government of India",
+      "start_date": "2025-11-24T00:00:00.000Z",
+      "end_date": "2025-11-28T00:00:00.000Z",
+      "participants_count": 25,
+      "collaboraters": []
+    },
+    {
+      "id": "1769826743826",
+      "email": "preksha.ar@nitp.ac.in",
+      "event_type": "Conference",
+      "role": "Coordinator",
+      "event_name": "GIAN Course on Achieving Urban Regeneration While Maintaining Regional Identity Through Urban Conservation",
+      "sponsored_by": "Ministry of Education, Government of India",
+      "start_date": "2025-12-16T00:00:00.000Z",
+      "end_date": "2025-12-20T00:00:00.000Z",
+      "participants_count": 75,
+      "collaboraters": []
+    },
+    {
+      "id": "1769827201467",
+      "email": "preksha.ar@nitp.ac.in",
+      "event_type": "International",
+      "role": "Coordinator",
+      "event_name": "FULBRIGHT SPECIALST PROGRAM ",
+      "sponsored_by": "USIEF, Ministry of Education, GoI, Fulbright India, Education USA, The University of Arizona, World Learning, Department of State, USA",
+      "start_date": "2025-11-11T00:00:00.000Z",
+      "end_date": "2025-11-22T00:00:00.000Z",
+      "participants_count": 56,
+      "collaboraters": []
+    }
+  ],
+  "institute_activities": [
+    {
+      "id": "1740738083980",
+      "email": "preksha.ar@nitp.ac.in",
+      "role_position": "STAGE MANAGEMENT COMMITTEE MEMBER",
+      "start_date": "2024-12-28T00:00:00.000Z",
+      "end_date": "2024-12-28 00:00:00",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1740738290630",
+      "email": "preksha.ar@nitp.ac.in",
+      "role_position": "COMMITTEE MEMBER OF RECRUITMENT OF TECHNICAL ASSISTANT",
+      "start_date": "2023-07-06T00:00:00.000Z",
+      "end_date": "2023-07-06 00:00:00",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1740738334780",
+      "email": "preksha.ar@nitp.ac.in",
+      "role_position": "ASSISTANT WARDEN FOR GANGA HOSTEL",
+      "start_date": "2023-06-21T00:00:00.000Z",
+      "end_date": "2024-01-31 00:00:00",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1769827365514",
+      "email": "preksha.ar@nitp.ac.in",
+      "role_position": "STAGE MANAGEMENT COMMITTEE MEMBER, CONVOCATION 2025",
+      "start_date": "2025-12-27T00:00:00.000Z",
+      "end_date": "2025-12-27 00:00:00",
+      "institute_name": "National Institute of Technology Patna"
+    }
+  ],
+  "department_activities": [
+    {
+      "id": "1740738438700",
+      "email": "preksha.ar@nitp.ac.in",
+      "activity_description": "U.G. COORDINATOR",
+      "start_date": "2024-06-14T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1769827848921",
+      "email": "preksha.ar@nitp.ac.in",
+      "activity_description": "DEPARTMENT LIBRARY COORDINATOR",
+      "start_date": "2025-07-15T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "1740736884928",
+      "email": "preksha.ar@nitp.ac.in",
+      "membership_id": "CA/2016/75603",
+      "membership_society": "COUNCIL OF ARCHITECTURE",
+      "start": "2018-03-20T18:30:00.000Z",
+      "end": "2030-12-30T18:30:00.000Z"
+    },
+    {
+      "id": "1740737030065",
+      "email": "preksha.ar@nitp.ac.in",
+      "membership_id": "2020-494",
+      "membership_society": "INSTITUTE OF TOWN PLANNERS",
+      "start": "2020-08-21T18:30:00.000Z",
+      "end": "Continue"
+    }
+  ],
+  "ipr": [],
+  "startups": [],
+  "conference_session_chairs": [],
+  "international_journal_reviewers": [],
+  "talks_and_lectures": [],
+  "honours_awards": [
+    {
+      "id": 79,
+      "email": "preksha.ar@nitp.ac.in",
+      "honour_award": "GOLD MEDAL IN BADMINTON SINGLES (JAZBA 2.0)",
+      "start_date": "2025-06-12T00:00:00.000Z",
+      "end_date": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "id": 80,
+      "email": "preksha.ar@nitp.ac.in",
+      "honour_award": "SILVER IN BADMINTON MIXED DOUBLES",
+      "start_date": "2025-06-12T00:00:00.000Z",
+      "end_date": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "id": 81,
+      "email": "preksha.ar@nitp.ac.in",
+      "honour_award": "BRONZE MEDAL IN TABLE TENNIS JAZBA 2.0",
+      "start_date": "2025-06-12T00:00:00.000Z",
+      "end_date": "2025-05-16T00:00:00.000Z"
+    }
+  ],
+  "special_lectures": [],
+  "visits_abroad": [],
+  "editorial_boards": [],
+  "mooc_courses": []
+}

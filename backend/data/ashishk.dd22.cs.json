@@ -1,0 +1,534 @@
+{
+  "profile": {
+    "id": 1522,
+    "name": "Ashish Kumar",
+    "email": "ashishk.dd22.cs@nitp.ac.in",
+    "role": 1,
+    "department": "developer",
+    "designation": "Developer",
+    "ext_no": "8083285661",
+    "research_interest": "Lead Developer",
+    "academic_responsibility": null,
+    "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1751984368467-3e733903f6a36bd9.jpg",
+    "administration": null,
+    "cv": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1751984098574-cf9e46c96f1c9871.pdf",
+    "linkedin": "https://www.linkedin.com/in/ashish-kumar-nitp",
+    "google_scholar": "https://www.Googleschlor.com/in/ashish-kumar-nitp",
+    "personal_webpage": "https://ashishk.vercel.app",
+    "scopus": "test scopus",
+    "vidwan": "vidwasn test",
+    "orcid": "orchid test",
+    "is_retired": 0,
+    "retirement_date": null,
+    "is_deleted": 0
+  },
+  "about_me": [
+    {
+      "id": 1,
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "content": "I'm Ashish Kumar, a passionate and driven tech enthusiast currently in my 4th year of a Dual Degree (B.Tech + M.Tech) in Computer Science with a specialization in Cyber Security at NIT Patna. With a solid foundation in both front-end and back-end development, I serve as the Lead Web Developer at the Web Development Cell (WDC), NIT Patna, where I work closely with a team to build innovative and responsive web applications.\nI\u2019m currently overseeing the entire lifecycle of our web operations\u2014from revamping authentication and verification systems to deploying both admin and public-facing portals. I played a lead role in designing and developing a new website that reflects both functionality and modern aesthetics.\nMy journey is fueled by curiosity and a deep commitment to clean, secure, and scalable code. I'm always eager to learn, collaborate, and build solutions that make a real impact.",
+      "created_at": "2025-01-20T16:40:00.000Z",
+      "updated_at": "2025-07-09T17:41:40.000Z"
+    }
+  ],
+  "education": [
+    {
+      "id": "1",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "certification": "B.Tech",
+      "institution": "NIT Patna",
+      "passing_year": "2022",
+      "specialization": "CSE"
+    },
+    {
+      "id": "5",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "certification": "M.Tech",
+      "institution": "NIT Patna",
+      "passing_year": "2025",
+      "specialization": "Cyber Security"
+    }
+  ],
+  "work_experience": [
+    {
+      "id": "WE002",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "work_experiences": "Research Assistant",
+      "institute": "NIT Patna",
+      "start_date": "2024-01-01T00:00:00.000Z",
+      "end_date": "2024-12-31"
+    }
+  ],
+  "journal_papers": [
+    {
+      "id": "1752061356490",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "authors": "Test Data",
+      "title": "Test Data",
+      "journal_name": "Test Data",
+      "volume": "Test Data",
+      "publication_year": 2025,
+      "pages": "459-456",
+      "journal_quartile": "Q3",
+      "publication_date": "2004-05-12T00:00:00.000Z",
+      "student_involved": 0,
+      "student_details": "",
+      "doi_url": "www.google.com",
+      "indexing": null,
+      "foreign_author_details": null,
+      "nationality_type": null,
+      "collaboraters": []
+    }
+  ],
+  "conference_papers": [
+    {
+      "id": "CP001",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "authors": "Ashish Kumar, Prof. A",
+      "title": "Deep Learning Advances",
+      "conference_name": "International Conference on AI",
+      "location": "New York",
+      "conference_year": 2024,
+      "conference_type": null,
+      "pages": "50-60",
+      "indexing": "Scopus",
+      "foreign_author": "Dr. Z (USA)",
+      "student_involved": "Yes",
+      "doi": "https://doi.org/10.1000/aiadvances",
+      "student_name": null,
+      "student_roll_no": null,
+      "foreign_author_name": null,
+      "foreign_author_country_name": null,
+      "foreign_author_institute_name": null,
+      "collaboraters": []
+    },
+    {
+      "id": "CP002",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "authors": "Anjali Singh, Prof. B",
+      "title": "ML Algorithms",
+      "conference_name": "AI and ML Conference",
+      "location": "London",
+      "conference_year": 2024,
+      "conference_type": null,
+      "pages": "150-160",
+      "indexing": "Scopus",
+      "foreign_author": "Dr. Y (UK)",
+      "student_involved": "No",
+      "doi": "https://doi.org/10.1000/mlalgorithms",
+      "student_name": null,
+      "student_roll_no": null,
+      "foreign_author_name": null,
+      "foreign_author_country_name": null,
+      "foreign_author_institute_name": null,
+      "collaboraters": []
+    }
+  ],
+  "book_chapters": [
+    {
+      "id": "BC001",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "authors": "Ashish Kumar",
+      "chapter_title": "Deep Learning",
+      "book_title": "AI Applications",
+      "pages": "10-30",
+      "publisher": "Springer",
+      "isbn": "1122334455",
+      "year": 2024,
+      "scopus": "Yes",
+      "doi": "https://doi.org/10.1000/deeplearning",
+      "collaboraters": []
+    },
+    {
+      "id": "BC002",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "authors": "Anjali Singh",
+      "chapter_title": "ML for Predictive Analytics",
+      "book_title": "ML Techniques",
+      "pages": "50-70",
+      "publisher": "Elsevier",
+      "isbn": "6677889900",
+      "year": 2024,
+      "scopus": "Yes",
+      "doi": "https://doi.org/10.1000/mlpredictive",
+      "collaboraters": []
+    }
+  ],
+  "edited_books": [
+    {
+      "id": "EB001",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "title": "AI Applications",
+      "editors": "Ashish Kumar, Prof. Z",
+      "publisher": "Springer",
+      "isbn": "1122334455",
+      "year": 2024,
+      "scopus": "Yes",
+      "doi": "https://doi.org/10.1000/aiapplications",
+      "collaboraters": []
+    },
+    {
+      "id": "EB002",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "title": "ML Techniques",
+      "editors": "Anjali Singh, Prof. X",
+      "publisher": "Elsevier",
+      "isbn": "6677889900",
+      "year": 2024,
+      "scopus": "Yes",
+      "doi": "https://doi.org/10.1000/mltechniques",
+      "collaboraters": []
+    }
+  ],
+  "textbooks": [
+    {
+      "id": "TB001",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "title": "Advanced AI Techniques",
+      "authors": "Ashish Kumar",
+      "publisher": "Springer",
+      "isbn": "1234567890",
+      "year": 2024,
+      "scopus": "Yes",
+      "doi": "https://doi.org/10.1000/advai",
+      "collaboraters": []
+    },
+    {
+      "id": "TB002",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "title": "Machine Learning Concepts",
+      "authors": "Anjali Singh",
+      "publisher": "Elsevier",
+      "isbn": "0987654321",
+      "year": 2024,
+      "scopus": "Yes",
+      "doi": "https://doi.org/10.1000/mlconcepts",
+      "collaboraters": []
+    }
+  ],
+  "patents": [],
+  "sponsored_projects": [
+    {
+      "id": "1751954488766",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "project_title": "test",
+      "funding_agency": "test",
+      "financial_outlay": "20000.00",
+      "start_date": "2012-04-11",
+      "end_date": "2025-05-11",
+      "investigators": "test",
+      "pi_institute": "test",
+      "status": "Ongoing",
+      "funds_received": "85201451.00",
+      "role": "other",
+      "collaboraters": []
+    }
+  ],
+  "consultancy_projects": [
+    {
+      "id": "1751954546708",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "project_title": "test",
+      "funding_agency": "test",
+      "financial_outlay": "8520.00",
+      "start_date": "2005-12-11T00:00:00.000Z",
+      "period_months": 12,
+      "investigators": "test",
+      "status": "Ongoing",
+      "role": "other",
+      "collaboraters": []
+    }
+  ],
+  "project_supervision": [
+    {
+      "id": "PS001",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "category": "Undergraduate",
+      "project_title": "AI Project",
+      "student_details": "Student: Ravi Kumar",
+      "internal_supervisors": "Prof. X",
+      "external_supervisors": "Dr. Y",
+      "start_date": null,
+      "end_date": null
+    },
+    {
+      "id": "PS002",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "category": "Postgraduate",
+      "project_title": "ML Project",
+      "student_details": "Student: Priya Sharma",
+      "internal_supervisors": "Prof. Z",
+      "external_supervisors": "Dr. W",
+      "start_date": null,
+      "end_date": null
+    }
+  ],
+  "phd_candidates": [
+    {
+      "id": "1737970518018",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "student_name": "Rajesh kumar",
+      "roll_no": "2206265",
+      "registration_year": 2025,
+      "registration_date": null,
+      "registration_type": "Part Time",
+      "research_area": "Test reasearch area",
+      "other_supervisors": "No",
+      "current_status": "Ongoing",
+      "completion_year": "2025",
+      "supervisor_type": null
+    },
+    {
+      "id": "PHD001",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "student_name": "Ashish Kumar",
+      "roll_no": "CS2022001",
+      "registration_year": 2024,
+      "registration_date": null,
+      "registration_type": "Full-time",
+      "research_area": "Artificial Intelligence",
+      "other_supervisors": "Prof. X, Prof. Y",
+      "current_status": "Ongoing",
+      "completion_year": "2027",
+      "supervisor_type": null
+    },
+    {
+      "id": "PHD002",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "student_name": "Anjali Singh",
+      "roll_no": "CS2022002",
+      "registration_year": 2024,
+      "registration_date": null,
+      "registration_type": "Full-time",
+      "research_area": "Machine Learning",
+      "other_supervisors": "Prof. Z, Prof. W",
+      "current_status": "Ongoing",
+      "completion_year": "2027",
+      "supervisor_type": null
+    }
+  ],
+  "internships": [
+    {
+      "id": "I001",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "student_name": "Ravi Kumar",
+      "qualification": "B.Tech",
+      "affiliation": "NIT Patna",
+      "project_title": "AI Research",
+      "start_date": "2024-05-01T00:00:00.000Z",
+      "end_date": "2024-07-31T00:00:00.000Z",
+      "student_type": "Summer"
+    },
+    {
+      "id": "I002",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "student_name": "Priya Sharma",
+      "qualification": "B.Tech",
+      "affiliation": "NIT Patna",
+      "project_title": "ML Research",
+      "start_date": "2024-06-01T00:00:00.000Z",
+      "end_date": "2024-08-31T00:00:00.000Z",
+      "student_type": "Winter"
+    }
+  ],
+  "teaching_engagement": [
+    {
+      "id": "TE001",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "semester": "Spring",
+      "level": "Undergraduate",
+      "course_number": "CS101",
+      "course_title": "Introduction to AI",
+      "course_type": "Lecture",
+      "student_count": 60,
+      "lectures": 30,
+      "tutorials": 15,
+      "practicals": 10,
+      "total_theory": 45,
+      "lab_hours": 30,
+      "years_offered": "2024"
+    },
+    {
+      "id": "TE002",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "semester": "Fall",
+      "level": "Postgraduate",
+      "course_number": "CS201",
+      "course_title": "Advanced ML",
+      "course_type": "Seminar",
+      "student_count": 30,
+      "lectures": 15,
+      "tutorials": 10,
+      "practicals": 5,
+      "total_theory": 25,
+      "lab_hours": 20,
+      "years_offered": "2024"
+    }
+  ],
+  "workshops_conferences": [
+    {
+      "id": "1737432157341",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Coordinator",
+      "event_name": "Tech Meet",
+      "sponsored_by": "NIT Patna",
+      "start_date": "2024-09-30T00:00:00.000Z",
+      "end_date": "2024-10-09T00:00:00.000Z",
+      "participants_count": 90,
+      "collaboraters": []
+    },
+    {
+      "id": "WC001",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Speaker",
+      "event_name": "AI Workshop",
+      "sponsored_by": "NIT Patna",
+      "start_date": "2024-06-01T00:00:00.000Z",
+      "end_date": "2024-06-03T00:00:00.000Z",
+      "participants_count": 50,
+      "collaboraters": []
+    },
+    {
+      "id": "WC002",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "event_type": "Conference",
+      "role": "Chairperson",
+      "event_name": "ML Conference",
+      "sponsored_by": "NIT Patna",
+      "start_date": "2024-07-01T00:00:00.000Z",
+      "end_date": "2024-07-03T00:00:00.000Z",
+      "participants_count": 100,
+      "collaboraters": []
+    }
+  ],
+  "institute_activities": [
+    {
+      "id": "1737218538845",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "role_position": "Lead Web Developer",
+      "start_date": "2025-01-14T00:00:00.000Z",
+      "end_date": "2025-01-23",
+      "institute_name": "NIT Patna"
+    },
+    {
+      "id": "IA001",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "role_position": "Coordinator",
+      "start_date": "2024-01-01T00:00:00.000Z",
+      "end_date": "2024-12-31",
+      "institute_name": null
+    }
+  ],
+  "department_activities": [
+    {
+      "id": "DA001",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "activity_description": "Organized ML Seminar",
+      "start_date": "2024-03-01T00:00:00.000Z",
+      "end_date": "2024-03-31 00:00:00",
+      "institute_name": "nit patns"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "1",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "membership_id": "M0012",
+      "membership_society": "IEEE",
+      "start": "2024-01-01",
+      "end": "2024-12-31"
+    },
+    {
+      "id": "2",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "membership_id": "M002",
+      "membership_society": "ACM",
+      "start": "2024-01-01",
+      "end": "2024-12-31"
+    }
+  ],
+  "ipr": [
+    {
+      "id": "1752061230697",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "title": "Test Data",
+      "type": "Copyright",
+      "registration_date": "2005-02-01T00:00:00.000Z",
+      "publication_date": "2006-05-12T00:00:00.000Z",
+      "grant_date": "2008-04-10T00:00:00.000Z",
+      "grant_no": "Test Data 001",
+      "applicant_name": "Ashish Kumar",
+      "inventors": "Test Data",
+      "collaboraters": []
+    }
+  ],
+  "startups": [
+    {
+      "id": "S001",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "startup_name": "AI Innovations",
+      "incubation_place": "NIT Patna",
+      "registration_date": "2024-01-01",
+      "owners_founders": "Ashish Kumar",
+      "annual_income": "1000000.00",
+      "pan_number": "ABCDE1234F",
+      "collaboraters": []
+    },
+    {
+      "id": "S002",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "startup_name": "ML Solutions",
+      "incubation_place": "NIT Patna",
+      "registration_date": "2024-01-01",
+      "owners_founders": "Anjali Singh",
+      "annual_income": "500000.00",
+      "pan_number": "XYZAB5678T",
+      "collaboraters": []
+    }
+  ],
+  "conference_session_chairs": [
+    {
+      "id": 11,
+      "conference_name": "Test -Content",
+      "institute_name": "NIT Patna",
+      "place": "Bihta",
+      "from_date": "2025-07-07T00:00:00.000Z",
+      "to_date": "2025-07-24T00:00:00.000Z",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "created_at": "2025-07-09T13:29:01.000Z"
+    }
+  ],
+  "international_journal_reviewers": [
+    {
+      "id": 45,
+      "name": "Test-Data",
+      "from_date": "2025-07-09T00:00:00.000Z",
+      "to_date": "2025-07-24T00:00:00.000Z",
+      "is_continuing": 0,
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "created_at": "2025-07-09T11:59:50.000Z"
+    }
+  ],
+  "talks_and_lectures": [
+    {
+      "id": 14,
+      "institute_name": "Test_Data",
+      "date": "2025-07-09T00:00:00.000Z",
+      "event_name": "Test_Data",
+      "email": "ashishk.dd22.cs@nitp.ac.in",
+      "created_at": "2025-07-09T14:37:33.000Z",
+      "topic": null,
+      "lecture_date": null,
+      "start_date": null,
+      "end_date": null,
+      "financed_by": null
+    }
+  ],
+  "honours_awards": [],
+  "special_lectures": [],
+  "visits_abroad": [],
+  "editorial_boards": [],
+  "mooc_courses": []
+}

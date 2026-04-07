@@ -1,0 +1,739 @@
+{
+  "profile": {
+    "id": 1512,
+    "name": "Dr. Ankur Chaurasia",
+    "email": "ankur.ph@nitp.ac.in",
+    "role": 6,
+    "department": "Applied Physics and Material Engineering",
+    "designation": "Assistant Professor",
+    "ext_no": "9457863796",
+    "research_interest": "Atomistic Modelling, Polymer Composites, Nanocomposites, High Entropy Alloys, Bio-Materials and Dynamic analysis of materials ",
+    "academic_responsibility": null,
+    "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1771242715320-063c87e8673d35cd.jpeg",
+    "administration": null,
+    "cv": "https://drive.google.com/open?authuser=0&sz=w320&id=1E-I6DPEvwqHZwsI8tDJYfuPvlLiFV659",
+    "linkedin": "https://www.linkedin.com/in/ankur-chaurasia-464296107",
+    "google_scholar": "https://scholar.google.com/citations?user=iXENr4IAAAAJ&hl=en",
+    "personal_webpage": "",
+    "scopus": "",
+    "vidwan": "",
+    "orcid": "https://orcid.org/0000-0002-2079-4683",
+    "is_retired": 0,
+    "retirement_date": null,
+    "is_deleted": 0
+  },
+  "about_me": [
+    {
+      "id": 40,
+      "email": "ankur.ph@nitp.ac.in",
+      "content": "Dr. Ankur is a highly skilled educator with a Ph.D. in Mechanical Engineering from IIT\nRoorkee, India (2018-2022), specializing in the static and dynamic behavior of hBN-based polymer\nnanocomposites. With expertise in both experimental and computational techniques, Dr. Ankur has\nworked on funded research projects such as the &quot;Covalently Functionalized Bio-inspired Composite\nProtective Structure Subjected to Impact Loading,&quot; supported by the Science and Engineering\nResearch Board (SERB), and &quot;Microwave Cladding of Tungsten Carbide on Stainless Steel Alloy (SS-\n410).&quot; He has made significant contributions to the field, publishing 15 SCI journals, 7 book chapters,\nand presenting at 11 international conferences. Proficient in advanced polymer synthesis and\ncharacterization, nanomaterial functionalization, and mechanical and thermal testing, Dr. Ankur has\na strong background in computational tools like LAMMPS, OVITO, and ANSYS, alongside hands-on\nexperience with material characterization techniques, including SEM/TEM, X-ray diffraction, and\ndynamic mechanical testing. With a passion for research and innovation, Dr. Ankur continues to\nmake impactful contributions to material science and mechanical engineering.",
+      "created_at": "2025-02-21T06:56:57.000Z",
+      "updated_at": "2025-09-03T01:22:47.000Z"
+    }
+  ],
+  "education": [
+    {
+      "id": "206",
+      "email": "ankur.ph@nitp.ac.in",
+      "certification": "B.Tech",
+      "institution": "Uttar Pradesh Technical University Lucknow",
+      "passing_year": "2012",
+      "specialization": "Mechanical Engineering"
+    },
+    {
+      "id": "207",
+      "email": "ankur.ph@nitp.ac.in",
+      "certification": "M.Tech",
+      "institution": "Indian Institute of Technology Roorkee",
+      "passing_year": "2016",
+      "specialization": "Production and Industrial Engineering"
+    },
+    {
+      "id": "208",
+      "email": "ankur.ph@nitp.ac.in",
+      "certification": "PhD",
+      "institution": "Indian Institute of Technology Roorkee",
+      "passing_year": "2022",
+      "specialization": "Mechanical Engineering"
+    }
+  ],
+  "work_experience": [
+    {
+      "id": "1740121065720",
+      "email": "ankur.ph@nitp.ac.in",
+      "work_experiences": "Sr. Lecturer",
+      "institute": "Pandit Deendayal Energy University Gandhinagar",
+      "start_date": "2016-06-12T00:00:00.000Z",
+      "end_date": "2018-07-05"
+    },
+    {
+      "id": "1740121121207",
+      "email": "ankur.ph@nitp.ac.in",
+      "work_experiences": "Assistant Professor (Grade 2)",
+      "institute": "Pandit Deendayal Energy University Gandhinagar ",
+      "start_date": "2022-07-09T00:00:00.000Z",
+      "end_date": "2024-06-24"
+    },
+    {
+      "id": "1740121153550",
+      "email": "ankur.ph@nitp.ac.in",
+      "work_experiences": "Assistant Professor (Grade 2)",
+      "institute": "National Institute of Technology Patna",
+      "start_date": "2024-06-25T00:00:00.000Z",
+      "end_date": null
+    }
+  ],
+  "journal_papers": [
+    {
+      "id": "1740741329918",
+      "email": "ankur.ph@nitp.ac.in",
+      "authors": "Nitin Kishore Rawat, Sandeep Kumar Singh, Ankur Chaurasia, Naman Jain, Abhishek Kumar Mishra, Akarsh Verma",
+      "title": "Non-Arrhenius migration and structural evolution of a faceted grain boundary in Ni-Cu alloy under shock-loading: Molecular dynamics simulations",
+      "journal_name": "Physica B Condensed Matter ",
+      "volume": "704",
+      "publication_year": 2025,
+      "pages": "417072",
+      "journal_quartile": "Q2",
+      "publication_date": "2025-05-01T00:00:00.000Z",
+      "student_involved": 0,
+      "student_details": "",
+      "doi_url": "10.1016/j.physb.2025.417072",
+      "indexing": null,
+      "foreign_author_details": null,
+      "nationality_type": null,
+      "collaboraters": []
+    },
+    {
+      "id": "1756863278035",
+      "email": "ankur.ph@nitp.ac.in",
+      "authors": "R Kumar, J Patel, A Parashar, A Chaurasia",
+      "title": "Tribo-Mechanical and Antibacterial Performance of 3D Printed hBN/PEGDA Nanocomposites for Load-Bearing Tissue Engineering Applications",
+      "journal_name": "ACS Applied Bio Materials",
+      "volume": "8",
+      "publication_year": 2025,
+      "pages": "6439-6454",
+      "journal_quartile": "Q1",
+      "publication_date": "2025-07-21T00:00:00.000Z",
+      "student_involved": 0,
+      "student_details": "",
+      "doi_url": "https://doi.org/10.1021/acsabm.5c00950",
+      "indexing": "SCI",
+      "foreign_author_details": "",
+      "nationality_type": "International",
+      "collaboraters": []
+    },
+    {
+      "id": "1756863538551",
+      "email": "ankur.ph@nitp.ac.in",
+      "authors": "Kaushlendra Kumar, Ankur Chaurasia, S. P. Harsha & Avinash Parashar",
+      "title": "Functionalized h-BN nanosheets with bonded interface for enhanced compressive strength of HDPE nanocomposite",
+      "journal_name": "Journal of Materials Science ",
+      "volume": "60",
+      "publication_year": 2025,
+      "pages": "6121-6137",
+      "journal_quartile": "Q1",
+      "publication_date": "2025-04-12T00:00:00.000Z",
+      "student_involved": 0,
+      "student_details": "",
+      "doi_url": "https://doi.org/10.1007/s10853-025-10841-6",
+      "indexing": "SCI",
+      "foreign_author_details": "",
+      "nationality_type": "International",
+      "collaboraters": []
+    },
+    {
+      "id": "1740741129336",
+      "email": "ankur.ph@nitp.ac.in",
+      "authors": "Raju Kumar,  Ankur Chaurasia,  Abhishek Tewari,  Avinash Parashar",
+      "title": "Atomistic modelling and experimental study of tensile strength of nanocomposite hydrogel",
+      "journal_name": " International Journal of Mechanical Sciences",
+      "volume": "277",
+      "publication_year": 2024,
+      "pages": "109397",
+      "journal_quartile": "Q1",
+      "publication_date": "2024-08-01T00:00:00.000Z",
+      "student_involved": 0,
+      "student_details": "",
+      "doi_url": "https://doi.org/10.1016/j.ijmecsci.2024.109397",
+      "indexing": null,
+      "foreign_author_details": null,
+      "nationality_type": null,
+      "collaboraters": []
+    }
+  ],
+  "conference_papers": [],
+  "book_chapters": [
+    {
+      "id": "1740741494460",
+      "email": "ankur.ph@nitp.ac.in",
+      "authors": "Ankur Chaurasia,  Sandeep Kumar Singh,  Akarsh Verma,  Avinash Parashar ",
+      "chapter_title": "Effect of reinforcing nanomaterials on the glass transient temperature and viscoelastic properties of polymer composites",
+      "book_title": "Dynamic Mechanical and Creep-Recovery Behavior of Polymer-Based Composites",
+      "pages": "203-215",
+      "publisher": "Elsevier",
+      "isbn": "9780443190094",
+      "year": 2025,
+      "scopus": "Scopus Index",
+      "doi": "https://doi.org/10.1016/B978-0-443-19009-4.00012-6",
+      "collaboraters": []
+    },
+    {
+      "id": "1760612404259",
+      "email": "ankur.ph@nitp.ac.in",
+      "authors": "Ankur Chaurasia, Mitul Kumar, Vishal Wankhede, Ankit Sharma & Pankaj Sahlot",
+      "chapter_title": "Effect of Laser Powder Bed Fusion Process Parameters on Density and Dimensional Accuracy of Printed Samples",
+      "book_title": "Advanced Materials and Manufacturing",
+      "pages": "3-16",
+      "publisher": "Springer",
+      "isbn": "978-981-96-8167-9",
+      "year": 2025,
+      "scopus": "Scopus Index",
+      "doi": "https://doi.org/10.1007/978-981-96-8167-9_1",
+      "collaboraters": []
+    },
+    {
+      "id": "1760612479012",
+      "email": "ankur.ph@nitp.ac.in",
+      "authors": "Ankur Chaurasia, Mitul Kumar, Vishal Wankhede, Ankit Sharma & Pankaj Sahlot",
+      "chapter_title": "Selective Laser Melting Process Parameter Optimisation for Surface Roughness and Hardness of AlSi10Mg",
+      "book_title": "Advanced Materials and Manufacturing",
+      "pages": "17-29",
+      "publisher": "Springer",
+      "isbn": "978-981-96-8167-9",
+      "year": 2025,
+      "scopus": "Scopus Index",
+      "doi": "https://doi.org/10.1007/978-981-96-8167-9_2",
+      "collaboraters": []
+    },
+    {
+      "id": "1769708364698",
+      "email": "ankur.ph@nitp.ac.in",
+      "authors": "Jenish Patel, Raju Kumar & Ankur Chaurasia",
+      "chapter_title": "Tribological and Mechanical Behaviour of Nanocomposite Hydrogel: A Review",
+      "book_title": " Recent Advances in Composite Materials and Structures",
+      "pages": "1-14",
+      "publisher": "Springer Nature",
+      "isbn": "978-981-96-5707-0",
+      "year": 2026,
+      "scopus": "Scopus Index",
+      "doi": "https://doi.org/10.1007/978-981-96-5707-0_1",
+      "collaboraters": []
+    },
+    {
+      "id": "1769708724263",
+      "email": "ankur.ph@nitp.ac.in",
+      "authors": "Salay Dhruv, Raju Kumar, Ankur Chaurasia",
+      "chapter_title": "3D Printing of Hydrogel Composites for Bioprosthetic Tricuspid Heart",
+      "book_title": " Recent Advances in Composite Materials and Structures",
+      "pages": "425-441",
+      "publisher": "Springer Nature",
+      "isbn": "978-981-96-5281-5",
+      "year": 2026,
+      "scopus": "Scopus Index",
+      "doi": "https://doi.org/10.1007/978-981-96-5281-5_38",
+      "collaboraters": []
+    }
+  ],
+  "edited_books": [],
+  "textbooks": [],
+  "patents": [],
+  "sponsored_projects": [
+    {
+      "id": "1769709382786",
+      "email": "ankur.ph@nitp.ac.in",
+      "project_title": "Crack Growth Studies in Propellant Tanks through Experiments & Theoretical Modelling",
+      "funding_agency": "Indian Space and Research Organization (ISRO)",
+      "financial_outlay": "2777600.00",
+      "start_date": "2025-09-07",
+      "end_date": null,
+      "investigators": "Dr. Ankur Chaurasia and Dr. Natraj Yedla",
+      "pi_institute": "National Institute of Technology Patna",
+      "status": "Ongoing",
+      "funds_received": "970000.00",
+      "role": "Principal Investigator",
+      "collaboraters": []
+    }
+  ],
+  "consultancy_projects": [],
+  "project_supervision": [
+    {
+      "id": "1769796056247",
+      "email": "ankur.ph@nitp.ac.in",
+      "category": "BTech",
+      "project_title": "Effect of conformational factor on Mechanical and Thermal Properties of Hydrogels ",
+      "student_details": "Shreya Mishra - 2252008",
+      "internal_supervisors": "Ankur Chaurasia",
+      "external_supervisors": "",
+      "start_date": "2025-06-30",
+      "end_date": "Continue"
+    }
+  ],
+  "phd_candidates": [
+    {
+      "id": "1769795830777",
+      "email": "ankur.ph@nitp.ac.in",
+      "student_name": "Pritesh Panchal",
+      "roll_no": "255AP004",
+      "registration_year": 2025,
+      "registration_date": "2025-08-11T00:00:00.000Z",
+      "registration_type": "Full Time",
+      "research_area": "Synthesis and Characterization of Hydrogels Using Experimental and Molecular Dynamics Approach",
+      "other_supervisors": "",
+      "current_status": "Comprehension",
+      "completion_year": "",
+      "supervisor_type": "Supervisor"
+    }
+  ],
+  "internships": [],
+  "teaching_engagement": [
+    {
+      "id": "1740378654117",
+      "email": "ankur.ph@nitp.ac.in",
+      "semester": "3",
+      "level": "UG",
+      "course_number": "PH-38104",
+      "course_title": "Applied Mechanics ",
+      "course_type": "Core",
+      "student_count": 10,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 38,
+      "lab_hours": 0,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740378706128",
+      "email": "ankur.ph@nitp.ac.in",
+      "semester": "5",
+      "level": "UG",
+      "course_number": "PH-58104",
+      "course_title": "Materials Characterization ",
+      "course_type": "Core",
+      "student_count": 8,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": -3,
+      "total_theory": 36,
+      "lab_hours": 0,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740378833226",
+      "email": "ankur.ph@nitp.ac.in",
+      "semester": "1",
+      "level": "UG",
+      "course_number": "PH-24101",
+      "course_title": "Physics Lab",
+      "course_type": "Core",
+      "student_count": 38,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 1,
+      "total_theory": 0,
+      "lab_hours": -1,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1756862739917",
+      "email": "ankur.ph@nitp.ac.in",
+      "semester": "6",
+      "level": "UG",
+      "course_number": "PH-68101",
+      "course_title": "Structure of Materials ",
+      "course_type": "Theory",
+      "student_count": 8,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 38,
+      "lab_hours": 0,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1756862981296",
+      "email": "ankur.ph@nitp.ac.in",
+      "semester": "2",
+      "level": "UG",
+      "course_number": "PH25101",
+      "course_title": "Physics Lab",
+      "course_type": "Lab",
+      "student_count": 44,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 1,
+      "total_theory": 0,
+      "lab_hours": 30,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769782280606",
+      "email": "ankur.ph@nitp.ac.in",
+      "semester": "7",
+      "level": "UG",
+      "course_number": "PH78101`",
+      "course_title": "Computational Materials Science: Foundations ",
+      "course_type": "Core",
+      "student_count": 8,
+      "lectures": 2,
+      "tutorials": 0,
+      "practicals": 1,
+      "total_theory": 32,
+      "lab_hours": 10,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769782335641",
+      "email": "ankur.ph@nitp.ac.in",
+      "semester": "5",
+      "level": "UG",
+      "course_number": "PH-58104",
+      "course_title": "Materials Characterization ",
+      "course_type": "Theory",
+      "student_count": 9,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 38,
+      "lab_hours": 0,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769783111891",
+      "email": "ankur.ph@nitp.ac.in",
+      "semester": "1",
+      "level": "UG",
+      "course_number": "AP011401/AP011501",
+      "course_title": "Engineering Physics Lab",
+      "course_type": "Lab",
+      "student_count": 24,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 1,
+      "total_theory": 0,
+      "lab_hours": 18,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769784061527",
+      "email": "ankur.ph@nitp.ac.in",
+      "semester": "1",
+      "level": "UG",
+      "course_number": "AP010401",
+      "course_title": "Engineering Physics Lab",
+      "course_type": "Lab",
+      "student_count": 37,
+      "lectures": -1,
+      "tutorials": -1,
+      "practicals": 9,
+      "total_theory": 0,
+      "lab_hours": 18,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769784482460",
+      "email": "ankur.ph@nitp.ac.in",
+      "semester": "2",
+      "level": "UG",
+      "course_number": "PH-24101",
+      "course_title": "Engineering Physics Lab",
+      "course_type": "Lab",
+      "student_count": 90,
+      "lectures": 0,
+      "tutorials": 0,
+      "practicals": 1,
+      "total_theory": 0,
+      "lab_hours": 28,
+      "years_offered": "2025"
+    }
+  ],
+  "workshops_conferences": [
+    {
+      "id": "1756865021640",
+      "email": "ankur.ph@nitp.ac.in",
+      "event_type": "Faculty Development Programme",
+      "role": "Participant",
+      "event_name": " Density Functional Theory  Modelling at Molecular Level using Gaussian: Spectral (IR, UV, NMR, Raman and Emission Characteristics),  Intermolecular Interactions, Chemical Reactions, Charge Transfer Studies (DFT-G) ",
+      "sponsored_by": "Centre for Advanced Computational Research, New Delhi, India",
+      "start_date": "2025-07-16T00:00:00.000Z",
+      "end_date": "2025-07-22T00:00:00.000Z",
+      "participants_count": 40,
+      "collaboraters": []
+    },
+    {
+      "id": "1756865133414",
+      "email": "ankur.ph@nitp.ac.in",
+      "event_type": "Faculty Development Programme",
+      "role": "Coordinator",
+      "event_name": "AI and Machine Learning in Smart & Advanced Materials  for Next-Gen Electronics and Sustainable Energy  Technologies",
+      "sponsored_by": "E and ICT Academy NIT Patna ",
+      "start_date": "2025-08-04T00:00:00.000Z",
+      "end_date": "2025-08-14T00:00:00.000Z",
+      "participants_count": 85,
+      "collaboraters": []
+    },
+    {
+      "id": "1756865232754",
+      "email": "ankur.ph@nitp.ac.in",
+      "event_type": "Faculty Development Programme",
+      "role": "Organizer",
+      "event_name": "Advancing Hydrogen Energy Frontiers: Artificial Intelligence, E-Mobility, and Sustainable Green Technologies",
+      "sponsored_by": "E and ICT Academy NIT Patna ",
+      "start_date": "2025-04-07T00:00:00.000Z",
+      "end_date": "2025-04-17T00:00:00.000Z",
+      "participants_count": 105,
+      "collaboraters": []
+    },
+    {
+      "id": "1756865326773",
+      "email": "ankur.ph@nitp.ac.in",
+      "event_type": "Faculty Development Programme",
+      "role": "Participant",
+      "event_name": "Hybrid Composite Material-Based Supercapacitors for Next Generation Portable Energy Storage Electronics",
+      "sponsored_by": "E and ICT Academy NIT Patna ",
+      "start_date": "2025-05-19T00:00:00.000Z",
+      "end_date": "2025-05-30T00:00:00.000Z",
+      "participants_count": 90,
+      "collaboraters": []
+    },
+    {
+      "id": "1756865444996",
+      "email": "ankur.ph@nitp.ac.in",
+      "event_type": "Faculty Development Programme",
+      "role": "Participant",
+      "event_name": "Sustainable Embedded Systems using smart Material and Structure: Need of Industrial Mechatronics Product",
+      "sponsored_by": "E and ICT Academy NIT Patna ",
+      "start_date": "2025-05-19T00:00:00.000Z",
+      "end_date": "2025-05-30T00:00:00.000Z",
+      "participants_count": 70,
+      "collaboraters": []
+    },
+    {
+      "id": "1769708078683",
+      "email": "ankur.ph@nitp.ac.in",
+      "event_type": "Faculty Development Programme",
+      "role": "Coordinator",
+      "event_name": "3D Printing and Digital Twin:  Enabling Smart Manufacturing and Predictive Engineering in Industry 5.0 Energy",
+      "sponsored_by": "E and ICT Academy NIT Patna ",
+      "start_date": "2025-09-08T00:00:00.000Z",
+      "end_date": "2025-09-18T00:00:00.000Z",
+      "participants_count": 72,
+      "collaboraters": []
+    },
+    {
+      "id": "1769787514632",
+      "email": "ankur.ph@nitp.ac.in",
+      "event_type": "Conference",
+      "role": "Participant",
+      "event_name": "International Conference on Current and Futuristic Research Trends in Manufacturing (CFRTM- 2025) ",
+      "sponsored_by": "IIT Bhubaneswar ",
+      "start_date": "2025-12-19T00:00:00.000Z",
+      "end_date": "2025-12-21T00:00:00.000Z",
+      "participants_count": 120,
+      "collaboraters": []
+    },
+    {
+      "id": "1769788510127",
+      "email": "ankur.ph@nitp.ac.in",
+      "event_type": "Conference",
+      "role": "Participant",
+      "event_name": "Frontiers in Nanomaterials Sciences: Aspects in Biotechnology and Chemical Engineering",
+      "sponsored_by": "Department of Science and Technology ",
+      "start_date": "2024-12-21T00:00:00.000Z",
+      "end_date": "6060-12-23T00:00:00.000Z",
+      "participants_count": 59,
+      "collaboraters": []
+    },
+    {
+      "id": "1769788598974",
+      "email": "ankur.ph@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Participant",
+      "event_name": "CBDE Pedagogy Workshop",
+      "sponsored_by": "Ministry of Education ",
+      "start_date": "2025-10-10T00:00:00.000Z",
+      "end_date": "2025-10-11T00:00:00.000Z",
+      "participants_count": 24,
+      "collaboraters": []
+    }
+  ],
+  "institute_activities": [
+    {
+      "id": "1756864659142",
+      "email": "ankur.ph@nitp.ac.in",
+      "role_position": "Professor of In-charge of Yoga and Meditation Club",
+      "start_date": "2025-08-15T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    }
+  ],
+  "department_activities": [
+    {
+      "id": "1740741540261",
+      "email": "ankur.ph@nitp.ac.in",
+      "activity_description": "Maintenance Coordinator ",
+      "start_date": "2024-08-01T00:00:00.000Z",
+      "end_date": "2025-07-10 00:00:00",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1756864721004",
+      "email": "ankur.ph@nitp.ac.in",
+      "activity_description": "Member of DRC Committee",
+      "start_date": "2025-08-16T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1756864740415",
+      "email": "ankur.ph@nitp.ac.in",
+      "activity_description": "Member of Department Purchase Committee",
+      "start_date": "2025-08-15T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1756864765488",
+      "email": "ankur.ph@nitp.ac.in",
+      "activity_description": "Examination Coordinator",
+      "start_date": "2025-07-11T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1756864806318",
+      "email": "ankur.ph@nitp.ac.in",
+      "activity_description": "Acedemic Audit Coordinator",
+      "start_date": "2025-07-11T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1756864849121",
+      "email": "ankur.ph@nitp.ac.in",
+      "activity_description": "Website Coordinator",
+      "start_date": "2025-07-11T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1769793969956",
+      "email": "ankur.ph@nitp.ac.in",
+      "activity_description": "Member of Board of Studies (Departmental)",
+      "start_date": "2025-07-15T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "1740380899422",
+      "email": "ankur.ph@nitp.ac.in",
+      "membership_id": "R-12300/L",
+      "membership_society": "The Indian Institute of Welding ",
+      "start": "2018-01-19T18:30:00.000Z",
+      "end": "Continue"
+    },
+    {
+      "id": "1740380974654",
+      "email": "ankur.ph@nitp.ac.in",
+      "membership_id": "LMB3601",
+      "membership_society": "Materials Research Society of India",
+      "start": "2023-01-12T18:30:00.000Z",
+      "end": "Continue"
+    },
+    {
+      "id": "1740381040447",
+      "email": "ankur.ph@nitp.ac.in",
+      "membership_id": "AM/343/23",
+      "membership_society": "Additive Manufacturing Society of India",
+      "start": "2023-01-12T18:30:00.000Z",
+      "end": "Continue"
+    },
+    {
+      "id": "1740381105325",
+      "email": "ankur.ph@nitp.ac.in",
+      "membership_id": "LM136311",
+      "membership_society": "The Indian Society for Technical Education",
+      "start": "2023-03-24T18:30:00.000Z",
+      "end": "Continue"
+    },
+    {
+      "id": "1740381241118",
+      "email": "ankur.ph@nitp.ac.in",
+      "membership_id": "AM3056107",
+      "membership_society": "The institution of Engineers (India) ",
+      "start": "2023-01-05T18:30:00.000Z",
+      "end": "Continue"
+    },
+    {
+      "id": "1740381291792",
+      "email": "ankur.ph@nitp.ac.in",
+      "membership_id": "330528",
+      "membership_society": "International Association of Engineers ",
+      "start": "2023-01-18T18:30:00.000Z",
+      "end": "Continue"
+    }
+  ],
+  "ipr": [],
+  "startups": [],
+  "conference_session_chairs": [],
+  "international_journal_reviewers": [
+    {
+      "id": 190,
+      "name": "Applied Biochemistry and Biotechnology",
+      "from_date": "2025-08-15T00:00:00.000Z",
+      "to_date": null,
+      "is_continuing": 1,
+      "email": "ankur.ph@nitp.ac.in",
+      "created_at": "2025-09-03T01:48:22.000Z"
+    },
+    {
+      "id": 191,
+      "name": "Journal of Materials Engineering and Performance ",
+      "from_date": "2025-08-02T00:00:00.000Z",
+      "to_date": null,
+      "is_continuing": 1,
+      "email": "ankur.ph@nitp.ac.in",
+      "created_at": "2025-09-03T01:49:16.000Z"
+    },
+    {
+      "id": 192,
+      "name": "Polymer Science and Engineering",
+      "from_date": "2025-08-13T00:00:00.000Z",
+      "to_date": null,
+      "is_continuing": 1,
+      "email": "ankur.ph@nitp.ac.in",
+      "created_at": "2025-09-03T01:49:53.000Z"
+    },
+    {
+      "id": 259,
+      "name": "Materials Today Communication ",
+      "from_date": "2025-09-01T00:00:00.000Z",
+      "to_date": null,
+      "is_continuing": 1,
+      "email": "ankur.ph@nitp.ac.in",
+      "created_at": "2025-09-29T09:46:39.000Z"
+    }
+  ],
+  "talks_and_lectures": [
+    {
+      "id": 123,
+      "institute_name": "National Institute of Technology Rourkela",
+      "date": "2025-09-15T10:30:40.000Z",
+      "event_name": "Sustainable Manufacturing & Industry 4.0: Special emphasis on 3D printing & microwave material processing (SMI 4.0)",
+      "email": "ankur.ph@nitp.ac.in",
+      "created_at": "2025-09-15T10:30:40.000Z",
+      "topic": "Simulating Mechanical and Physical Behaviour of Sustainable Materials using Molecular Dynamics",
+      "lecture_date": "2024-07-04T00:00:00.000Z",
+      "start_date": "2024-07-01T00:00:00.000Z",
+      "end_date": "2024-07-05T00:00:00.000Z",
+      "financed_by": "NIT Rourkela"
+    }
+  ],
+  "honours_awards": [],
+  "special_lectures": [],
+  "visits_abroad": [],
+  "editorial_boards": [],
+  "mooc_courses": []
+}

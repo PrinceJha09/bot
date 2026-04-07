@@ -1,0 +1,495 @@
+{
+  "profile": {
+    "id": 1513,
+    "name": "Dr. Amrita Mohan",
+    "email": "amrita.cs@nitp.ac.in",
+    "role": 3,
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "ext_no": "0",
+    "research_interest": "Deep Learning, Image Processing, Advanced Wireless and Mobile Networking, Geological Disaster Analysis ",
+    "academic_responsibility": null,
+    "image": "https://drive.google.com/thumbnail?authuser=0&sz=w320&id=1DNRLI9f0x0_xsoTBNH74iAjtae7LY_Oo",
+    "administration": null,
+    "cv": null,
+    "linkedin": "",
+    "google_scholar": "",
+    "personal_webpage": "",
+    "scopus": "",
+    "vidwan": "",
+    "orcid": "",
+    "is_retired": 0,
+    "retirement_date": null,
+    "is_deleted": 0
+  },
+  "about_me": [],
+  "education": [
+    {
+      "id": "541",
+      "email": "amrita.cs@nitp.ac.in",
+      "certification": "PhD",
+      "institution": "Motilal Nehru National Institute of Technology Allahabad",
+      "passing_year": "2022",
+      "specialization": "Image Processing"
+    }
+  ],
+  "work_experience": [
+    {
+      "id": "1742550415418",
+      "email": "amrita.cs@nitp.ac.in",
+      "work_experiences": "Assistant Professor",
+      "institute": "National Institute of Technology Patna",
+      "start_date": "2024-06-24T00:00:00.000Z",
+      "end_date": null
+    },
+    {
+      "id": "1742550500663",
+      "email": "amrita.cs@nitp.ac.in",
+      "work_experiences": "Assistant Professor",
+      "institute": "AITM, Varanasi",
+      "start_date": "2023-01-06T00:00:00.000Z",
+      "end_date": "2024-06-21"
+    },
+    {
+      "id": "1742550564315",
+      "email": "amrita.cs@nitp.ac.in",
+      "work_experiences": "Assistant Professor",
+      "institute": "G.L Bajaj Institute of Technology and Management, Greater Noida",
+      "start_date": "2016-08-01T00:00:00.000Z",
+      "end_date": "2017-08-22"
+    },
+    {
+      "id": "1742550617616",
+      "email": "amrita.cs@nitp.ac.in",
+      "work_experiences": "Assistant Professor",
+      "institute": "GIMT, Kanipla, Kurukshetra",
+      "start_date": "2014-01-01T00:00:00.000Z",
+      "end_date": "2016-06-30"
+    }
+  ],
+  "journal_papers": [
+    {
+      "id": "1742553840853",
+      "email": "amrita.cs@nitp.ac.in",
+      "authors": "M Singh, KN Singh, Amrita Mohan, AK Singh, Huiyu Zhou",
+      "title": "Deep learning based medical image segmentation for encryption with copyright protection through data hiding",
+      "journal_name": "Computers and Electrical Engineering",
+      "volume": "",
+      "publication_year": 2025,
+      "pages": "",
+      "journal_quartile": "",
+      "publication_date": null,
+      "student_involved": 0,
+      "student_details": "",
+      "doi_url": "",
+      "indexing": null,
+      "foreign_author_details": null,
+      "nationality_type": null,
+      "collaboraters": []
+    }
+  ],
+  "conference_papers": [
+    {
+      "id": "1742553187479",
+      "email": "amrita.cs@nitp.ac.in",
+      "authors": "NK Yadav, A Mohan, OP Singh, AK Singh, AK Agrawal",
+      "title": "Digital Images Encryption using PWLCM and Sine Map",
+      "conference_name": " Sixth International Conference on Computational Intelligence in Communications and Business Analytics (CICBA-2024) ",
+      "location": "NIT Patna",
+      "conference_year": 2024,
+      "conference_type": null,
+      "pages": "",
+      "indexing": "",
+      "foreign_author": "",
+      "student_involved": "",
+      "doi": "",
+      "student_name": null,
+      "student_roll_no": null,
+      "foreign_author_name": null,
+      "foreign_author_country_name": null,
+      "foreign_author_institute_name": null,
+      "collaboraters": []
+    },
+    {
+      "id": "1742553257798",
+      "email": "amrita.cs@nitp.ac.in",
+      "authors": "Priyanka, A Mohan, KN Singh, AK Singh, AK Agrawal",
+      "title": "D2StegE: Using Decteron2 to Segment Medical Image With Security Through Steganography and Encryption",
+      "conference_name": "Sixth International Conference on Computational Intelligence in Communications and Business Analytics (CICBA-2024)",
+      "location": "NIT Patna",
+      "conference_year": 2024,
+      "conference_type": null,
+      "pages": "",
+      "indexing": "",
+      "foreign_author": "",
+      "student_involved": "",
+      "doi": "",
+      "student_name": null,
+      "student_roll_no": null,
+      "foreign_author_name": null,
+      "foreign_author_country_name": null,
+      "foreign_author_institute_name": null,
+      "collaboraters": []
+    },
+    {
+      "id": "1742553673271",
+      "email": "amrita.cs@nitp.ac.in",
+      "authors": "U Tripathi, M Singh, A Mohan, SK Tripathy",
+      "title": "Early Diabetic Retinopathy Severity Level Detection",
+      "conference_name": "21st IEEE India Council International Conference (INDICON) 2024",
+      "location": "IIT Kharagpur",
+      "conference_year": 2024,
+      "conference_type": null,
+      "pages": "",
+      "indexing": "",
+      "foreign_author": "",
+      "student_involved": "",
+      "doi": "",
+      "student_name": null,
+      "student_roll_no": null,
+      "foreign_author_name": null,
+      "foreign_author_country_name": null,
+      "foreign_author_institute_name": null,
+      "collaboraters": []
+    }
+  ],
+  "book_chapters": [
+    {
+      "id": "1768902769478",
+      "email": "amrita.cs@nitp.ac.in",
+      "authors": "A Mohan, P Verma",
+      "chapter_title": "Robotics in Healthcare: Advancements, Challenges and Future Directions",
+      "book_title": "Transformative Technologies, Revolutionizing Healthcare Through Computing and Communication",
+      "pages": "1-9",
+      "publisher": "(Accepted, online relaese date 11/03/2026)",
+      "isbn": "ISBN 9781032959917",
+      "year": 2026,
+      "scopus": "",
+      "doi": "",
+      "collaboraters": []
+    }
+  ],
+  "edited_books": [],
+  "textbooks": [],
+  "patents": [],
+  "sponsored_projects": [],
+  "consultancy_projects": [],
+  "project_supervision": [
+    {
+      "id": "1742551835551",
+      "email": "amrita.cs@nitp.ac.in",
+      "category": "MTech",
+      "project_title": "Deep Learning Algorithms for Real-time Object Detection (Tentative)",
+      "student_details": "Shreya Singh (2455009)",
+      "internal_supervisors": "",
+      "external_supervisors": "",
+      "start_date": "2025-01-19",
+      "end_date": "Continue"
+    },
+    {
+      "id": "1742552126759",
+      "email": "amrita.cs@nitp.ac.in",
+      "category": "BTech",
+      "project_title": "Exploring Super-Resolution Algorithms for Image Enhancement",
+      "student_details": "Abhishek Anand (2246015), Ashish Anand(2247025), Patil Sarth Sachin (2247014)",
+      "internal_supervisors": "",
+      "external_supervisors": "",
+      "start_date": "2025-02-03",
+      "end_date": "2025-05-04T18:30:00.000Z"
+    },
+    {
+      "id": "1742552386750",
+      "email": "amrita.cs@nitp.ac.in",
+      "category": "BTech",
+      "project_title": "Road damage detection using deep learning algorithm",
+      "student_details": "Sunidhi Kumari (2246030), Sanjay Kumar Aachla (2247028), Deepak Kumar Tati (2246028)",
+      "internal_supervisors": "",
+      "external_supervisors": "",
+      "start_date": "2025-02-03",
+      "end_date": "Continue"
+    },
+    {
+      "id": "1768901719958",
+      "email": "amrita.cs@nitp.ac.in",
+      "category": "BTech",
+      "project_title": "Deep learning based disaster monitoring and analysis",
+      "student_details": "Kavya - 2206061, Priyanshu - 2206250, Aditi - 2206115",
+      "internal_supervisors": "",
+      "external_supervisors": "",
+      "start_date": "2025-07-31",
+      "end_date": "Continue"
+    }
+  ],
+  "phd_candidates": [
+    {
+      "id": "1769684046505",
+      "email": "amrita.cs@nitp.ac.in",
+      "student_name": "Romy ",
+      "roll_no": "255CS011",
+      "registration_year": 2026,
+      "registration_date": "2026-01-14T00:00:00.000Z",
+      "registration_type": "Full Time",
+      "research_area": "Computer Vision & Image Processing (Tentative)",
+      "other_supervisors": "",
+      "current_status": "Admission",
+      "completion_year": "",
+      "supervisor_type": ""
+    }
+  ],
+  "internships": [
+    {
+      "id": "1768901912902",
+      "email": "amrita.cs@nitp.ac.in",
+      "student_name": "Dipti Verma",
+      "qualification": "UG",
+      "affiliation": "Bharati Vidyapeeth (Deemed to be university) Pune College of Engineering",
+      "project_title": "Machine learning based object detection techniques",
+      "start_date": "2026-01-11T00:00:00.000Z",
+      "end_date": null,
+      "student_type": "External"
+    }
+  ],
+  "teaching_engagement": [
+    {
+      "id": "1753352647953",
+      "email": "amrita.cs@nitp.ac.in",
+      "semester": "1",
+      "level": "UG",
+      "course_number": "CS14106 ",
+      "course_title": "IT Workshop ",
+      "course_type": "Elective",
+      "student_count": 80,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 35,
+      "lab_hours": 2,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1753352911896",
+      "email": "amrita.cs@nitp.ac.in",
+      "semester": "5",
+      "level": "UG",
+      "course_number": "CS5464 ",
+      "course_title": "Cyber Security",
+      "course_type": "Elective",
+      "student_count": 78,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 43,
+      "lab_hours": 0,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1753353380281",
+      "email": "amrita.cs@nitp.ac.in",
+      "semester": "2",
+      "level": "UG",
+      "course_number": "CS24108 ",
+      "course_title": "Computer Organization",
+      "course_type": "Core",
+      "student_count": 80,
+      "lectures": 2,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 43,
+      "lab_hours": 25,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1753353555807",
+      "email": "amrita.cs@nitp.ac.in",
+      "semester": "4",
+      "level": "PG",
+      "course_number": "MC470205",
+      "course_title": "Adhoc and Sensor Networks",
+      "course_type": "Elective",
+      "student_count": 65,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 40,
+      "lab_hours": 0,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1768888615990",
+      "email": "amrita.cs@nitp.ac.in",
+      "semester": "1",
+      "level": "PG",
+      "course_number": "CS011904",
+      "course_title": "Introduction to Informatics",
+      "course_type": "Core",
+      "student_count": 76,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": -1,
+      "total_theory": 45,
+      "lab_hours": 0,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1768889929550",
+      "email": "amrita.cs@nitp.ac.in",
+      "semester": "2",
+      "level": "UG",
+      "course_number": "CS020202",
+      "course_title": "Software Systems",
+      "course_type": "Core",
+      "student_count": 76,
+      "lectures": 4,
+      "tutorials": 0,
+      "practicals": 1,
+      "total_theory": 45,
+      "lab_hours": 27,
+      "years_offered": "2026"
+    },
+    {
+      "id": "1769708325204",
+      "email": "amrita.cs@nitp.ac.in",
+      "semester": "1",
+      "level": "UG",
+      "course_number": "EAA14102",
+      "course_title": "EAA-Swachha Bharat Mission (SBM)",
+      "course_type": "Lab",
+      "student_count": 100,
+      "lectures": 2,
+      "tutorials": 2,
+      "practicals": 2,
+      "total_theory": 0,
+      "lab_hours": 35,
+      "years_offered": "2025"
+    }
+  ],
+  "workshops_conferences": [
+    {
+      "id": "1753354374080",
+      "email": "amrita.cs@nitp.ac.in",
+      "event_type": "Faculty Development Programme",
+      "role": "Coordinator",
+      "event_name": "\u201cCurrent Challenges in Cyber Security with Blockchain and IDS in IoT Domain\u201d",
+      "sponsored_by": "Electronics and ICT Academy, NIT Patna, Supported By Ministry of Electronics and Information Technology (MeitY), Govt. of India",
+      "start_date": "2025-01-20T00:00:00.000Z",
+      "end_date": "2025-01-24T00:00:00.000Z",
+      "participants_count": 80,
+      "collaboraters": []
+    },
+    {
+      "id": "1753355619109",
+      "email": "amrita.cs@nitp.ac.in",
+      "event_type": "Faculty Development Programme",
+      "role": "Coordinator",
+      "event_name": "\u201cMachine Learning for Computer Vision and Image Processing\u201d",
+      "sponsored_by": "Electronics and ICT Academy, NIT Patna, Supported By Ministry of Electronics and Information Technology (MeitY), Govt. of India",
+      "start_date": "2025-05-12T00:00:00.000Z",
+      "end_date": "2025-05-18T00:00:00.000Z",
+      "participants_count": 105,
+      "collaboraters": []
+    }
+  ],
+  "institute_activities": [],
+  "department_activities": [
+    {
+      "id": "1740121766820",
+      "email": "amrita.cs@nitp.ac.in",
+      "activity_description": "Departmental Library Coordinator",
+      "start_date": "2024-09-08T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    },
+    {
+      "id": "1753353720608",
+      "email": "amrita.cs@nitp.ac.in",
+      "activity_description": "Student activity and sports coordinator",
+      "start_date": "2025-07-16T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1756195683797",
+      "email": "amrita.cs@nitp.ac.in",
+      "activity_description": "PI (Programming Lab)",
+      "start_date": "2025-07-28T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1756195739486",
+      "email": "amrita.cs@nitp.ac.in",
+      "activity_description": "PI (Ph.D. Scholar Lab)",
+      "start_date": "2025-07-28T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology, Patna"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "1740122562075",
+      "email": "amrita.cs@nitp.ac.in",
+      "membership_id": "10532165",
+      "membership_society": "IEEE",
+      "start": "2024-10-27T18:30:00.000Z",
+      "end": "Continue"
+    }
+  ],
+  "ipr": [],
+  "startups": [],
+  "conference_session_chairs": [
+    {
+      "id": 18,
+      "conference_name": "7th International Conference, Information Systems and Management Science (ISMS)",
+      "institute_name": "Department of Computer Engineering, NIT Kurukshetra",
+      "place": "Kurukshetra, Haryana, India",
+      "from_date": "2025-02-22T00:00:00.000Z",
+      "to_date": "2025-02-23T00:00:00.000Z",
+      "email": "amrita.cs@nitp.ac.in",
+      "created_at": "2025-07-24T10:46:00.000Z"
+    }
+  ],
+  "international_journal_reviewers": [
+    {
+      "id": 463,
+      "name": "Scientific Reports",
+      "from_date": "2023-05-07T00:00:00.000Z",
+      "to_date": "2024-12-21T00:00:00.000Z",
+      "is_continuing": 0,
+      "email": "amrita.cs@nitp.ac.in",
+      "created_at": "2026-01-29T09:22:49.000Z"
+    },
+    {
+      "id": 465,
+      "name": "Earth Science Informatics, Springer Nature",
+      "from_date": "2024-01-30T00:00:00.000Z",
+      "to_date": null,
+      "is_continuing": 1,
+      "email": "amrita.cs@nitp.ac.in",
+      "created_at": "2026-01-29T09:25:14.000Z"
+    },
+    {
+      "id": 466,
+      "name": "Signal, Image and Video Processing, Springer Nature",
+      "from_date": "2024-12-27T00:00:00.000Z",
+      "to_date": "2025-01-28T00:00:00.000Z",
+      "is_continuing": 0,
+      "email": "amrita.cs@nitp.ac.in",
+      "created_at": "2026-01-29T09:28:10.000Z"
+    },
+    {
+      "id": 467,
+      "name": "National Science Centre (Research Project Funding Agency), Poland",
+      "from_date": "2025-09-05T00:00:00.000Z",
+      "to_date": null,
+      "is_continuing": 1,
+      "email": "amrita.cs@nitp.ac.in",
+      "created_at": "2026-01-29T09:32:50.000Z"
+    }
+  ],
+  "talks_and_lectures": [],
+  "honours_awards": [],
+  "special_lectures": [],
+  "visits_abroad": [],
+  "editorial_boards": [],
+  "mooc_courses": []
+}

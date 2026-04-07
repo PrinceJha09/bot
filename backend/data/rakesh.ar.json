@@ -1,0 +1,686 @@
+{
+  "profile": {
+    "id": 1259,
+    "name": "Ar. Rakesh Kumar",
+    "email": "rakesh.ar@nitp.ac.in",
+    "role": 3,
+    "department": "Architecture",
+    "designation": "Assistant Professor",
+    "ext_no": "+91-xxxxxx",
+    "research_interest": "Urban and Regional Planning, Architecture ",
+    "academic_responsibility": null,
+    "image": "https://drive.google.com/thumbnail?authuser=0&sz=w320&id=1OE8f3Iwb3grPeX0JnNkAtLmFQLC0Cyjt",
+    "administration": null,
+    "cv": null,
+    "linkedin": "",
+    "google_scholar": "https://scholar.google.com/citations?user=XMKoUHMAAAAJ&hl=en",
+    "personal_webpage": "",
+    "scopus": "",
+    "vidwan": "",
+    "orcid": "https://orcid.org/0000-0002-2085-6709",
+    "is_retired": 0,
+    "retirement_date": null,
+    "is_deleted": 0
+  },
+  "about_me": [
+    {
+      "id": 88,
+      "email": "rakesh.ar@nitp.ac.in",
+      "content": "As an Assistant Professor in the Department of Architecture and Planning, i am likely to play a pivotal role in both the academic and professional development of students. I taught undergraduate and Post Graduate courses, conduct research, and contribute to the development of the academic community within the Institute. ",
+      "created_at": "2025-02-28T09:19:20.000Z",
+      "updated_at": "2025-02-28T09:19:20.000Z"
+    }
+  ],
+  "education": [
+    {
+      "id": "450",
+      "email": "rakesh.ar@nitp.ac.in",
+      "certification": "B.Arch",
+      "institution": "Maulana Azad National Institute of Technology Bhopal, Madhya Pradesh",
+      "passing_year": "2011",
+      "specialization": "Architecture"
+    },
+    {
+      "id": "451",
+      "email": "rakesh.ar@nitp.ac.in",
+      "certification": "M.Plan",
+      "institution": "School of Planning and Architecture, Bhopal",
+      "passing_year": "2013",
+      "specialization": "Urban and Regional Planning"
+    }
+  ],
+  "work_experience": [
+    {
+      "id": "1740732976439",
+      "email": "rakesh.ar@nitp.ac.in",
+      "work_experiences": "Assistant Professor",
+      "institute": "Amity University Haryana",
+      "start_date": "2013-08-27T00:00:00.000Z",
+      "end_date": "2018-08-30"
+    },
+    {
+      "id": "1740733049312",
+      "email": "rakesh.ar@nitp.ac.in",
+      "work_experiences": "Assistant Professor",
+      "institute": "Cihan University Erbil Iraq",
+      "start_date": "2018-09-20T00:00:00.000Z",
+      "end_date": "2019-08-01"
+    },
+    {
+      "id": "1740733092806",
+      "email": "rakesh.ar@nitp.ac.in",
+      "work_experiences": "Assistant Professor (Grade 2)",
+      "institute": "Amity University Rajasthan",
+      "start_date": "2019-08-27T00:00:00.000Z",
+      "end_date": "2020-12-25"
+    },
+    {
+      "id": "1740733135290",
+      "email": "rakesh.ar@nitp.ac.in",
+      "work_experiences": "Assistant Professor (Grade 1)",
+      "institute": "National Institute of Technology Patna",
+      "start_date": "2022-10-07T00:00:00.000Z",
+      "end_date": "2024-12-30"
+    },
+    {
+      "id": "1756548511072",
+      "email": "rakesh.ar@nitp.ac.in",
+      "work_experiences": "Assistant Professor (Grade 2)",
+      "institute": "National Institute of Technology Patna",
+      "start_date": "2024-12-31T00:00:00.000Z",
+      "end_date": null
+    }
+  ],
+  "journal_papers": [
+    {
+      "id": "1740739864198",
+      "email": "rakesh.ar@nitp.ac.in",
+      "authors": "Rakesh Kumar, Jagdish Singh",
+      "title": "Application of the RUSLE Modeling Tool for Quantification of Soil Erosion towards Sustainable Planning: The Case of Kosi River Basin, Bihar, India",
+      "journal_name": "Engineering, Technology & Applied Science Research",
+      "volume": "15",
+      "publication_year": 2025,
+      "pages": "19910-19916",
+      "journal_quartile": "Q2",
+      "publication_date": "2025-02-01T00:00:00.000Z",
+      "student_involved": 0,
+      "student_details": "",
+      "doi_url": " https://doi.org/10.48084/etasr.9088",
+      "indexing": null,
+      "foreign_author_details": null,
+      "nationality_type": null,
+      "collaboraters": []
+    },
+    {
+      "id": "1769706683028",
+      "email": "rakesh.ar@nitp.ac.in",
+      "authors": "Rakesh Kumar, Jagdish Singh, Ravish Kumar",
+      "title": "\t\u201cForecasting Channel Shifts in the Kosi River Basin: Integrated GIS and Time-Series Modelling.\u201d",
+      "journal_name": "Sigma Journal of Engineering and Natural Sciences",
+      "volume": "Accepted",
+      "publication_year": 2025,
+      "pages": "na",
+      "journal_quartile": "Q4",
+      "publication_date": null,
+      "student_involved": 0,
+      "student_details": "",
+      "doi_url": "",
+      "indexing": "ESCI",
+      "foreign_author_details": "",
+      "nationality_type": "International",
+      "collaboraters": [
+        "ravish@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1769706753952",
+      "email": "rakesh.ar@nitp.ac.in",
+      "authors": "Rakesh Kumar, Jagdish Singh",
+      "title": "\u201cQuantifying Geomorphic Change and Forecasting Channel Shifts in the Kosi River Basin Using Integrated GIS and ARIMA-ETS-Prophet Modelling\u201d",
+      "journal_name": "Current Science",
+      "volume": "Accepted",
+      "publication_year": 2025,
+      "pages": "na",
+      "journal_quartile": "Q2",
+      "publication_date": null,
+      "student_involved": 0,
+      "student_details": "",
+      "doi_url": "",
+      "indexing": "SCIE",
+      "foreign_author_details": "",
+      "nationality_type": "International",
+      "collaboraters": []
+    }
+  ],
+  "conference_papers": [
+    {
+      "id": "1740740384564",
+      "email": "rakesh.ar@nitp.ac.in",
+      "authors": "Milind Ashok Kamble,Rakesh\u00a0Kumar",
+      "title": "Vaishali's Sacred Spaces: An Architectural Exploration of Buddhist\u00a0Heritage",
+      "conference_name": "International Conference on Religious Architecture (ICRA\u00a0-2024)",
+      "location": "Patna",
+      "conference_year": 2024,
+      "conference_type": null,
+      "pages": "8",
+      "indexing": "Other",
+      "foreign_author": "",
+      "student_involved": "",
+      "doi": "",
+      "student_name": null,
+      "student_roll_no": null,
+      "foreign_author_name": null,
+      "foreign_author_country_name": null,
+      "foreign_author_institute_name": null,
+      "collaboraters": []
+    },
+    {
+      "id": "1769705421098",
+      "email": "rakesh.ar@nitp.ac.in",
+      "authors": "Rakesh Kumar, Jagdish Singh, Ravish Kumar",
+      "title": "Indigenous Flood-Resilient Housing, State Interventions, and Regional  Planning: Lessons from Northern Bihar, India",
+      "conference_name": "WET-WAR 2025",
+      "location": "National Institute of Technology Patna",
+      "conference_year": 2026,
+      "conference_type": "National",
+      "pages": "42",
+      "indexing": "Other",
+      "foreign_author": "no",
+      "student_involved": "no",
+      "doi": "",
+      "student_name": "",
+      "student_roll_no": "",
+      "foreign_author_name": "",
+      "foreign_author_country_name": "",
+      "foreign_author_institute_name": "",
+      "collaboraters": [
+        "ravish.ar@nitp.ac.in"
+      ]
+    }
+  ],
+  "book_chapters": [],
+  "edited_books": [],
+  "textbooks": [],
+  "patents": [
+    {
+      "id": "1756551030834",
+      "email": "rakesh.ar@nitp.ac.in",
+      "title": "AN ASSEMBLY TO SUPPORT FEET OF A USER WHILE USING A WATER CLOSET",
+      "type": "Patent",
+      "registration_date": "2025-04-04T00:00:00.000Z",
+      "publication_date": "2026-04-30T00:00:00.000Z",
+      "grant_date": "2026-01-30T00:00:00.000Z",
+      "grant_no": "579628",
+      "applicant_name": "National Institute of Technology Patna",
+      "inventors": "Rakesh Kumar"
+    }
+  ],
+  "sponsored_projects": [],
+  "consultancy_projects": [
+    {
+      "id": "1759128705936",
+      "email": "rakesh.ar@nitp.ac.in",
+      "project_title": "Partition Drawing of ITI Tegra, Bihar ",
+      "funding_agency": "MVRSG ENTERPRISES, PATNA",
+      "financial_outlay": "41418.00",
+      "start_date": "2025-07-01T00:00:00.000Z",
+      "period_months": 3,
+      "investigators": "Dr. Ravish Kumar, Ar. Rakesh Kumar, Dr. Sri Krishna Singh",
+      "status": "Ongoing",
+      "role": "Co Principal Investigator",
+      "collaboraters": []
+    }
+  ],
+  "project_supervision": [
+    {
+      "id": "1740739134393",
+      "email": "rakesh.ar@nitp.ac.in",
+      "category": "Other",
+      "project_title": "Meditation centre and Resort Muzaffarpur",
+      "student_details": "Name Sanober Bano -RollNumber 1905016",
+      "internal_supervisors": "Rakesh Kumar",
+      "external_supervisors": "",
+      "start_date": "2024-02-22T00:00:00.000Z",
+      "end_date": "2024-06-24T18:30:00.000Z"
+    },
+    {
+      "id": "1740739296625",
+      "email": "rakesh.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "Convention Centre",
+      "student_details": "Name Harshit Raj- RollNumber1905005",
+      "internal_supervisors": "Rakesh Kumar",
+      "external_supervisors": "",
+      "start_date": "2024-02-22T00:00:00.000Z",
+      "end_date": "2024-06-24T18:30:00.000Z"
+    },
+    {
+      "id": "1740739489231",
+      "email": "rakesh.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "Way Side Amenity Centre At Uttar Pradesh India",
+      "student_details": "NameMadhushree Yadav-RollNumber1905021",
+      "internal_supervisors": "Rakesh Kumar",
+      "external_supervisors": "",
+      "start_date": "2024-02-21",
+      "end_date": "2024-06-24T18:30:00.000Z"
+    },
+    {
+      "id": "1740739620470",
+      "email": "rakesh.ar@nitp.ac.in",
+      "category": "BTech",
+      "project_title": "N/A",
+      "student_details": "NameRicha Sindhu-RollNumber1905008",
+      "internal_supervisors": "Rakesh Kumar",
+      "external_supervisors": "",
+      "start_date": "2024-02-21",
+      "end_date": "2024-06-24T18:30:00.000Z"
+    },
+    {
+      "id": "1756551882266",
+      "email": "rakesh.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "Secretariat Building",
+      "student_details": "Bhaviya Sri - 2005023",
+      "internal_supervisors": "Rakesh Kumar",
+      "external_supervisors": "",
+      "start_date": "2025-01-07T00:00:00.000Z",
+      "end_date": "2025-05-14T18:30:00.000Z"
+    },
+    {
+      "id": "1756551986979",
+      "email": "rakesh.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "N/A",
+      "student_details": "Suraj Kumar - 2005024",
+      "internal_supervisors": "Rakesh Kumar",
+      "external_supervisors": "",
+      "start_date": "2025-01-06",
+      "end_date": "2025-05-14T18:30:00.000Z"
+    },
+    {
+      "id": "1756552042114",
+      "email": "rakesh.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "N/A",
+      "student_details": "Gokul - 2005025",
+      "internal_supervisors": "Rakesh Kumar",
+      "external_supervisors": "",
+      "start_date": "2025-01-06",
+      "end_date": "2025-05-14T18:30:00.000Z"
+    },
+    {
+      "id": "1756552091793",
+      "email": "rakesh.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "N/A",
+      "student_details": "Aman Kumar Sahu - 2005026",
+      "internal_supervisors": "Rakesh Kumar",
+      "external_supervisors": "",
+      "start_date": "2025-01-06",
+      "end_date": "2025-05-14T18:30:00.000Z"
+    },
+    {
+      "id": "1769704569821",
+      "email": "rakesh.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "Housing",
+      "student_details": "Md Rehan Abedin - 2105023",
+      "internal_supervisors": "Rakesh Kumar",
+      "external_supervisors": "",
+      "start_date": "2026-01-12",
+      "end_date": "Continue"
+    },
+    {
+      "id": "1769704643264",
+      "email": "rakesh.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "Urban Haat",
+      "student_details": "Ritik Raj - 2106041",
+      "internal_supervisors": "Rakesh Kumar",
+      "external_supervisors": "",
+      "start_date": "2026-01-12T00:00:00.000Z",
+      "end_date": "Continue"
+    },
+    {
+      "id": "1769704739010",
+      "email": "rakesh.ar@nitp.ac.in",
+      "category": "B.Arch",
+      "project_title": "Multi Specialty Hospital",
+      "student_details": "Suraj yadav - 2105026",
+      "internal_supervisors": "Rakesh Kumar",
+      "external_supervisors": "",
+      "start_date": "2026-01-12T00:00:00.000Z",
+      "end_date": "Continue"
+    }
+  ],
+  "phd_candidates": [],
+  "internships": [
+    {
+      "id": "1759128916472",
+      "email": "rakesh.ar@nitp.ac.in",
+      "student_name": "Aryaveer Anand ",
+      "qualification": "UG",
+      "affiliation": "Birla Institute of Technology, Patna campus ",
+      "project_title": "Computer added Building Design",
+      "start_date": "2025-07-02T00:00:00.000Z",
+      "end_date": "2025-09-02T00:00:00.000Z",
+      "student_type": "External"
+    }
+  ],
+  "teaching_engagement": [
+    {
+      "id": "1740736967321",
+      "email": "rakesh.ar@nitp.ac.in",
+      "semester": "4",
+      "level": "UG",
+      "course_number": "AR41128",
+      "course_title": "Architectural Design and Field Study-III",
+      "course_type": "Both",
+      "student_count": 41,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 6,
+      "total_theory": 36,
+      "lab_hours": 72,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740737521687",
+      "email": "rakesh.ar@nitp.ac.in",
+      "semester": "4",
+      "level": "PG",
+      "course_number": "ar450231",
+      "course_title": "Advance Building Services",
+      "course_type": "Elective",
+      "student_count": 4,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 0,
+      "total_theory": 36,
+      "lab_hours": 0,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740738105742",
+      "email": "rakesh.ar@nitp.ac.in",
+      "semester": "3",
+      "level": "UG",
+      "course_number": "AR31124",
+      "course_title": "COMPUTER APPLICATION IN ARCHITECTURE-II",
+      "course_type": "Core",
+      "student_count": 41,
+      "lectures": 1,
+      "tutorials": 0,
+      "practicals": 4,
+      "total_theory": 12,
+      "lab_hours": 48,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740738356611",
+      "email": "rakesh.ar@nitp.ac.in",
+      "semester": "1",
+      "level": "UG",
+      "course_number": "AR11113",
+      "course_title": "Architectural Graphics and Visual Communication",
+      "course_type": "Core",
+      "student_count": 32,
+      "lectures": 1,
+      "tutorials": 0,
+      "practicals": 4,
+      "total_theory": 12,
+      "lab_hours": 46,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1740738803746",
+      "email": "rakesh.ar@nitp.ac.in",
+      "semester": "7",
+      "level": "UG",
+      "course_number": "AR71132",
+      "course_title": "Advance Building Construction ",
+      "course_type": "Core",
+      "student_count": 40,
+      "lectures": 1,
+      "tutorials": 0,
+      "practicals": 4,
+      "total_theory": 12,
+      "lab_hours": 48,
+      "years_offered": "2024"
+    },
+    {
+      "id": "1756548812082",
+      "email": "rakesh.ar@nitp.ac.in",
+      "semester": "1",
+      "level": "UG",
+      "course_number": "AR010103",
+      "course_title": "Architectural Graphics & Visual Communication",
+      "course_type": "Lab",
+      "student_count": 36,
+      "lectures": 1,
+      "tutorials": 0,
+      "practicals": 48,
+      "total_theory": 12,
+      "lab_hours": 96,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1756549303914",
+      "email": "rakesh.ar@nitp.ac.in",
+      "semester": "3",
+      "level": "UG",
+      "course_number": "AR31124",
+      "course_title": "Computer application in Architecture-II",
+      "course_type": "Lab",
+      "student_count": 29,
+      "lectures": 12,
+      "tutorials": 0,
+      "practicals": 4,
+      "total_theory": 12,
+      "lab_hours": 94,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1756549432595",
+      "email": "rakesh.ar@nitp.ac.in",
+      "semester": "2",
+      "level": "UG",
+      "course_number": "AR21120",
+      "course_title": "Computer application in Architecture-I",
+      "course_type": "Core",
+      "student_count": 30,
+      "lectures": 1,
+      "tutorials": 0,
+      "practicals": 2,
+      "total_theory": 12,
+      "lab_hours": 96,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1756549891948",
+      "email": "rakesh.ar@nitp.ac.in",
+      "semester": "2",
+      "level": "UG",
+      "course_number": "AR21117",
+      "course_title": "Arch.Design & Field Study-I",
+      "course_type": "Core",
+      "student_count": 30,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 6,
+      "total_theory": 36,
+      "lab_hours": 72,
+      "years_offered": "2025"
+    },
+    {
+      "id": "1769704181219",
+      "email": "rakesh.ar@nitp.ac.in",
+      "semester": "2",
+      "level": "UG",
+      "course_number": "AR020104",
+      "course_title": "Computer Application in Architecture-I",
+      "course_type": "Lab",
+      "student_count": 32,
+      "lectures": 1,
+      "tutorials": 0,
+      "practicals": 8,
+      "total_theory": 12,
+      "lab_hours": 84,
+      "years_offered": "2026"
+    },
+    {
+      "id": "1769704416958",
+      "email": "rakesh.ar@nitp.ac.in",
+      "semester": "3",
+      "level": "UG",
+      "course_number": "AR41128",
+      "course_title": "Architectural Design and  Field Study II",
+      "course_type": "Core",
+      "student_count": 38,
+      "lectures": 3,
+      "tutorials": 0,
+      "practicals": 6,
+      "total_theory": 36,
+      "lab_hours": 72,
+      "years_offered": "2026"
+    }
+  ],
+  "workshops_conferences": [
+    {
+      "id": "1740741234022",
+      "email": "rakesh.ar@nitp.ac.in",
+      "event_type": "International",
+      "role": "Convenor",
+      "event_name": "International Conference on Climate Change, Cultural Heritage and Sustainable Habitat",
+      "sponsored_by": "IIA Bihar Chapter",
+      "start_date": "2024-02-17T00:00:00.000Z",
+      "end_date": "2024-02-18T00:00:00.000Z",
+      "participants_count": 1200,
+      "collaboraters": []
+    },
+    {
+      "id": "1740741915031",
+      "email": "rakesh.ar@nitp.ac.in",
+      "event_type": "International",
+      "role": "Coordinator",
+      "event_name": "International conference on Religious Architecture' (ICRA 2024)",
+      "sponsored_by": "",
+      "start_date": "2024-12-29T00:00:00.000Z",
+      "end_date": "2024-12-30T00:00:00.000Z",
+      "participants_count": 600,
+      "collaboraters": []
+    },
+    {
+      "id": "1756551393973",
+      "email": "rakesh.ar@nitp.ac.in",
+      "event_type": "Faculty Development Programme",
+      "role": "Coordinator",
+      "event_name": "5 Days Short-Term Course (Online Mode) STC on \u201cSmart Urban Mobility \u2013 Issue and Challenges\u201d",
+      "sponsored_by": "",
+      "start_date": "2025-07-07T00:00:00.000Z",
+      "end_date": "2025-07-11T00:00:00.000Z",
+      "participants_count": 79,
+      "collaboraters": []
+    }
+  ],
+  "institute_activities": [],
+  "department_activities": [
+    {
+      "id": "1740741816487",
+      "email": "rakesh.ar@nitp.ac.in",
+      "activity_description": "Students activity and Sports Coordinator",
+      "start_date": "2024-06-14T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1769707639523",
+      "email": "rakesh.ar@nitp.ac.in",
+      "activity_description": "PI Computer Lab",
+      "start_date": "2025-12-10T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology Patna"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "1740736270659",
+      "email": "rakesh.ar@nitp.ac.in",
+      "membership_id": "CA/2011/52869",
+      "membership_society": "Council of Architecture",
+      "start": "2024-02-28T18:30:00.000Z",
+      "end": "2028-12-30T18:30:00.000Z"
+    },
+    {
+      "id": "1740736409611",
+      "email": "rakesh.ar@nitp.ac.in",
+      "membership_id": "2016-221,AITP",
+      "membership_society": "Institute of Town Planners, India",
+      "start": "2016-12-31T18:30:00.000Z",
+      "end": "Continue"
+    }
+  ],
+  "ipr": [
+    {
+      "id": "1756551030834",
+      "email": "rakesh.ar@nitp.ac.in",
+      "title": "AN ASSEMBLY TO SUPPORT FEET OF A USER WHILE USING A WATER CLOSET",
+      "type": "Patent",
+      "registration_date": "2025-04-04T00:00:00.000Z",
+      "publication_date": "2026-04-30T00:00:00.000Z",
+      "grant_date": "2026-01-30T00:00:00.000Z",
+      "grant_no": "579628",
+      "applicant_name": "National Institute of Technology Patna",
+      "inventors": "Rakesh Kumar",
+      "collaboraters": [
+        "ravish@nitp.ac.in"
+      ]
+    },
+    {
+      "id": "1768919960237",
+      "email": "ravish@nitp.ac.in",
+      "title": "A SMART ERGONOMIC PUBLIC SEATING SYSTEM FOR ELDERLY CITIZENS",
+      "type": "Patent",
+      "registration_date": "2025-12-04T00:00:00.000Z",
+      "publication_date": "2026-01-02T00:00:00.000Z",
+      "grant_date": null,
+      "grant_no": "",
+      "applicant_name": "National Institute of Technology Patna",
+      "inventors": "Ruchi, Ravish Kumar, Rakesh Kumar, Kusum Choudhary",
+      "collaboraters": [
+        "rakesh.ar@nitp.ac.in"
+      ]
+    }
+  ],
+  "startups": [],
+  "conference_session_chairs": [],
+  "international_journal_reviewers": [
+    {
+      "id": 480,
+      "name": "Sigma Journal of Engineering and Natural Sciences",
+      "from_date": "2025-05-27T00:00:00.000Z",
+      "to_date": "2025-11-26T00:00:00.000Z",
+      "is_continuing": 0,
+      "email": "rakesh.ar@nitp.ac.in",
+      "created_at": "2026-01-29T16:44:22.000Z"
+    }
+  ],
+  "talks_and_lectures": [],
+  "honours_awards": [],
+  "special_lectures": [],
+  "visits_abroad": [
+    {
+      "id": 28,
+      "email": "rakesh.ar@nitp.ac.in",
+      "country": "Erbil",
+      "institute_name": "Cihan University",
+      "start_date": "2018-09-02T00:00:00.000Z",
+      "end_date": "2019-08-27T00:00:00.000Z",
+      "purpose": "Teaching as Assistant Professor",
+      "funded_by": "Cihan University"
+    }
+  ],
+  "editorial_boards": [],
+  "mooc_courses": []
+}

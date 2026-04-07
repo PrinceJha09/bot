@@ -1,0 +1,244 @@
+{
+  "profile": {
+    "id": 1543,
+    "name": "Aashish Kumar Singh",
+    "email": "aashishs.ug23.cs@nitp.ac.in",
+    "role": 1,
+    "department": "developer",
+    "designation": "Developer",
+    "ext_no": "7015559083",
+    "research_interest": "adkfafdlka",
+    "academic_responsibility": null,
+    "image": "https://drive.google.com/thumbnail?authuser=0&sz=w320&id=1ua9YfcAwEI31fnlB6_0sUjoQHSrIJp8R",
+    "administration": null,
+    "cv": "https://drive.google.com/file/d/1pIyv8qdH2_7tTMXrib3LOeIN9o94NIvg/view?usp=drivesdk",
+    "linkedin": "https://www.linkedin.com/in/aashish-kumar-singh-7110b02a9",
+    "google_scholar": "https://www.linkedin.com/in/aashish-kumar-singh-7110b02a9",
+    "personal_webpage": "https://www.linkedin.com/in/aashish-kumar-singh-7110b02a9",
+    "scopus": "12",
+    "vidwan": "https://www.linkedin.com/in/aashish-kumar-singh-7110b02a9",
+    "orcid": "https://www.linkedin.com/in/aashish-kumar-singh-7110b02a9",
+    "is_retired": 0,
+    "retirement_date": null,
+    "is_deleted": 0
+  },
+  "about_me": [
+    {
+      "id": 2,
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "content": "great it's woking",
+      "created_at": "2025-01-31T07:44:27.000Z",
+      "updated_at": "2025-02-10T09:43:52.000Z"
+    }
+  ],
+  "education": [],
+  "work_experience": [],
+  "journal_papers": [],
+  "conference_papers": [
+    {
+      "id": "1756470806872",
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "authors": "tesint",
+      "title": "tesint",
+      "conference_name": "tesint",
+      "location": "tesint",
+      "conference_year": 2025,
+      "conference_type": "National",
+      "pages": "tesint",
+      "indexing": "Scopus",
+      "foreign_author": "yes",
+      "student_involved": "yes",
+      "doi": "tesint",
+      "student_name": "tesint,tesint",
+      "student_roll_no": "tesint,tesint",
+      "foreign_author_name": "tesint,tesint",
+      "foreign_author_country_name": "tesint,tesint",
+      "foreign_author_institute_name": "tesint,tesint",
+      "collaboraters": []
+    }
+  ],
+  "book_chapters": [],
+  "edited_books": [],
+  "textbooks": [],
+  "patents": [],
+  "sponsored_projects": [],
+  "consultancy_projects": [],
+  "project_supervision": [],
+  "phd_candidates": [
+    {
+      "id": "1741528073087",
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "student_name": "hello",
+      "roll_no": "123",
+      "registration_year": 2026,
+      "registration_date": "2026-01-31T00:00:00.000Z",
+      "registration_type": "Part Time",
+      "research_area": "hello",
+      "other_supervisors": "hello",
+      "current_status": "Awarded",
+      "completion_year": "2026-01-30",
+      "supervisor_type": "Supervisor"
+    }
+  ],
+  "internships": [],
+  "teaching_engagement": [],
+  "workshops_conferences": [
+    {
+      "id": "1740252334579",
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "event_type": "Workshop",
+      "role": "Organizer",
+      "event_name": "saksham",
+      "sponsored_by": "google",
+      "start_date": "2025-02-23T00:00:00.000Z",
+      "end_date": "2025-02-23T00:00:00.000Z",
+      "participants_count": 32,
+      "collaboraters": []
+    }
+  ],
+  "institute_activities": [],
+  "department_activities": [
+    {
+      "id": "1755522781921",
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "activity_description": "testing",
+      "start_date": "2025-08-18T00:00:00.000Z",
+      "end_date": "Continue",
+      "institute_name": "National Institute of Technology, Patna"
+    },
+    {
+      "id": "1755522794310",
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "activity_description": "testing",
+      "start_date": "2025-08-18T00:00:00.000Z",
+      "end_date": "2025-08-20 00:00:00",
+      "institute_name": "National Institute of Technology, Patna"
+    }
+  ],
+  "memberships": [],
+  "ipr": [],
+  "startups": [],
+  "conference_session_chairs": [
+    {
+      "id": 1,
+      "conference_name": "testing",
+      "institute_name": "testing",
+      "place": "testing",
+      "from_date": "2025-05-14T00:00:00.000Z",
+      "to_date": "2025-05-15T00:00:00.000Z",
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "created_at": "2025-05-14T05:47:16.000Z"
+    },
+    {
+      "id": 2,
+      "conference_name": "dummy conference",
+      "institute_name": "NITP",
+      "place": "NITP",
+      "from_date": "2025-05-14T00:00:00.000Z",
+      "to_date": "2025-05-15T00:00:00.000Z",
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "created_at": "2025-05-14T06:03:37.000Z"
+    }
+  ],
+  "international_journal_reviewers": [
+    {
+      "id": 8,
+      "name": "testing",
+      "from_date": "2025-05-14T00:00:00.000Z",
+      "to_date": "2025-05-15T00:00:00.000Z",
+      "is_continuing": 0,
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "created_at": "2025-05-14T05:47:32.000Z"
+    },
+    {
+      "id": 9,
+      "name": "reviewer of journal papers",
+      "from_date": "2025-05-15T00:00:00.000Z",
+      "to_date": null,
+      "is_continuing": 1,
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "created_at": "2025-05-14T06:03:57.000Z"
+    }
+  ],
+  "talks_and_lectures": [
+    {
+      "id": 1,
+      "institute_name": "testing",
+      "date": "2025-05-14T00:00:00.000Z",
+      "event_name": "testing",
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "created_at": "2025-05-14T05:46:58.000Z",
+      "topic": null,
+      "lecture_date": null,
+      "start_date": null,
+      "end_date": null,
+      "financed_by": null
+    },
+    {
+      "id": 2,
+      "institute_name": "NITP",
+      "date": "2025-05-14T00:00:00.000Z",
+      "event_name": "testing of talks and lecture",
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "created_at": "2025-05-14T06:03:13.000Z",
+      "topic": null,
+      "lecture_date": null,
+      "start_date": null,
+      "end_date": null,
+      "financed_by": null
+    }
+  ],
+  "honours_awards": [
+    {
+      "id": 1,
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "honour_award": "testing with id as 1",
+      "start_date": "2025-08-22T00:00:00.000Z",
+      "end_date": "2025-08-30T00:00:00.000Z"
+    }
+  ],
+  "special_lectures": [
+    {
+      "id": 1,
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "topic": "testing with id 2",
+      "institute_name": "nit patna",
+      "start_date": "2025-08-22T00:00:00.000Z",
+      "end_date": "2025-08-30T00:00:00.000Z",
+      "financed_by": "adfa"
+    }
+  ],
+  "visits_abroad": [
+    {
+      "id": 1,
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "country": "testing with visit",
+      "institute_name": null,
+      "start_date": "2025-08-22T00:00:00.000Z",
+      "end_date": "2025-08-30T00:00:00.000Z",
+      "purpose": "asfdaf",
+      "funded_by": "afaf"
+    }
+  ],
+  "editorial_boards": [
+    {
+      "id": 1,
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "position": "testing with id as 1",
+      "journal_name": "asfaf",
+      "start_date": "2025-08-22T00:00:00.000Z",
+      "end_date": "2025-09-06T00:00:00.000Z"
+    }
+  ],
+  "mooc_courses": [
+    {
+      "id": 1,
+      "email": "aashishs.ug23.cs@nitp.ac.in",
+      "course_code": "asfda",
+      "course_name": "adfa",
+      "start_date": "2025-08-21T00:00:00.000Z",
+      "end_date": "2025-08-30T00:00:00.000Z",
+      "status": "Completed"
+    }
+  ]
+}
