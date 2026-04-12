@@ -1,9 +1,34 @@
 from google import genai
 import os
+import re
 
 client = genai.Client(api_key=os.getenv("GEMINI_KEY"))
 
+
+def contains_devanagari(text):
+    return bool(re.search(r"[\u0900-\u097F]", text or ""))
+
+
+def is_basic_english_text(text):
+    if not text:
+        return True
+    return all(ord(ch) < 128 for ch in text)
+
+
 def enforce_language(user_question, answer):
+    if not answer:
+        return answer
+
+    # Structured English answers like syllabus/course responses do not need an
+    # extra Gemini rewrite pass. Skipping here avoids unnecessary latency/stalls.
+    if is_basic_english_text(user_question) and is_basic_english_text(answer):
+        return answer
+
+    print("\nLANGUAGE ENFORCEMENT DEBUG")
+    print("QUESTION:", user_question)
+    print("ANSWER BEFORE LANGUAGE MATCH:")
+    print(answer)
+
     prompt = f"""
 User question:
 {user_question}
@@ -20,10 +45,15 @@ If mixed → match tone
 Do not change meaning.
 Return only rewritten answer.
 """
-
-    res = client.models.generate_content(
-        model="gemini-2.5-flash",
-        contents=prompt
-    )
-
-    return res.text.strip()
+    try:
+        res = client.models.generate_content(
+            model="gemini-2.5-flash",
+            contents=prompt
+        )
+        rewritten = res.text.strip()
+        print("ANSWER AFTER LANGUAGE MATCH:")
+        print(rewritten)
+        return rewritten
+    except Exception as exc:
+        print("LANGUAGE ENFORCEMENT FAILED:", exc)
+        return answer

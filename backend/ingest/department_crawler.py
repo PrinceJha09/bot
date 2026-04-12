@@ -3,6 +3,7 @@ import json
 import os
 import re
 import time
+import argparse
 from collections import deque
 from urllib.parse import urljoin, urlparse
 
@@ -20,6 +21,7 @@ BACKEND_ROOT = os.path.dirname(os.path.dirname(__file__))
 DEFAULT_OUTPUT = os.path.join(BACKEND_ROOT, "knowledge", "department_chunks.jsonl")
 
 PDF_ROW_CACHE = {}
+FETCH_PDF_ROWS = True
 
 
 def normalize_space(text):
@@ -41,7 +43,14 @@ def derive_page_type(url):
     return path_parts[2] if len(path_parts) > 2 else "overview"
 
 
-def extract_links(soup, current_url):
+def derive_program_slug(url):
+    path_parts = [p for p in urlparse(url).path.split("/") if p]
+    if len(path_parts) > 3 and path_parts[2].lower() == "syllabus":
+        return path_parts[3].lower()
+    return ""
+
+
+def extract_links(soup, current_url, allowed_prefixes=None):
     links = set()
     for a in soup.find_all("a", href=True):
         href = a.get("href", "").strip()
@@ -50,6 +59,8 @@ def extract_links(soup, current_url):
         absolute = urljoin(current_url, href)
         absolute = absolute.split("#")[0]
         if is_department_url(absolute):
+            if allowed_prefixes and not any(urlparse(absolute).path.startswith(prefix) for prefix in allowed_prefixes):
+                continue
             links.add(absolute)
     return links
 
@@ -112,6 +123,7 @@ def extract_table_records(url, soup, title):
                     "title": title,
                     "heading": "Table Row",
                     "text": text,
+                    "program_slug": derive_program_slug(url),
                 }
             )
 
@@ -206,6 +218,7 @@ def extract_syllabus_grid_records(url, soup, title):
                 "title": title,
                 "heading": "Syllabus Row",
                 "text": text,
+                "program_slug": derive_program_slug(url),
             }
         )
 
@@ -323,6 +336,7 @@ def parse_syllabus_rows_from_pdf_text(text, doc_url, dept_code):
                         "text": f"Semester: {current_sem} | Course Code: {code} | Course: {title} | L-T-P: {l}-{t}-{p} | Credits: {c}",
                         "dept": dept_code,
                         "page_type": "syllabus_doc",
+                        "program_slug": derive_program_slug(doc_url),
                     }
                 )
 
@@ -332,6 +346,9 @@ def parse_syllabus_rows_from_pdf_text(text, doc_url, dept_code):
 
 
 def fetch_pdf_rows(file_url, dept_code):
+    if not FETCH_PDF_ROWS:
+        return []
+
     if PdfReader is None:
         return []
 
@@ -419,6 +436,7 @@ def extract_syllabus_document_records(page_url, soup, title):
                 "text": f"Label: {anchor_text or 'View'} | Context: {context_text} | Document: {href}",
                 "dept": dept_code,
                 "page_type": "syllabus_doc",
+                "program_slug": derive_program_slug(page_url),
             }
         )
 
@@ -432,6 +450,7 @@ def extract_syllabus_document_records(page_url, soup, title):
                     "text": row["text"],
                     "dept": dept_code,
                     "page_type": "syllabus_doc",
+                    "program_slug": row.get("program_slug") or derive_program_slug(row["url"]),
                 }
             )
 
@@ -526,19 +545,21 @@ def extract_section_records(url, html):
 
         dept_code = record.get("dept") or derive_dept_code(record["url"])
         page_type = record.get("page_type") or derive_page_type(record["url"])
+        program_slug = record.get("program_slug") or derive_program_slug(record["url"])
 
         record["dept"] = dept_code
         record["page_type"] = page_type
+        record["program_slug"] = program_slug
         cleaned.append(record)
 
     return cleaned
 
 
-def crawl_department_pages(max_pages=400, sleep_seconds=0.15, timeout=20):
+def crawl_department_pages(max_pages=400, sleep_seconds=0.15, timeout=20, seed_urls=None, allowed_prefixes=None):
     session = requests.Session()
     session.headers.update({"User-Agent": "NITPDepartmentCrawler/2.0"})
 
-    queue = deque([BASE_URL])
+    queue = deque(seed_urls or [BASE_URL])
     seen_urls = set()
     all_records = []
 
@@ -563,13 +584,39 @@ def crawl_department_pages(max_pages=400, sleep_seconds=0.15, timeout=20):
         all_records.extend(records)
 
         soup = BeautifulSoup(html, "html.parser")
-        for next_url in sorted(extract_links(soup, url)):
+        for next_url in sorted(extract_links(soup, url, allowed_prefixes=allowed_prefixes)):
             if next_url not in seen_urls:
                 queue.append(next_url)
 
         time.sleep(sleep_seconds)
 
     return all_records, seen_urls
+
+
+def build_department_seed_urls(dept_code, syllabus_only=False):
+    dept_code = (dept_code or "").upper().strip()
+    base = f"https://www.nitp.ac.in/Department/{dept_code}"
+
+    if syllabus_only:
+        return [
+            f"{base}/acadProgram",
+            f"{base}/syllabus",
+        ]
+
+    return [base, f"{base}/acadProgram", f"{base}/syllabus"]
+
+
+def build_allowed_prefixes(dept_code, syllabus_only=False):
+    dept_code = (dept_code or "").upper().strip()
+    base_prefix = f"/Department/{dept_code}"
+
+    if syllabus_only:
+        return [
+            f"{base_prefix}/acadProgram",
+            f"{base_prefix}/syllabus",
+        ]
+
+    return [base_prefix]
 
 
 def save_chunks_jsonl(records, output_path=DEFAULT_OUTPUT):
@@ -581,8 +628,22 @@ def save_chunks_jsonl(records, output_path=DEFAULT_OUTPUT):
             f.write(json.dumps(item, ensure_ascii=False) + "\n")
 
 
-def run(output_path=DEFAULT_OUTPUT):
-    records, urls = crawl_department_pages()
+def run(output_path=DEFAULT_OUTPUT, dept_code=None, syllabus_only=False, max_pages=400, fetch_pdf_rows=True):
+    global FETCH_PDF_ROWS
+    FETCH_PDF_ROWS = fetch_pdf_rows
+
+    seed_urls = None
+    allowed_prefixes = None
+
+    if dept_code:
+        seed_urls = build_department_seed_urls(dept_code, syllabus_only=syllabus_only)
+        allowed_prefixes = build_allowed_prefixes(dept_code, syllabus_only=syllabus_only)
+
+    records, urls = crawl_department_pages(
+        max_pages=max_pages,
+        seed_urls=seed_urls,
+        allowed_prefixes=allowed_prefixes,
+    )
     save_chunks_jsonl(records, output_path)
 
     print(f"Crawled URLs: {len(urls)}")
@@ -591,4 +652,18 @@ def run(output_path=DEFAULT_OUTPUT):
 
 
 if __name__ == "__main__":
-    run()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--output", default=DEFAULT_OUTPUT)
+    parser.add_argument("--dept", default="")
+    parser.add_argument("--syllabus-only", action="store_true")
+    parser.add_argument("--max-pages", type=int, default=400)
+    parser.add_argument("--skip-pdf-rows", action="store_true")
+    args = parser.parse_args()
+
+    run(
+        output_path=args.output,
+        dept_code=args.dept or None,
+        syllabus_only=args.syllabus_only,
+        max_pages=args.max_pages,
+        fetch_pdf_rows=not args.skip_pdf_rows,
+    )

@@ -40,7 +40,10 @@ def chat(data: dict):
     reply = answer_question(question, history)
 
     # force language match
-    reply = enforce_language(question, reply)
+    try:
+        reply = enforce_language(question, reply)
+    except Exception as exc:
+        print("LANGUAGE ENFORCEMENT CRASHED:", exc)
 
 
     # store bot reply

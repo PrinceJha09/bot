@@ -26,6 +26,17 @@ DEPT_HINTS = {
     "MAE": ["mechatronics", "automation"],
 }
 
+PROGRAM_HINTS = {
+    "btech-ai-ds": ["ai ds", "ai&ds", "ai and ds", "artificial intelligence and data science", "aids"],
+    "dual-ds": ["dual ds", "dual degree ds", "dual degree data science", "integrated data science"],
+    "mtech-ds": ["mtech ds", "m.tech ds", "mtech in ds", "m.tech in ds", "data science and engineering", "dse"],
+    "btech": ["btech cse", "b.tech cse", "btech in cse", "b.tech in cse", "computer science and engineering"],
+    "dual": ["dual", "integrated"],
+    "mtech": ["mtech", "m.tech"],
+    "mca": ["mca"],
+    "phd": ["phd"],
+}
+
 
 _chunks_cache = None
 
@@ -70,6 +81,14 @@ def _detect_dept_hint(question):
     return None
 
 
+def _detect_program_slug(question):
+    q = (question or "").lower()
+    for slug, hints in PROGRAM_HINTS.items():
+        if any(h in q for h in hints):
+            return slug
+    return None
+
+
 def retrieve_department_context(question, top_k=6, min_score=2):
     chunks = _load_chunks()
     if not chunks:
@@ -102,6 +121,7 @@ def retrieve_department_context(question, top_k=6, min_score=2):
     mca_intent = "mca" in q_lower
     dual_intent = any(k in q_lower for k in ["dual", "integrated"])
     phd_intent = "phd" in q_lower
+    program_slug = _detect_program_slug(question)
 
     scored = []
     for chunk in chunks:
@@ -109,6 +129,7 @@ def retrieve_department_context(question, top_k=6, min_score=2):
         heading = (chunk.get("heading") or "").lower()
         page_type = (chunk.get("page_type") or "").lower()
         url = (chunk.get("url") or "").lower()
+        chunk_program_slug = (chunk.get("program_slug") or "").lower()
 
         if not c_tokens and not url:
             continue
@@ -174,6 +195,18 @@ def retrieve_department_context(question, top_k=6, min_score=2):
                 if "phd" in url or "phd" in haystack:
                     score += 6
 
+            if program_slug:
+                if chunk_program_slug == program_slug:
+                    score += 9
+                elif program_slug in url:
+                    score += 7
+                elif program_slug == "btech" and chunk_program_slug.startswith("btech-"):
+                    score += 2
+                elif program_slug == "dual" and chunk_program_slug.startswith("dual-"):
+                    score += 2
+                elif chunk_program_slug and chunk_program_slug != program_slug:
+                    score -= 4
+
         if dept_hint and (chunk.get("dept") or "").upper() == dept_hint:
             score += 3
 
@@ -191,6 +224,7 @@ def retrieve_department_context(question, top_k=6, min_score=2):
             "url": chunk.get("url", ""),
             "heading": chunk.get("heading", ""),
             "dept": chunk.get("dept", ""),
+            "program_slug": chunk.get("program_slug", ""),
             "source": "department_site",
         })
 
