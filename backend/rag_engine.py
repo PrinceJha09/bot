@@ -322,7 +322,7 @@ SUBJECT_ALIASES = {
 
 def is_subject_query(question):
     q = question.lower()
-    if is_syllabus_question(question):
+    if is_syllabus_question(question) or is_academic_program_question(question):
         return False
 
     markers = [
@@ -773,6 +773,49 @@ def is_btech_undergraduate_question(question):
     return any(k in q for k in ["btech", "b.tech", "undergraduate", "4 year", "4-year"])
 
 
+def is_academic_program_question(question):
+    q = (question or "").lower()
+    explicit_syllabus_markers = [
+        "syllabus",
+        "semester",
+        "course code",
+        "credits",
+        "ltp",
+        "l-t-p",
+        "curriculum",
+        "course structure",
+    ]
+    if any(k in q for k in explicit_syllabus_markers):
+        return False
+
+    program_markers = [
+        "academic program",
+        "academic programs",
+        "acad program",
+        "acad programs",
+        "program offered",
+        "programs offered",
+        "what programs",
+        "which programs",
+        "program in",
+        "programs in",
+        "courses in",
+        "what courses",
+        "which courses",
+        "course in",
+        "programs are there",
+        "courses are there",
+    ]
+    if any(k in q for k in program_markers):
+        return True
+
+    if detect_requested_department(question) and any(k in q for k in ["program", "programs", "course", "courses"]):
+        teaching_markers = ["who teaches", "teach", "teaches", "teaching", "subject", "subjects"]
+        return not any(k in q for k in teaching_markers)
+
+    return False
+
+
 def detect_program_intent(question):
     q = question.lower()
     if any(k in q for k in ["ai ds", "ai&ds", "ai and ds", "artificial intelligence and data science", "aids"]):
@@ -792,6 +835,27 @@ def detect_program_intent(question):
     if any(k in q for k in ["btech", "b.tech", "undergraduate", "4 year", "4-year"]):
         return "btech"
     return "any"
+
+
+def heading_matches_program_intent(heading, program_intent):
+    txt = (heading or "").lower()
+    if program_intent == "btech-ai-ds":
+        return any(k in txt for k in ["artificial intelligence and data science", "ai and data science", "ai&ds"])
+    if program_intent == "dual-ds":
+        return "dual degree" in txt and "data science" in txt
+    if program_intent == "mtech-ds":
+        return "m.tech" in txt and "data science" in txt
+    if program_intent == "btech":
+        return "b.tech" in txt and "dual degree" not in txt
+    if program_intent == "mtech":
+        return "m.tech" in txt and "dual degree" not in txt
+    if program_intent == "mca":
+        return "mca" in txt
+    if program_intent == "dual":
+        return "dual degree" in txt or "integrated" in txt
+    if program_intent == "phd":
+        return "ph.d" in txt or "phd" in txt
+    return True
 
 
 def document_matches_program(text, program_intent):
@@ -1174,6 +1238,274 @@ def load_syllabus_rows_for_dept_program(dept_code, program_intent):
     return rows, sources
 
 
+def load_acad_program_records_for_dept(dept_code):
+    if not dept_code:
+        return []
+
+    chunks_file = os.path.join(os.path.dirname(__file__), "knowledge", "department_chunks.jsonl")
+    if not os.path.exists(chunks_file):
+        return []
+
+    items = []
+    dept_code = dept_code.upper()
+    with open(chunks_file, "r", encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                item = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+
+            if (item.get("dept") or "").upper() != dept_code:
+                continue
+            if (item.get("page_type") or "").lower() != "acadprogram":
+                continue
+            if (item.get("heading") or "").strip().lower() == "page":
+                continue
+            items.append(item)
+
+    return items
+
+
+def sort_acad_program_records(records):
+    def rank(item):
+        heading = (item.get("heading") or "").lower()
+        if heading.startswith("b.tech in"):
+            return (1, heading)
+        if "dual degree" in heading or "integrated" in heading:
+            return (2, heading)
+        if heading.startswith("mca"):
+            return (3, heading)
+        if heading.startswith("m.tech"):
+            return (4, heading)
+        if heading.startswith("ph.d") or heading.startswith("phd"):
+            return (5, heading)
+        return (9, heading)
+
+    return sorted(records, key=rank)
+
+
+def summarize_acad_program_record(heading, text):
+    txt = re.sub(r"\s+", " ", (text or "")).strip()
+    txt = txt.replace("B. Tech.", "B.Tech").replace("M. Tech.", "M.Tech").replace("Ph. D", "Ph.D")
+
+    degree_match = re.search(r"Degree:\s*(.+?)(?=\s+The admission\b|$)", txt, re.IGNORECASE)
+    duration_match = re.search(r"\b(\d+-year)\b", txt, re.IGNORECASE)
+    admission_match = re.search(r"is through\s+([^.]+?)(?:\.|$)", txt, re.IGNORECASE)
+
+    parts = []
+
+    if degree_match:
+        degree = degree_match.group(1).strip()
+        if degree:
+            parts.append(degree)
+
+    if duration_match:
+        duration = duration_match.group(1).strip()
+        if not parts or duration.lower() not in parts[0].lower():
+            parts.append(f"{duration} program")
+
+    if admission_match:
+        admission = admission_match.group(1).strip()
+        if admission:
+            parts.append(f"Admission through {admission}")
+
+    if "research based" in txt.lower():
+        parts.append("Research-based")
+
+    if parts:
+        return "; ".join(parts) + "."
+
+    sentences = re.split(r"(?<=[!?])\s+|(?<!\b[A-Z])\.(?!\s*[A-Z]\.)\s+", txt)
+    first = next((s.strip() for s in sentences if s.strip()), "")
+    return first + ("." if first and not first.endswith(".") else "")
+
+
+def detect_response_language(question):
+    q = (question or "").strip()
+    if not q:
+        return "english"
+
+    if re.search(r"[\u0900-\u097F]", q):
+        return "hindi"
+
+    q_lower = q.lower()
+    hinglish_markers = [
+        "kya", "ka", "ke", "ki", "hai", "hain", "mujhe", "batao", "bataye", "kaunsa",
+        "kaunse", "sem", "mein", "wala", "wali", "karun", "chahiye", "poochho",
+    ]
+    if sum(1 for marker in hinglish_markers if has_word(q_lower, marker)) >= 2:
+        return "hinglish"
+
+    return "english"
+
+
+def localized_text(question, english, hindi, hinglish=None):
+    lang = detect_response_language(question)
+    if lang == "hindi":
+        return hindi
+    if lang == "hinglish":
+        return hinglish or hindi
+    return english
+
+
+def append_follow_up_question(answer, question=None):
+    answer = (answer or "").rstrip()
+    if not answer:
+        return answer
+
+    negative_markers = [
+        "mujhe",
+        "i couldn't find",
+        "i could not find",
+        "not available",
+        "not found",
+        "didn't find",
+        "do you mean",
+    ]
+    answer_lower = answer.lower()
+    if any(marker in answer_lower for marker in negative_markers):
+        return answer
+
+    follow_up = localized_text(
+        question,
+        "Would you like details about a specific program, its syllabus, admission route, or faculty?",
+        "क्या आप किसी specific program, उसके syllabus, admission route, या faculty के बारे में और details चाहते हैं?",
+        "Kya aap kisi specific program, uske syllabus, admission route, ya faculty ke baare me aur details chahte hain?",
+    )
+    if follow_up in answer:
+        return answer
+    return answer + "\n\n" + follow_up
+
+
+def build_academic_program_answer(question, results):
+    requested_dept = detect_requested_department(question)
+    program_intent = detect_program_intent(question)
+
+    if not requested_dept:
+        for r in results:
+            row_dept = (r.get("dept") or "").upper()
+            if row_dept:
+                requested_dept = row_dept
+                break
+
+    if not requested_dept:
+        return None
+
+    records = load_acad_program_records_for_dept(requested_dept)
+
+    if results:
+        seen = {(item.get("heading") or "").strip() for item in records}
+        for r in results:
+            heading = (r.get("heading") or "").strip()
+            url = r.get("url") or ""
+            if not heading or heading.lower() == "page":
+                continue
+            if requested_dept and (r.get("dept") or "").upper() not in {"", requested_dept}:
+                continue
+            if "/acadprogram" not in url.lower():
+                continue
+            if heading in seen:
+                continue
+            seen.add(heading)
+            records.append(r)
+
+    filtered = []
+    for r in records:
+        heading = (r.get("heading") or "").strip()
+        if not heading:
+            continue
+        if not heading_matches_program_intent(heading, program_intent):
+            continue
+        filtered.append(r)
+
+    if not filtered:
+        fallback_records = load_acad_program_records_for_dept(requested_dept)
+        for r in fallback_records:
+            heading = (r.get("heading") or "").strip()
+            if not heading:
+                continue
+            if not heading_matches_program_intent(heading, program_intent):
+                continue
+            filtered.append(r)
+
+    if not filtered and program_intent != "any":
+        label_map = {
+            "btech": "B.Tech",
+            "btech-ai-ds": "B.Tech AI&DS",
+            "dual": "Dual degree",
+            "dual-ds": "Dual degree Data Science",
+            "mtech": "M.Tech",
+            "mtech-ds": "M.Tech Data Science",
+            "mca": "MCA",
+            "phd": "Ph.D.",
+        }
+        label = label_map.get(program_intent, program_intent)
+        return localized_text(
+            question,
+            f"I couldn't find indexed {label} program data for the {requested_dept} department.",
+            f"मुझे {requested_dept} department के {label} programs indexed data में नहीं मिले।",
+            f"Mujhe {requested_dept} department ke {label} programs indexed data me nahi mile.",
+        )
+
+    if not filtered:
+        return localized_text(
+            question,
+            f"I couldn't find indexed academic program data for the {requested_dept} department.",
+            f"मुझे {requested_dept} department के academic programs indexed data में नहीं मिले।",
+            f"Mujhe {requested_dept} department ke academic programs indexed data me nahi mile.",
+        )
+
+    unique = []
+    seen = set()
+    for r in filtered:
+        heading = (r.get("heading") or "").strip()
+        if heading in seen:
+            continue
+        seen.add(heading)
+        unique.append(r)
+
+    unique = sort_acad_program_records(unique)
+
+    heading_labels = {
+        "btech": "B.Tech programs",
+        "btech-ai-ds": "B.Tech AI&DS programs",
+        "dual": "Dual degree programs",
+        "dual-ds": "Dual degree Data Science programs",
+        "mtech": "M.Tech programs",
+        "mtech-ds": "M.Tech Data Science programs",
+        "mca": "MCA programs",
+        "phd": "Ph.D. programs",
+        "any": "Academic programs",
+    }
+
+    heading_line = localized_text(
+        question,
+        f"{heading_labels.get(program_intent, 'Academic programs')} in {requested_dept}:",
+        f"{requested_dept} में {heading_labels.get(program_intent, 'Academic programs')}:",
+        f"{requested_dept} me {heading_labels.get(program_intent, 'Academic programs')}:",
+    )
+    lines = [heading_line]
+    for r in unique:
+        heading = (r.get("heading") or "").strip()
+        summary = summarize_acad_program_record(heading, r.get("text", ""))
+        if summary:
+            lines.append(f"- {heading}: {summary}")
+        else:
+            lines.append(f"- {heading}")
+
+    urls = sorted({r.get("url") for r in unique if r.get("url")})
+    if urls:
+        lines.append("")
+        lines.append(localized_text(question, "Sources:", "स्रोत:", "Sources:"))
+        for url in urls:
+            lines.append(f"- {url}")
+
+    return append_follow_up_question("\n".join(lines), question)
+
+
 def build_syllabus_answer(question, results):
     row_items = []
     source_url = ""
@@ -1184,7 +1516,12 @@ def build_syllabus_answer(question, results):
     requested_sem = extract_requested_semester(question)
 
     if requested_dept and requested_dept not in SUPPORTED_SYLLABUS_DEPTS:
-        return f"Mujhe {requested_dept} department ka detailed syllabus abhi indexed format me nahi mila."
+        return localized_text(
+            question,
+            f"I couldn't find detailed indexed syllabus data for the {requested_dept} department yet.",
+            f"मुझे {requested_dept} department का detailed syllabus अभी indexed format में नहीं मिला।",
+            f"Mujhe {requested_dept} department ka detailed syllabus abhi indexed format me nahi mila.",
+        )
 
     if is_subject_attribute_query(question):
         default_program = "btech"
@@ -1195,8 +1532,12 @@ def build_syllabus_answer(question, results):
             return format_subject_attribute_answer(subject_row, question, source)
 
         return (
-            "Mujhe B.Tech CSE syllabus me yeh subject confidently nahi mila. "
-            "Kaunsa program check karun: B.Tech CSE, B.Tech AI&DS, Dual CS, Dual DS, MCA AI, MCA DS, ya M.Tech?"
+            localized_text(
+                question,
+                "I couldn't confidently find this subject in the B.Tech CSE syllabus. Which program should I check: B.Tech CSE, B.Tech AI&DS, Dual CS, Dual DS, MCA AI, MCA DS, or M.Tech?",
+                "मुझे B.Tech CSE syllabus में यह subject confidently नहीं मिला। मैं कौन-सा program check करूं: B.Tech CSE, B.Tech AI&DS, Dual CS, Dual DS, MCA AI, MCA DS, या M.Tech?",
+                "Mujhe B.Tech CSE syllabus me yeh subject confidently nahi mila. Kaunsa program check karun: B.Tech CSE, B.Tech AI&DS, Dual CS, Dual DS, MCA AI, MCA DS, ya M.Tech?",
+            )
         )
 
     preferred_source_url = ""
@@ -1248,7 +1589,12 @@ def build_syllabus_answer(question, results):
                 if dept_sources:
                     source_url = sorted(dept_sources)[0]
             else:
-                return f"Mujhe {requested_dept} department ka syllabus indexed data me nahi mila."
+                return localized_text(
+                    question,
+                    f"I couldn't find indexed syllabus data for the {requested_dept} department.",
+                    f"मुझे {requested_dept} department का syllabus indexed data में नहीं मिला।",
+                    f"Mujhe {requested_dept} department ka syllabus indexed data me nahi mila.",
+                )
         else:
             return None
 
@@ -1292,7 +1638,12 @@ def build_syllabus_answer(question, results):
             if dept_rows:
                 row_items = dept_rows
         if not row_items:
-            return "Mujhe B.Tech undergraduate core semester rows indexed data me nahi mile."
+            return localized_text(
+                question,
+                "I couldn't find indexed B.Tech undergraduate core semester rows.",
+                "मुझे B.Tech undergraduate core semester rows indexed data में नहीं मिले।",
+                "Mujhe B.Tech undergraduate core semester rows indexed data me nahi mile.",
+            )
 
     semester_elective_slots = {}
     elective_groups = {}
@@ -1311,10 +1662,16 @@ def build_syllabus_answer(question, results):
             if x["semester"] == requested_sem and not is_placeholder_elective_row(x)
         ]
         if not row_items:
+            sem_missing_msg = localized_text(
+                question,
+                f"I couldn't find indexed syllabus data for Semester {requested_sem}.",
+                f"मुझे Semester {requested_sem} का syllabus indexed data में नहीं मिला।",
+                f"Mujhe Semester {requested_sem} ka syllabus indexed data me nahi mila.",
+            )
             return (
-                f"Mujhe Semester {requested_sem} ka syllabus indexed data me nahi mila.\n\n"
-                f"Sources:\n- {source_url}" if source_url else
-                f"Mujhe Semester {requested_sem} ka syllabus indexed data me nahi mila."
+                f"{sem_missing_msg}\n\n"
+                f"{localized_text(question, 'Sources:', 'स्रोत:', 'Sources:')}\n- {source_url}" if source_url else
+                sem_missing_msg
             )
 
     row_items = [x for x in row_items if not is_placeholder_elective_row(x)]
@@ -1337,7 +1694,7 @@ def build_syllabus_answer(question, results):
 
     lines = []
     for sem in sorted(grouped.keys()):
-        lines.append(f"Semester {sem}:")
+        lines.append(localized_text(question, f"Semester {sem}:", f"Semester {sem}:", f"Semester {sem}:"))
         for row in grouped[sem]:
             details = f"{row['course_code']}: {row['course']}"
             if row["ltp"]:
@@ -1351,28 +1708,43 @@ def build_syllabus_answer(question, results):
             lines.append(details)
         if sem in semester_elective_slots:
             slot_names = ", ".join(sorted({row["course"] for row in semester_elective_slots[sem]}))
-            lines.append(f"Elective note: Semester {sem} also has elective slot(s): {slot_names}. Ask if you want the elective list.")
+            lines.append(
+                localized_text(
+                    question,
+                    f"Elective note: Semester {sem} also has elective slot(s): {slot_names}. Ask if you want the elective list.",
+                    f"Elective note: Semester {sem} में elective slot(s) भी हैं: {slot_names}. अगर चाहिए तो elective list पूछ सकते हैं।",
+                    f"Elective note: Semester {sem} me elective slot(s) bhi hain: {slot_names}. Agar chahiye to elective list puch sakte hain.",
+                )
+            )
         lines.append("")
 
     if requested_sem is not None and elective_groups:
         elective_labels = ", ".join(sorted(elective_groups.keys()))
         lines.append(
-            f"Note: {elective_labels} are elective lists, not Semester {requested_sem}. "
-            f"If you want, ask for the elective list separately."
+            localized_text(
+                question,
+                f"Note: {elective_labels} are elective lists, not Semester {requested_sem}. If you want, ask for the elective list separately.",
+                f"Note: {elective_labels} elective lists हैं, Semester {requested_sem} नहीं। अगर चाहिए तो elective list अलग से पूछ सकते हैं।",
+                f"Note: {elective_labels} elective lists hain, Semester {requested_sem} nahi. Agar chahiye to elective list alag se puch sakte hain.",
+            )
         )
     elif requested_sem is None and elective_groups:
         elective_labels = ", ".join(sorted(elective_groups.keys()))
         lines.append(
-            f"Note: This program also has elective list(s) {elective_labels}. "
-            f"If you want, ask for the elective list separately."
+            localized_text(
+                question,
+                f"Note: This program also has elective list(s) {elective_labels}. If you want, ask for the elective list separately.",
+                f"Note: इस program में elective list(s) {elective_labels} भी हैं। अगर चाहिए तो elective list अलग से पूछ सकते हैं।",
+                f"Note: Is program me elective list(s) {elective_labels} bhi hain. Agar chahiye to elective list alag se puch sakte hain.",
+            )
         )
 
     answer = "\n".join(lines).strip()
     if source_urls:
         source_lines = "\n".join(f"- {u}" for u in sorted(source_urls))
-        answer += f"\n\nSources:\n{source_lines}"
+        answer += f"\n\n{localized_text(question, 'Sources:', 'स्रोत:', 'Sources:')}\n{source_lines}"
     elif source_url:
-        answer += f"\n\nSources:\n- {source_url}"
+        answer += f"\n\n{localized_text(question, 'Sources:', 'स्रोत:', 'Sources:')}\n- {source_url}"
     return answer
 
 
@@ -1582,7 +1954,8 @@ Rules:
 def answer_question(question, history=None):
     print("\nUSER QUESTION:", question)
 
-    syllabus_query = is_syllabus_question(question)
+    academic_program_query = is_academic_program_question(question)
+    syllabus_query = is_syllabus_question(question) and not academic_program_query
     resolved_question = resolve_professor_from_history(question, history)
     if syllabus_query:
         print("Skipping faculty detection for syllabus query.")
@@ -1590,16 +1963,16 @@ def answer_question(question, history=None):
     else:
         faculty_candidates = detect_professors(resolved_question)
 
-    department_top_k = 220 if syllabus_query else 6
+    department_top_k = 220 if syllabus_query else (40 if academic_program_query else 6)
     department_results = retrieve_department_context(question, top_k=department_top_k, min_score=2)
 
     responsibility_answer = answer_responsibility_query(question)
     if responsibility_answer:
-        return responsibility_answer
+        return append_follow_up_question(responsibility_answer, question)
 
     count_answer = answer_main_cache_count_query(question, faculty_candidates)
     if count_answer:
-        return count_answer
+        return append_follow_up_question(count_answer, question)
 
     # Force syllabus queries to department knowledge path so program-level syllabus
     # (B.Tech/M.Tech/MCA/Dual/PhD) does not get hijacked by professor detection.
@@ -1617,21 +1990,26 @@ def answer_question(question, history=None):
         if is_broad_subject_listing_query(question):
             subject_main = retrieve_subject_listing_from_main_api(question)
             if subject_main:
-                return format_subject_listing_answer(question, subject_main)
+                return append_follow_up_question(format_subject_listing_answer(question, subject_main), question)
 
         subject_main = retrieve_subject_from_main_api(question, top_k=8, min_score=2)
         if subject_main:
             context = build_context(subject_main)
             answer = generate_final_answer(question, context, history)
-            return answer + build_sources_block(subject_main)
+            return append_follow_up_question(answer + build_sources_block(subject_main), question)
 
         subject_detailed = retrieve_subject_from_detailed_api(question, top_k=8, min_score=2)
         if subject_detailed:
             context = build_context(subject_detailed)
             answer = generate_final_answer(question, context, history)
-            return answer + build_sources_block(subject_detailed)
+            return append_follow_up_question(answer + build_sources_block(subject_detailed), question)
 
-        return "Mujhe is subject ke liye main aur detailed API dono me relevant info nahi mila."
+        return localized_text(
+            question,
+            "I couldn't find relevant information for this subject in either the main API or the detailed API.",
+            "मुझे इस subject के लिए main API और detailed API दोनों में relevant info नहीं मिला।",
+            "Mujhe is subject ke liye main API aur detailed API dono me relevant info nahi mila.",
+        )
 
     if path == "department":
         context_results = department_results
@@ -1644,23 +2022,43 @@ def answer_question(question, history=None):
             if department_results:
                 context_results = department_results
             else:
-                return "Mujhe relevant info nahi mila, thoda aur detail me poochoge?"
+                return localized_text(
+                    question,
+                    "I couldn't find relevant information. Could you ask with a bit more detail?",
+                    "मुझे relevant info नहीं मिला। क्या आप थोड़ा और detail में पूछेंगे?",
+                    "Mujhe relevant info nahi mila. Kya aap thoda aur detail me puchenge?",
+                )
         else:
             context_results = retrieve_faculty_context(resolved_question, faculty_candidates[0])
             if not context_results and department_results:
                 context_results = department_results
     else:
-        return "Mujhe relevant info nahi mila, thoda aur detail me poochoge?"
+        return localized_text(
+            question,
+            "I couldn't find relevant information. Could you ask with a bit more detail?",
+            "मुझे relevant info नहीं मिला। क्या आप थोड़ा और detail में पूछेंगे?",
+            "Mujhe relevant info nahi mila. Kya aap thoda aur detail me puchenge?",
+        )
 
     if not context_results:
-        return "Mujhe relevant info nahi mila, thoda aur detail me poochoge?"
+        return localized_text(
+            question,
+            "I couldn't find relevant information. Could you ask with a bit more detail?",
+            "मुझे relevant info नहीं मिला। क्या आप थोड़ा और detail में पूछेंगे?",
+            "Mujhe relevant info nahi mila. Kya aap thoda aur detail me puchenge?",
+        )
 
     if path == "department" and syllabus_query:
         syllabus_answer = build_syllabus_answer(question, context_results)
         if syllabus_answer:
-            return syllabus_answer
+            return append_follow_up_question(syllabus_answer, question)
+
+    if path == "department" and academic_program_query:
+        academic_program_answer = build_academic_program_answer(question, context_results)
+        if academic_program_answer:
+            return append_follow_up_question(academic_program_answer, question)
 
     context = build_context(context_results)
     answer = generate_final_answer(question, context, history)
 
-    return answer + build_sources_block(context_results)
+    return append_follow_up_question(answer + build_sources_block(context_results), question)

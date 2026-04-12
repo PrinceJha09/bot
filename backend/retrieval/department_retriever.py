@@ -67,6 +67,16 @@ def _load_chunks(path=CHUNKS_FILE):
             except json.JSONDecodeError:
                 continue
             item["_tokens"] = _tokenize(item.get("text", ""))
+            search_blob = " ".join(
+                [
+                    item.get("heading", ""),
+                    item.get("text", ""),
+                    item.get("dept", ""),
+                    item.get("page_type", ""),
+                    item.get("program_slug", ""),
+                ]
+            )
+            item["_search_tokens"] = _tokenize(search_blob)
             chunks.append(item)
 
     _chunks_cache = chunks
@@ -116,6 +126,18 @@ def retrieve_department_context(question, top_k=6, min_score=2):
             "b.tech",
         ]
     )
+    acad_program_intent = any(
+        k in q_lower
+        for k in [
+            "academic program",
+            "academic programs",
+            "acad program",
+            "acad programs",
+            "programs offered",
+            "what programs",
+            "which programs",
+        ]
+    ) and not syllabus_intent
     btech_intent = any(k in q_lower for k in ["btech", "b.tech", "undergraduate", "4 year", "4-year"])
     mtech_intent = any(k in q_lower for k in ["mtech", "m.tech"])
     mca_intent = "mca" in q_lower
@@ -125,7 +147,7 @@ def retrieve_department_context(question, top_k=6, min_score=2):
 
     scored = []
     for chunk in chunks:
-        c_tokens = chunk.get("_tokens", [])
+        c_tokens = chunk.get("_search_tokens") or chunk.get("_tokens", [])
         heading = (chunk.get("heading") or "").lower()
         page_type = (chunk.get("page_type") or "").lower()
         url = (chunk.get("url") or "").lower()
@@ -166,6 +188,12 @@ def retrieve_department_context(question, top_k=6, min_score=2):
 
         if any(k in page_type for k in ["acadprogram", "about", "faculty", "lab", "journal", "conference", "project"]):
             score += 1
+
+        if acad_program_intent:
+            if "acadprogram" in page_type:
+                score += 8
+            if "syllabus" in page_type:
+                score -= 3
 
         if syllabus_intent:
             if "syllabus" in page_type or "/syllabus/" in url:
