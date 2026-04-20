@@ -8,6 +8,12 @@ from google import genai
 from rapidfuzz import fuzz
 
 from prof_detector import detect_professors
+from query_analysis import (
+    QueryAnalyzer,
+    build_clarification_prompt as qa_build_clarification_prompt,
+    merge_faculty_candidates as qa_merge_faculty_candidates,
+    normalize_query_keywords as qa_normalize_query_keywords,
+)
 from retrieval.department_retriever import retrieve_department_context
 from utils.json_search import search_json
 
@@ -36,6 +42,61 @@ if not main_cache and os.path.exists(LOCAL_MAIN_FACULTY_FILE):
         pass
 
 detail_cache = {}
+
+
+KEYWORD_NORMALIZATION_GROUPS = {
+    "journal": ["journal", "jrnal", "jurnal", "jounral", "jurnl", "jornal"],
+    "journals": ["journals", "jrnals", "journels", "jounrals"],
+    "publication": ["publication", "publcation", "pubication", "publiction", "publikcation"],
+    "publications": ["publications", "publcations", "pubications", "publictions"],
+    "book": ["book", "bok", "bokk", "bokkk", "bokkkk"],
+    "patent": ["patent", "patnt", "patntt", "patnttt", "patntttt","ptent","ptnt"],
+    "patents": ["patents", "patnts", "patntss", "patntsss", "patntssss","ptnts","petents","ptnts","ptnts"],
+    "paper": ["paper", "papr", "ppr"],
+    "papers": ["papers", "paprs", "pprs"],
+    "conference": ["conference", "confrence", "conferance", "confarence"],
+    "conferences": ["conferences", "confrences", "conferances"],
+    "syllabus": ["syllabus", "sylabus", "syllbus", "sylbus"],
+    "semester": ["semester", "semster", "semestr", "sem"],
+    "course": ["course", "cours", "cors", "crse"],
+    "courses": ["courses", "courss", "corses"],
+    "program": ["program", "programme", "prgram", "progrm"],
+    "programs": ["programs", "programmes", "prgrams", "progrms"],
+    "faculty": ["faculty", "facuty", "faculity", "faclty"],
+    "department": ["department", "departmant", "departmnt", "dept"],
+    "research": ["research", "reserch", "reseach", "reasearch"],
+    "interest": ["interest", "intrest", "intrst"],
+    "interests": ["interests", "intrests", "intrsts"],
+    "compare": ["compare", "compar", "comapre"],
+    "comparison": ["comparison", "comparision", "comparson"],
+    "email": ["email", "mail", "e-mail"],
+    "contact": ["contact", "cntact"],
+    "phone": ["phone", "fone", "phn"],
+    "teacher": ["teacher", "techer"],
+    "teachers": ["teachers", "techers"],
+    "teach": ["teach", "teac"],
+    "teaches": ["teaches", "teachs"],
+    "teaching": ["teaching", "teachng"],
+    "lab": ["lab", "labb"],
+    "labs": ["labs", "labss"],
+    "overview": ["overview", "overvew"],
+    "admission": ["admission", "admisson", "admision"],
+    "btech": ["btech", "b.tech", "btch"],
+    "mtech": ["mtech", "m.tech", "mtch"],
+    "mca": ["mca"],
+    "phd": ["phd", "ph.d", "phd."],
+    "dual": ["dual", "duel"],
+    "integrated": ["integrated", "integerated", "integratd"],
+}
+
+KEYWORD_NORMALIZATION_LEXICON = {}
+for canonical, variants in KEYWORD_NORMALIZATION_GROUPS.items():
+    for variant in variants:
+        KEYWORD_NORMALIZATION_LEXICON[variant] = canonical
+
+NORMALIZATION_EXEMPT_TOKENS = {
+    "cse", "ece", "ee", "ce", "me", "mae", "che", "phy", "hss", "ma", "ar",
+}
 
 
 def load_local_faculty_detail(email):
@@ -75,6 +136,94 @@ def get_detailed(email):
     return data
 
 
+def normalize_keyword_token(token):
+    raw = (token or "").strip()
+    if not raw:
+        return raw, None
+
+    lowered = raw.lower()
+    if lowered in KEYWORD_NORMALIZATION_LEXICON:
+        canonical = KEYWORD_NORMALIZATION_LEXICON[lowered]
+        if canonical != lowered:
+            return canonical, {
+                "original": raw,
+                "normalized": canonical,
+                "score": 100.0,
+            }
+        return raw, None
+
+    if not re.fullmatch(r"[a-zA-Z][a-zA-Z\.\-]*", raw):
+        return raw, None
+    if lowered in NORMALIZATION_EXEMPT_TOKENS:
+        return raw, None
+    if len(lowered) < 4:
+        return raw, None
+
+    best_variant = None
+    best_canonical = None
+    best_score = 0.0
+    second_best = 0.0
+    for variant, canonical in KEYWORD_NORMALIZATION_LEXICON.items():
+        score = max(
+            fuzz.ratio(lowered, variant) / 100.0,
+            fuzz.partial_ratio(lowered, variant) / 100.0,
+        )
+        if score > best_score:
+            second_best = best_score
+            best_score = score
+            best_variant = variant
+            best_canonical = canonical
+        elif score > second_best:
+            second_best = score
+
+    strong_keyword_match = (
+        best_canonical
+        and best_score >= 0.80
+        and (best_score - second_best) >= 0.02
+        and lowered[0] == best_variant[0]
+    )
+    low_confidence_shape_match = (
+        best_canonical
+        and best_score >= 0.72
+        and lowered[0] == best_variant[0]
+        and lowered[-1] == best_variant[-1]
+        and abs(len(lowered) - len(best_variant)) <= 2
+    )
+
+    if strong_keyword_match or low_confidence_shape_match:
+        return best_canonical, {
+            "original": raw,
+            "normalized": best_canonical,
+            "matched_variant": best_variant,
+            "score": round(best_score, 4),
+        }
+
+    return raw, None
+
+
+def normalize_query_keywords(question):
+    return qa_normalize_query_keywords(question)
+
+
+def merge_faculty_candidates(*candidate_lists):
+    return qa_merge_faculty_candidates(*candidate_lists)
+
+
+def build_clarification_prompt(question, analysis):
+    return qa_build_clarification_prompt(question, analysis, localized_text)
+
+
+def analyze_user_query(question, history=None):
+    analyzer = QueryAnalyzer(
+        resolve_professor_from_history_fn=resolve_professor_from_history,
+        detect_query_intent_fn=detect_query_intent,
+        detect_professors_fn=detect_professors,
+        extract_year_from_question_fn=extract_year_from_question,
+        detect_response_language_fn=detect_response_language,
+    )
+    return analyzer.analyze(question, history)
+
+
 def extract_year_from_question(question):
     match = re.search(r"\b(19|20)\d{2}\b", question or "")
     if not match:
@@ -86,7 +235,7 @@ def extract_year_from_question(question):
 
 
 def is_publication_title_query(question):
-    q = (question or "").lower()
+    q = normalize_query_keywords(question or "")[0].lower()
     journal_markers = ["journal", "journals", "jounral", "jounrals", "publication", "publications", "paper", "papers"]
     title_markers = ["title", "titles", "name", "names", "published in"]
     return any(marker in q for marker in journal_markers) and (
@@ -682,7 +831,7 @@ def format_subject_listing_answer(question, results):
 
 
 def is_department_question(question):
-    q = question.lower()
+    q = normalize_query_keywords(question or "")[0].lower()
     keywords = [
         "department",
         "branch",
@@ -715,7 +864,7 @@ def is_department_question(question):
 
 
 def is_syllabus_question(question):
-    q = question.lower()
+    q = normalize_query_keywords(question or "")[0].lower()
     syllabus_words = [
         "syllabus",
         "semester",
@@ -748,7 +897,7 @@ def has_word(text, phrase):
 
 
 def detect_requested_department(question):
-    q = question.lower()
+    q = normalize_query_keywords(question or "")[0].lower()
     mapping = [
         ("MAE", ["mechatronics", "automation"]),
         ("CSE", ["cse", "computer science"]),
@@ -769,12 +918,13 @@ def detect_requested_department(question):
 
 
 def is_btech_undergraduate_question(question):
-    q = question.lower()
+    q = normalize_query_keywords(question or "")[0].lower()
     return any(k in q for k in ["btech", "b.tech", "undergraduate", "4 year", "4-year"])
 
 
 def is_academic_program_question(question):
-    q = (question or "").lower()
+    q = normalize_query_keywords(question or "")[0].lower()
+    dept_hint = detect_requested_department(question)
     explicit_syllabus_markers = [
         "syllabus",
         "semester",
@@ -809,15 +959,134 @@ def is_academic_program_question(question):
     if any(k in q for k in program_markers):
         return True
 
-    if detect_requested_department(question) and any(k in q for k in ["program", "programs", "course", "courses"]):
+    if dept_hint and detect_program_intent(question) != "any":
+        return True
+
+    if dept_hint and any(k in q for k in ["program", "programs", "course", "courses"]):
         teaching_markers = ["who teaches", "teach", "teaches", "teaching", "subject", "subjects"]
         return not any(k in q for k in teaching_markers)
 
     return False
 
 
+def is_faculty_comparison_question(question):
+    q = normalize_query_keywords(question or "")[0].lower()
+    markers = ["compare", "comparison", "difference between", "vs", "versus", "better"]
+    return any(marker in q for marker in markers)
+
+
+def has_faculty_intent_markers(question):
+    q = normalize_query_keywords(question or "")[0].lower()
+    markers = [
+        "professor",
+        "faculty",
+        "teacher",
+        "teachers",
+        "research interest",
+        "research interests",
+        "research area",
+        "publication",
+        "publications",
+        "paper",
+        "papers",
+        "journal",
+        "journals",
+        "email",
+        "phone",
+        "contact",
+        "designation",
+        "experience",
+        "profile",
+        "cv",
+        "who teaches",
+        "who teach",
+        "teach",
+        "teaches",
+        "teaching",
+        "guide",
+        "guided by",
+        "supervisor",
+    ]
+    return any(marker in q for marker in markers)
+
+
+def detect_query_intent(question):
+    dept_hint = detect_requested_department(question)
+    academic_program_query = is_academic_program_question(question)
+    syllabus_query = is_syllabus_question(question) and not academic_program_query
+    subject_query = is_subject_query(question)
+    faculty_compare_query = is_faculty_comparison_question(question)
+    faculty_marked_query = has_faculty_intent_markers(question)
+    department_query = is_department_question(question)
+
+    if syllabus_query:
+        return {
+            "primary_intent": "syllabus",
+            "route": "department",
+            "skip_faculty_detection": True,
+            "academic_program_query": False,
+            "syllabus_query": True,
+            "subject_query": False,
+            "dept_hint": dept_hint,
+        }
+
+    if academic_program_query:
+        return {
+            "primary_intent": "academic_program",
+            "route": "department",
+            "skip_faculty_detection": True,
+            "academic_program_query": True,
+            "syllabus_query": False,
+            "subject_query": False,
+            "dept_hint": dept_hint,
+        }
+
+    if dept_hint and department_query and not faculty_marked_query and not faculty_compare_query:
+        return {
+            "primary_intent": "department",
+            "route": "department",
+            "skip_faculty_detection": True,
+            "academic_program_query": False,
+            "syllabus_query": False,
+            "subject_query": False,
+            "dept_hint": dept_hint,
+        }
+
+    if subject_query:
+        return {
+            "primary_intent": "subject",
+            "route": "auto",
+            "skip_faculty_detection": False,
+            "academic_program_query": False,
+            "syllabus_query": False,
+            "subject_query": True,
+            "dept_hint": dept_hint,
+        }
+
+    if faculty_marked_query or faculty_compare_query:
+        return {
+            "primary_intent": "faculty",
+            "route": "faculty",
+            "skip_faculty_detection": False,
+            "academic_program_query": False,
+            "syllabus_query": False,
+            "subject_query": False,
+            "dept_hint": dept_hint,
+        }
+
+    return {
+        "primary_intent": "auto",
+        "route": "auto",
+        "skip_faculty_detection": False,
+        "academic_program_query": False,
+        "syllabus_query": False,
+        "subject_query": False,
+        "dept_hint": dept_hint,
+    }
+
+
 def detect_program_intent(question):
-    q = question.lower()
+    q = normalize_query_keywords(question or "")[0].lower()
     if any(k in q for k in ["ai ds", "ai&ds", "ai and ds", "artificial intelligence and data science", "aids"]):
         return "btech-ai-ds"
     if any(k in q for k in ["dual ds", "dual degree ds", "dual degree data science", "integrated data science"]):
@@ -897,7 +1166,7 @@ def source_url_matches_program(url, program_intent):
 
 
 def extract_requested_semester(question):
-    q = question.lower()
+    q = normalize_query_keywords(question or "")[0].lower()
 
     patterns = [
         r"\bsemester\s*(\d+)\b",
@@ -1693,7 +1962,7 @@ def build_syllabus_answer(question, results):
         grouped.setdefault(item["semester"], []).append(item)
 
     lines = []
-    for sem in sorted(grouped.keys()):
+    for sem in sorted(grouped.keys(), key=lambda x: (x is None, x if isinstance(x, int) else 999)):
         lines.append(localized_text(question, f"Semester {sem}:", f"Semester {sem}:", f"Semester {sem}:"))
         for row in grouped[sem]:
             details = f"{row['course_code']}: {row['course']}"
@@ -1791,6 +2060,13 @@ def build_context(results):
         )
 
     return "\n\n".join(context_lines)
+
+
+def filter_department_results_by_hint(results, dept_hint):
+    if not dept_hint:
+        return results
+    filtered = [r for r in results if (r.get("dept") or "").upper() == dept_hint.upper()]
+    return filtered
 
 
 def build_sources_block(results):
@@ -1954,51 +2230,64 @@ Rules:
 def answer_question(question, history=None):
     print("\nUSER QUESTION:", question)
 
-    academic_program_query = is_academic_program_question(question)
-    syllabus_query = is_syllabus_question(question) and not academic_program_query
-    resolved_question = resolve_professor_from_history(question, history)
-    if syllabus_query:
-        print("Skipping faculty detection for syllabus query.")
+    analysis = analyze_user_query(question, history)
+    intent = analysis["intent"]
+    print("QUERY ANALYSIS DEBUG:", json.dumps({
+        "normalized_question": analysis["normalized_question"],
+        "corrections": analysis["corrections"],
+        "intent": intent,
+        "year": analysis["year"],
+        "language": analysis["language"],
+    }, ensure_ascii=False))
+
+    academic_program_query = intent["academic_program_query"]
+    syllabus_query = intent["syllabus_query"]
+    resolved_question = analysis["resolved_question"]
+    processed_question = analysis["normalized_question"]
+    if intent["skip_faculty_detection"]:
+        print(f"Skipping faculty detection for {intent['primary_intent']} query.")
         faculty_candidates = []
     else:
-        faculty_candidates = detect_professors(resolved_question)
+        faculty_candidates = analysis["faculty_candidates"]
 
-    department_top_k = 220 if syllabus_query else (40 if academic_program_query else 6)
-    department_results = retrieve_department_context(question, top_k=department_top_k, min_score=2)
+    department_top_k = 220 if syllabus_query else (40 if academic_program_query else (20 if intent["route"] == "department" else 6))
+    department_results = retrieve_department_context(processed_question, top_k=department_top_k, min_score=2)
+    if intent["route"] == "department" and intent.get("dept_hint"):
+        department_results = filter_department_results_by_hint(department_results, intent["dept_hint"])
 
-    responsibility_answer = answer_responsibility_query(question)
+    responsibility_answer = answer_responsibility_query(processed_question)
     if responsibility_answer:
         return append_follow_up_question(responsibility_answer, question)
 
-    count_answer = answer_main_cache_count_query(question, faculty_candidates)
+    count_answer = answer_main_cache_count_query(processed_question, faculty_candidates)
     if count_answer:
         return append_follow_up_question(count_answer, question)
 
     # Force syllabus queries to department knowledge path so program-level syllabus
     # (B.Tech/M.Tech/MCA/Dual/PhD) does not get hijacked by professor detection.
-    if syllabus_query:
-        path = "department"
+    if intent["route"] != "auto":
+        path = intent["route"]
     else:
-        path = choose_knowledge_path(question, faculty_candidates, department_results)
+        path = choose_knowledge_path(processed_question, faculty_candidates, department_results)
 
     # Subject-intent flow (no clear professor): Main API first, then Detailed API.
     if (
         not syllabus_query
-        and is_subject_query(question)
+        and intent["subject_query"]
         and not has_strong_faculty_match(faculty_candidates)
     ):
-        if is_broad_subject_listing_query(question):
-            subject_main = retrieve_subject_listing_from_main_api(question)
+        if is_broad_subject_listing_query(processed_question):
+            subject_main = retrieve_subject_listing_from_main_api(processed_question)
             if subject_main:
                 return append_follow_up_question(format_subject_listing_answer(question, subject_main), question)
 
-        subject_main = retrieve_subject_from_main_api(question, top_k=8, min_score=2)
+        subject_main = retrieve_subject_from_main_api(processed_question, top_k=8, min_score=2)
         if subject_main:
             context = build_context(subject_main)
             answer = generate_final_answer(question, context, history)
             return append_follow_up_question(answer + build_sources_block(subject_main), question)
 
-        subject_detailed = retrieve_subject_from_detailed_api(question, top_k=8, min_score=2)
+        subject_detailed = retrieve_subject_from_detailed_api(processed_question, top_k=8, min_score=2)
         if subject_detailed:
             context = build_context(subject_detailed)
             answer = generate_final_answer(question, context, history)
@@ -2029,18 +2318,10 @@ def answer_question(question, history=None):
                     "Mujhe relevant info nahi mila. Kya aap thoda aur detail me puchenge?",
                 )
         else:
-            context_results = retrieve_faculty_context(resolved_question, faculty_candidates[0])
+            context_results = retrieve_faculty_context(processed_question, faculty_candidates[0])
             if not context_results and department_results:
                 context_results = department_results
     else:
-        return localized_text(
-            question,
-            "I couldn't find relevant information. Could you ask with a bit more detail?",
-            "मुझे relevant info नहीं मिला। क्या आप थोड़ा और detail में पूछेंगे?",
-            "Mujhe relevant info nahi mila. Kya aap thoda aur detail me puchenge?",
-        )
-
-    if not context_results:
         return localized_text(
             question,
             "I couldn't find relevant information. Could you ask with a bit more detail?",
@@ -2057,6 +2338,24 @@ def answer_question(question, history=None):
         academic_program_answer = build_academic_program_answer(question, context_results)
         if academic_program_answer:
             return append_follow_up_question(academic_program_answer, question)
+
+    if not context_results:
+        clarification_prompt = build_clarification_prompt(question, analysis)
+        if clarification_prompt:
+            return clarification_prompt
+        if path == "department" and intent.get("dept_hint"):
+            return localized_text(
+                question,
+                f"I couldn't find indexed department information for the {intent['dept_hint']} department.",
+                f"मुझे {intent['dept_hint']} department की indexed information नहीं मिली।",
+                f"Mujhe {intent['dept_hint']} department ki indexed information nahi mili.",
+            )
+        return localized_text(
+            question,
+            "I couldn't find relevant information. Could you ask with a bit more detail?",
+            "मुझे relevant info नहीं मिला। क्या आप थोड़ा और detail में पूछेंगे?",
+            "Mujhe relevant info nahi mila. Kya aap thoda aur detail me puchenge?",
+        )
 
     context = build_context(context_results)
     answer = generate_final_answer(question, context, history)
