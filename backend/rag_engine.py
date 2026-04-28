@@ -25,6 +25,8 @@ from retrieval.faculty_retriever import (
     retrieve_subject_from_main_api,
     retrieve_subject_listing_from_main_api,
 )
+from retrieval.facilities_retriever import retrieve_facilities_context
+from retrieval.student_retriever import retrieve_student_context
 
 def resolve_professor_from_history(question, history):
     if not history:
@@ -333,6 +335,15 @@ def answer_question(question, history=None):
     department_results = retrieve_department_context(processed_question, top_k=department_top_k, min_score=2)
     if intent["route"] == "department" and intent.get("dept_hint"):
         department_results = filter_department_results_by_hint(department_results, intent["dept_hint"])
+    facilities_results = []
+    if intent["route"] == "facilities" or search_scope == "GENERAL":
+        facilities_results = retrieve_facilities_context(processed_question, top_k=8, min_score=2)
+    student_results = []
+    if intent["route"] == "student" or search_scope == "GENERAL":
+        student_results = retrieve_student_context(processed_question, top_k=8, min_score=2)
+
+    if search_scope == "GENERAL" and intent["route"] == "facilities" and student_results and not facilities_results:
+        intent["route"] = "student"
 
     responsibility_answer = answer_responsibility_query(processed_question)
     if responsibility_answer:
@@ -395,6 +406,10 @@ def answer_question(question, history=None):
 
     if path == "department":
         context_results = department_results
+    elif path == "facilities":
+        context_results = facilities_results
+    elif path == "student":
+        context_results = student_results
     elif path == "faculty":
         if should_clarify_faculty(faculty_candidates):
             names = [candidate["name"] for candidate in faculty_candidates[:2]]
@@ -448,6 +463,20 @@ def answer_question(question, history=None):
                 f"मुझे {intent['dept_hint']} department की indexed information नहीं मिली।",
                 f"Mujhe {intent['dept_hint']} department ki indexed information nahi mili.",
             )
+        if path == "facilities":
+            return localized_text(
+                question,
+                "I couldn't find indexed facilities information for that query.",
+                "मुझे उस query के लिए indexed facilities information नहीं मिली।",
+                "Mujhe us query ke liye indexed facilities information nahi mili.",
+            )
+        if path == "student":
+            return localized_text(
+                question,
+                "I couldn't find indexed student-resource information for that query.",
+                "मुझे उस query के लिए indexed student-resource information नहीं मिली।",
+                "Mujhe us query ke liye indexed student-resource information nahi mili.",
+            )
         return localized_text(
             question,
             "I couldn't find relevant information. Could you ask with a bit more detail?",
@@ -463,5 +492,6 @@ def answer_question(question, history=None):
         "syllabus",
         "academic_program",
         "department",
+        "general",
     } else path
     return append_follow_up_question(answer + build_sources_block(context_results), question, follow_up_type)

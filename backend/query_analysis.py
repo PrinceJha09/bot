@@ -202,6 +202,68 @@ def is_department_question(question):
     return any(keyword in q for keyword in keywords)
 
 
+def is_general_facilities_question(question):
+    q = normalize_query_keywords(question or "")[0].lower()
+    facility_markers = [
+        "facility",
+        "facilities",
+        "hostel",
+        "mess",
+        "library",
+        "computer center",
+        "computer centre",
+        "it service",
+        "health center",
+        "health centre",
+        "medical",
+        "sports",
+        "bank",
+        "atm",
+        "incubation",
+        "women cell",
+        "woman cell",
+        "sc/st cell",
+        "sc st cell",
+        "emu",
+        "esu",
+    ]
+    return any(marker in q for marker in facility_markers)
+
+
+def is_general_student_question(question):
+    q = normalize_query_keywords(question or "")[0].lower()
+    student_markers = [
+        "student resource",
+        "student resources",
+        "student activity",
+        "student portal",
+        "student section",
+        "club",
+        "clubs",
+        "society",
+        "societies",
+        "anti ragging",
+        "ragging",
+        "scholarship",
+        "scholarships",
+        "fellowship",
+        "fellowships",
+        "nss",
+        "national service scheme",
+        "e-cell",
+        "e cell",
+        "ecell",
+        "entrepreneurship cell",
+        "unnat bharat",
+        "id card",
+        "id-card",
+        "student exchange",
+        "tech fest",
+        "sports fest",
+    ]
+    return any(marker in q for marker in student_markers)
+
+
 def is_syllabus_question(question):
     q = normalize_query_keywords(question or "")[0].lower()
     syllabus_words = [
@@ -348,7 +410,7 @@ def has_person_title_marker(question):
 def should_repair_faculty_rewrite(original_question, intent, faculty_candidates):
     if not faculty_candidates:
         return False
-    if intent.get("primary_intent") not in {"department", "notice", "academic_program", "syllabus"}:
+    if intent.get("primary_intent") not in {"department", "notice", "academic_program", "syllabus", "general"}:
         return False
     return has_faculty_intent_markers(original_question) or has_person_title_marker(original_question)
 
@@ -378,7 +440,31 @@ def detect_query_intent(question):
     subject_query = is_subject_query(question)
     faculty_compare_query = is_faculty_comparison_question(question)
     faculty_marked_query = has_faculty_intent_markers(question)
+    facilities_query = is_general_facilities_question(question)
+    student_query = is_general_student_question(question)
     department_query = is_department_question(question)
+
+    if student_query and not dept_hint:
+        return {
+            "primary_intent": "general",
+            "route": "student",
+            "skip_faculty_detection": True,
+            "academic_program_query": False,
+            "syllabus_query": False,
+            "subject_query": False,
+            "dept_hint": None,
+        }
+
+    if facilities_query and not dept_hint:
+        return {
+            "primary_intent": "general",
+            "route": "facilities",
+            "skip_faculty_detection": True,
+            "academic_program_query": False,
+            "syllabus_query": False,
+            "subject_query": False,
+            "dept_hint": None,
+        }
 
     if syllabus_query:
         return {
@@ -471,6 +557,19 @@ def intent_from_label(question, intent_label):
             "syllabus_query": False,
             "subject_query": False,
             "dept_hint": dept_hint,
+            "llm_intent_label": label,
+        }
+
+    if label == "GENERAL":
+        route = "student" if is_general_student_question(question) else "facilities"
+        return {
+            "primary_intent": "general",
+            "route": route,
+            "skip_faculty_detection": True,
+            "academic_program_query": False,
+            "syllabus_query": False,
+            "subject_query": False,
+            "dept_hint": None,
             "llm_intent_label": label,
         }
 

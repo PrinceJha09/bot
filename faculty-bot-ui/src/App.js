@@ -69,7 +69,7 @@ const typeBotMessage = (fullText) => {
 
   return (
     <div className="app">
-      <div className="header">NITP Faculty Assistant</div>
+      <div className="header">NITP Chatbot</div>
 
       <div className="chat-area">
         {messages.map((msg, i) => (

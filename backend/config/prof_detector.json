@@ -37,6 +37,8 @@
     "sir",
     "madam",
     "faculty",
+    "facility",
+    "facilities",
     "professor",
     "prof",
     "dr",
@@ -62,6 +64,8 @@
     "research",
     "interests",
     "interest"
+    ,
+    "nitp"
   ],
   "name_token_expansions": {
     "kr": "kumar",

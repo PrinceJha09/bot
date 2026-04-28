@@ -15,6 +15,8 @@
     "program": ["program", "programme", "prgram", "progrm"],
     "programs": ["programs", "programmes", "prgrams", "progrms"],
     "faculty": ["faculty", "facuty", "faculity", "faclty"],
+    "facility": ["facility", "facilty"],
+    "facilities": ["facilities", "facilites", "facilties"],
     "department": ["department", "departmant", "departmnt", "dept"],
     "research": ["research", "reserch", "reseach", "reasearch"],
     "interest": ["interest", "intrest", "intrst"],

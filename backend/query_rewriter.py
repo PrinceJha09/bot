@@ -11,12 +11,14 @@ INTENT_LABELS = {
     "ACAD_PROGRAM",
     "SYLLABUS",
     "DEPARTMENT",
+    "GENERAL",
     "SUBJECT",
     "AUTO",
 }
 SEARCH_SCOPES = {
     "FACULTY",
     "DEPARTMENT",
+    "GENERAL",
     "SYLLABUS",
     "ACADEMIC_PROGRAM",
     "NOTICE",
@@ -152,15 +154,20 @@ Rules:
 - Do not answer the question.
 - Do not add facts.
 - Detect the main intent label using exactly one of:
-  PROF, COMPARE_PROF, NOTICE, ACAD_PROGRAM, SYLLABUS, DEPARTMENT, SUBJECT, AUTO
+  PROF, COMPARE_PROF, NOTICE, ACAD_PROGRAM, SYLLABUS, DEPARTMENT, GENERAL, SUBJECT, AUTO
 - Detect the search scope using exactly one of:
-  FACULTY, DEPARTMENT, SYLLABUS, ACADEMIC_PROGRAM, NOTICE, AUTO
+  FACULTY, DEPARTMENT, GENERAL, SYLLABUS, ACADEMIC_PROGRAM, NOTICE, AUTO
 - `PROF` is for professor/faculty profile questions about a specific professor.
 - `COMPARE_PROF` is for comparison between professors.
 - `SUBJECT` is for who-teaches / subject-area / research-area style queries like "which prof teaches AI and ML".
 - `SYLLABUS` is for semester syllabus / course structure / curriculum detail queries.
 - `ACAD_PROGRAM` is for programs offered / degree structure / admission-route-to-program queries.
 - `DEPARTMENT` is for department page content like about, mission, labs, PO, projects, journals.
+- `GENERAL` is for institute-wide/general college facilities and services like hostel, mess, library,
+  computer center, health/medical facilities, sports facilities, bank, incubation center, women cell,
+  SC/ST cell, EMU, ESU, student resources, clubs/societies, anti-ragging, student activity center,
+  scholarship, NSS, E-Cell, Unnat Bharat, student exchange, ID-card, and the NIT Patna Facilities
+  or Student sections.
 - `NOTICE` is for notice/announcement/circular style questions.
 - For subject-style questions, also extract the core subject/filter terms in `subject_terms`.
 - If the query asks for all/both of multiple areas, set `match_mode` to `all`; otherwise use `any`.
@@ -174,6 +181,10 @@ Examples:
 {{"reframed_question":"What is the B.Tech AI&DS 3rd semester syllabus?","intent_label":"SYLLABUS","search_scope":"SYLLABUS","subject_terms":[],"match_mode":"any"}}
 {{"reframed_question":"What is Dr. Singh's email ID?","intent_label":"PROF","search_scope":"FACULTY","subject_terms":[],"match_mode":"any"}}
 {{"reframed_question":"Which professor teaches both AI and ML?","intent_label":"SUBJECT","search_scope":"FACULTY","subject_terms":["AI","ML"],"match_mode":"all"}}
+{{"reframed_question":"What hostel and mess facilities are available at NIT Patna?","intent_label":"GENERAL","search_scope":"GENERAL","subject_terms":[],"match_mode":"any"}}
+{{"reframed_question":"What library facilities are available at NIT Patna?","intent_label":"GENERAL","search_scope":"GENERAL","subject_terms":[],"match_mode":"any"}}
+{{"reframed_question":"What clubs and societies are available for students at NIT Patna?","intent_label":"GENERAL","search_scope":"GENERAL","subject_terms":[],"match_mode":"any"}}
+{{"reframed_question":"What anti-ragging resources are available for students at NIT Patna?","intent_label":"GENERAL","search_scope":"GENERAL","subject_terms":[],"match_mode":"any"}}
 """
 
     print("\nQUERY REWRITE DEBUG")
