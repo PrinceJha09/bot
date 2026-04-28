@@ -1,6 +1,7 @@
 fastapi
 uvicorn
 requests
+google-genai
 google-generativeai
 python-dotenv
 rapidfuzz

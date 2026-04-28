@@ -1,8 +1,6 @@
-from google import genai
-import os
 import re
 
-client = genai.Client(api_key=os.getenv("GEMINI_KEY"))
+from gemini_client import DEFAULT_GEMINI_MODEL, generate_gemini_text, gemini_available
 
 
 def contains_devanagari(text):
@@ -46,11 +44,12 @@ Do not change meaning.
 Return only rewritten answer.
 """
     try:
-        res = client.models.generate_content(
-            model="gemini-2.5-flash",
-            contents=prompt
+        if not gemini_available():
+            return answer
+        rewritten = generate_gemini_text(
+            prompt,
+            model=DEFAULT_GEMINI_MODEL,
         )
-        rewritten = res.text.strip()
         print("ANSWER AFTER LANGUAGE MATCH:")
         print(rewritten)
         return rewritten

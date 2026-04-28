@@ -22,6 +22,22 @@ DEFAULT_OUTPUT = os.path.join(BACKEND_ROOT, "knowledge", "department_chunks.json
 
 PDF_ROW_CACHE = {}
 FETCH_PDF_ROWS = True
+COMMON_DEPARTMENT_SECTION_SLUGS = [
+    "about",
+    "mission",
+    "po",
+    "faculty",
+    "staff",
+    "researchStudents",
+    "journal",
+    "conference",
+    "patents",
+    "projects",
+    "timeTable",
+    "acadProgram",
+    "labs",
+    "syllabus",
+]
 
 
 def normalize_space(text):
@@ -63,6 +79,38 @@ def extract_links(soup, current_url, allowed_prefixes=None):
                 continue
             links.add(absolute)
     return links
+
+
+def discover_department_section_urls(dept_code, timeout=20):
+    dept_code = (dept_code or "").upper().strip()
+    if not dept_code:
+        return []
+
+    overview_url = f"https://www.nitp.ac.in/Department/{dept_code}"
+    session = requests.Session()
+    session.headers.update({"User-Agent": "NITPDepartmentCrawler/2.0"})
+
+    try:
+        res = session.get(overview_url, timeout=timeout)
+        if res.status_code != 200:
+            return []
+        content_type = (res.headers.get("content-type") or "").lower()
+        if "text/html" not in content_type:
+            return []
+    except requests.RequestException:
+        return []
+
+    soup = BeautifulSoup(res.text, "html.parser")
+    allowed_prefixes = [f"/Department/{dept_code}"]
+    discovered = extract_links(soup, overview_url, allowed_prefixes=allowed_prefixes)
+
+    ordered_urls = [overview_url]
+    seen = {overview_url}
+    for url in sorted(discovered):
+        if url not in seen:
+            seen.add(url)
+            ordered_urls.append(url)
+    return ordered_urls
 
 
 def extract_table_records(url, soup, title):
@@ -603,7 +651,14 @@ def build_department_seed_urls(dept_code, syllabus_only=False):
             f"{base}/syllabus",
         ]
 
-    return [base, f"{base}/acadProgram", f"{base}/syllabus"]
+    discovered_urls = discover_department_section_urls(dept_code)
+    if discovered_urls:
+        return discovered_urls
+
+    fallback_urls = [base]
+    for slug in COMMON_DEPARTMENT_SECTION_SLUGS:
+        fallback_urls.append(f"{base}/{slug}")
+    return fallback_urls
 
 
 def build_allowed_prefixes(dept_code, syllabus_only=False):

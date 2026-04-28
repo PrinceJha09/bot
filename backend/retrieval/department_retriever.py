@@ -3,39 +3,15 @@ import os
 import re
 from collections import Counter
 
+from config_loader import load_json_config
+
 BACKEND_ROOT = os.path.dirname(os.path.dirname(__file__))
 CHUNKS_FILE = os.path.join(BACKEND_ROOT, "knowledge", "department_chunks.jsonl")
+DEPARTMENT_RETRIEVER_CONFIG = load_json_config("department_retriever.json")
 
-STOPWORDS = {
-    "a", "an", "the", "is", "are", "was", "were", "to", "of", "for", "in", "on", "at",
-    "what", "which", "who", "where", "when", "how", "tell", "me", "about", "do", "does",
-    "can", "you", "please", "and", "or", "from", "with", "by", "it", "this", "that", "be",
-}
-
-DEPT_HINTS = {
-    "CSE": ["cse", "computer science", "ai", "data science", "mca"],
-    "ECE": ["ece", "electronics", "communication"],
-    "EE": ["ee", "electrical"],
-    "ME": ["me", "mechanical"],
-    "CE": ["ce", "civil"],
-    "AR": ["architecture", "planning", "ar"],
-    "CHE": ["chemical"],
-    "PHY": ["physics", "materials"],
-    "HSS": ["humanities", "social sciences"],
-    "MA": ["mathematics", "computing"],
-    "MAE": ["mechatronics", "automation"],
-}
-
-PROGRAM_HINTS = {
-    "btech-ai-ds": ["ai ds", "ai&ds", "ai and ds", "artificial intelligence and data science", "aids"],
-    "dual-ds": ["dual ds", "dual degree ds", "dual degree data science", "integrated data science"],
-    "mtech-ds": ["mtech ds", "m.tech ds", "mtech in ds", "m.tech in ds", "data science and engineering", "dse"],
-    "btech": ["btech cse", "b.tech cse", "btech in cse", "b.tech in cse", "computer science and engineering"],
-    "dual": ["dual", "integrated"],
-    "mtech": ["mtech", "m.tech"],
-    "mca": ["mca"],
-    "phd": ["phd"],
-}
+STOPWORDS = set(DEPARTMENT_RETRIEVER_CONFIG["stopwords"])
+DEPT_HINTS = DEPARTMENT_RETRIEVER_CONFIG["dept_hints"]
+PROGRAM_HINTS = DEPARTMENT_RETRIEVER_CONFIG["program_hints"]
 
 
 _chunks_cache = None

@@ -6,81 +6,15 @@ from collections import defaultdict
 import requests
 from rapidfuzz import fuzz
 
+from config_loader import load_json_config
+
 API_URL = "https://admin.nitp.ac.in/api/faculty?type=all"
 LOCAL_FACULTY_FILE = os.path.join(os.path.dirname(__file__), "data", "all_faculty.json")
+PROF_DETECTOR_CONFIG = load_json_config("prof_detector.json")
 
-TITLE_WORDS = {
-    "dr",
-    "prof",
-    "professor",
-    "mr",
-    "mrs",
-    "ms",
-    "miss",
-    "shri",
-    "smt",
-    "ar",
-}
-
-QUERY_STOPWORDS = {
-    "about",
-    "tell",
-    "me",
-    "who",
-    "is",
-    "are",
-    "what",
-    "details",
-    "detail",
-    "information",
-    "info",
-    "of",
-    "for",
-    "in",
-    "to",
-    "from",
-    "by",
-    "with",
-    "as",
-    "at",
-    "on",
-    "regarding",
-    "sir",
-    "madam",
-    "faculty",
-    "professor",
-    "prof",
-    "dr",
-    "ke",
-    "ki",
-    "ka",
-    "kya",
-    "hai",
-    "hain",
-    "subjects",
-    "subject",
-    "courses",
-    "course",
-    "teaches",
-    "teach",
-    "teaching",
-    "journal",
-    "journals",
-    "publications",
-    "publication",
-    "papers",
-    "paper",
-    "research",
-    "interests",
-    "interest",
-}
-
-NAME_TOKEN_EXPANSIONS = {
-    "kr": "kumar",
-    "kumr": "kumar",
-    "kumarh": "kumar",
-    "sr": "shri",
-}
+TITLE_WORDS = set(PROF_DETECTOR_CONFIG["title_words"])
+QUERY_STOPWORDS = set(PROF_DETECTOR_CONFIG["query_stopwords"])
+NAME_TOKEN_EXPANSIONS = PROF_DETECTOR_CONFIG["name_token_expansions"]
 
 
 def load_faculty():
@@ -138,12 +72,14 @@ def build_initial_aliases(tokens):
 
     surname = tokens[-1]
     initials = [t[0] for t in tokens[:-1] if t]
+    all_initials = "".join(t[0] for t in tokens if t)
     if not initials:
         return set()
 
     joined = "".join(initials)
     spaced = " ".join(initials)
     return {
+        all_initials.strip(),
         f"{spaced} {surname}".strip(),
         f"{joined} {surname}".strip(),
         f"{joined}{surname}".strip(),
